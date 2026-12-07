@@ -58,7 +58,7 @@ bash theory_verification/run_all.sh
 
 **Expected output:** All 14 scripts complete with exit code `0` and zero assertion failures or NaNs (including exact rational checks in `t10.py`, `t12.py`, `t14.py`, floating-point round-off enclosure $\le 1.4 \times 10^{-10}$ in `t13.py`, and 24 first-order coefficient assertions within $10^{-4}$ in `t2.py`, max discrepancy $6.05 \times 10^{-5}$).
 
-### 2. Paper Tables and Online-Appendix CSVs (Tables 5.1, 6.1, 7.1, C.1, C.2 & `online_appendix/`)
+### 2. Paper Tables and Online-Appendix CSVs (Tables 5.1, 6.1, 7.1, C.1, Appendix C.3 & `online_appendix/`)
 
 Prints the headline tables matching the paper and deterministically exports all six supplementary CSVs under `online_appendix/`:
 
@@ -66,7 +66,7 @@ Prints the headline tables matching the paper and deterministically exports all 
 python scripts/reproduce_tables.py --write-online-appendix
 ```
 
-**Expected output:** Prints formatted Tables 5.1, 6.1, 7.1, C.1, and C.2 matching the summary tables below, and writes:
+**Expected output:** Prints formatted Tables 5.1, 6.1, 7.1 and C.1 and the Appendix C.3 recruitment counts, matching the summary tables below, and writes:
 - `online_appendix/fixed_frame_headline_contrasts.csv` (24 rows)
 - `online_appendix/forecast_departure_diagnostics.csv` (6 rows)
 - `online_appendix/within_pool_covariance.csv` (24 rows)
@@ -174,7 +174,7 @@ Full 18-contrast ledgers (including nominal $0.05$ intervals, grading-exclusion 
 │   ├── lemma42_bounds.py         # Design-valid fixed-frame & stratified bounds
 │   ├── stage_e.py / m7_stage_e.py    # Prospective certification study & replay
 │   ├── make_paper_figures.py     # Reproduces Figures 2–6 (PDF & PNG)
-│   └── reproduce_tables.py       # Reproduces Tables 5.1–C.2 & online_appendix CSVs
+│   └── reproduce_tables.py       # Reproduces Tables 5.1–C.1, App. C.3 counts & online_appendix CSVs
 ├── tests/                        # Offline unit & protocol test suite (pytest)
 ├── inputs/                       # Frozen MATH & K&K frames, prospective 3,105-row frame & protocol
 ├── mock/                         # Lightweight offline test fixtures

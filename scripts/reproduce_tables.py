@@ -344,8 +344,8 @@ def print_paper_tables():
             f"{wr['blind']['tau']:9.4f} {wr['blind']['beta']:5.1f} {100*b_out:6.2f}% {'yes' if wr['blind']['saturation_fallback'] else 'no':>4s}"
         )
 
-    # Table C.2: Prospective recruitment
-    print("\n=== Table C.2: Prospective recruitment by MATH difficulty level ===")
+    # Appendix C.3: Prospective recruitment
+    print("\n=== Appendix C.3: Prospective recruitment by MATH difficulty level ===")
     print(f"{'Level':>6s} {'Raw':>6s} {'Eligible':>9s} {'Yield':>8s} {'Retained':>9s}")
     for lvl, rec in sorted(se["yield_by_stratum"].items()):
         elig_tot = rec["eligible"] + rec["tail_eligible"]
