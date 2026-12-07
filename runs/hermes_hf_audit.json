@@ -1,0 +1,8481 @@
+{
+ "model": "NousResearch/Hermes-3-Llama-3.1-8B",
+ "revision": "896ea440e5a9e6070e3d8a2774daf2b481ab425b",
+ "dtype": "torch.bfloat16",
+ "batch_size": 1,
+ "backend": "transformers",
+ "gpu_free_before_load": 84649377792,
+ "gpu_total_bytes": 85094825984,
+ "audit_pid": 7334,
+ "controller_pid": 416,
+ "rows": [
+  {
+   "item_id": "kk/test/5/79",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00048196621355600655
+     ],
+     "hf": -0.00048196621355600655,
+     "vllm": -0.0004409771354403347
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.875482082366943
+     ],
+     "hf": -7.875482082366943,
+     "vllm": -8.00044059753418
+    }
+   },
+   "hf": 7.875000116153387,
+   "vllm": 7.999999620398739,
+   "difference": -0.124999504245352,
+   "hf_weight": 0.9073122277327881,
+   "vllm_weight": 0.9124361467263281,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/56",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.009916918352246284
+     ],
+     "hf": -0.009916918352246284,
+     "vllm": -0.008765080012381077
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.63491678237915
+     ],
+     "hf": -4.63491678237915,
+     "vllm": -4.75876522064209
+    }
+   },
+   "hf": 4.624999864026904,
+   "vllm": 4.750000140629709,
+   "difference": -0.12500027660280466,
+   "hf_weight": 0.6584174892509469,
+   "vllm_weight": 0.6723317185680422,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/97",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.10040035843849182
+     ],
+     "hf": -0.10040035843849182,
+     "vllm": -0.06212995573878288
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.350400447845459
+     ],
+     "hf": -2.350400447845459,
+     "vllm": -2.8121299743652344
+    }
+   },
+   "hf": 2.250000089406967,
+   "vllm": 2.7500000186264515,
+   "difference": -0.49999992921948433,
+   "hf_weight": 0.3702254071443568,
+   "vllm_weight": 0.4301473552061472,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/285",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0007907600956968963
+     ],
+     "hf": -0.0007907600956968963,
+     "vllm": -0.0007059465860947967
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.250790596008301
+     ],
+     "hf": -7.250790596008301,
+     "vllm": -7.375705718994141
+    }
+   },
+   "hf": 7.249999835912604,
+   "vllm": 7.374999772408046,
+   "difference": -0.12499993649544194,
+   "hf_weight": 0.7057849930567608,
+   "vllm_weight": 0.7185943522802652,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/116",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.004771513398736715
+     ],
+     "hf": -0.004771513398736715,
+     "vllm": -0.004788716323673725
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.379771709442139
+     ],
+     "hf": -5.379771709442139,
+     "vllm": -5.379788875579834
+    }
+   },
+   "hf": 5.375000196043402,
+   "vllm": 5.37500015925616,
+   "difference": 3.67872416973114e-08,
+   "hf_weight": 0.7371581850495135,
+   "vllm_weight": 0.7371581814856392,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/287",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.1131586953997612
+     ],
+     "hf": -0.1131586953997612,
+     "vllm": -0.08926147222518921
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.238158702850342
+     ],
+     "hf": -2.238158702850342,
+     "vllm": -2.464261531829834
+    }
+   },
+   "hf": 2.1250000074505806,
+   "vllm": 2.3750000596046448,
+   "difference": -0.2500000521540642,
+   "hf_weight": 0.3557748984231715,
+   "vllm_weight": 0.38491215572918247,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/170",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0029269494116306305
+     ],
+     "hf": -0.0029269494116306305,
+     "vllm": -0.003287864848971367
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.877926826477051
+     ],
+     "hf": -5.877926826477051,
+     "vllm": -5.7532877922058105
+    }
+   },
+   "hf": 5.87499987706542,
+   "vllm": 5.749999927356839,
+   "difference": 0.12499994970858097,
+   "hf_weight": 0.7826624715072087,
+   "vllm_weight": 0.7718434945589359,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/239.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -8.689979586051777e-05
+     ],
+     "hf": -8.689979586051777e-05,
+     "vllm": -8.67805938469246e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.625086784362793
+     ],
+     "hf": -10.625086784362793,
+     "vllm": -10.625086784362793
+    }
+   },
+   "hf": 10.624999884566932,
+   "vllm": 10.625000003768946,
+   "difference": -1.1920201359316707e-07,
+   "hf_weight": 0.9284087910398311,
+   "vllm_weight": 0.9284087950012662,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/698",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.02670873887836933
+     ],
+     "hf": -0.02670873887836933,
+     "vllm": -0.038439780473709106
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.6517088413238525
+     ],
+     "hf": -3.6517088413238525,
+     "vllm": -3.2884397506713867
+    }
+   },
+   "hf": 3.625000102445483,
+   "vllm": 3.2499999701976776,
+   "difference": 0.3750001322478056,
+   "hf_weight": 0.28140560050806107,
+   "vllm_weight": 0.24508499456577942,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/152",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00011920218821614981
+     ],
+     "hf": -0.00011920218821614981,
+     "vllm": -0.00010716341057559475
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.25011920928955
+     ],
+     "hf": -10.25011920928955,
+     "vllm": -10.500106811523438
+    }
+   },
+   "hf": 10.250000007101335,
+   "vllm": 10.499999648112862,
+   "difference": -0.24999964101152727,
+   "hf_weight": 0.9149009486166169,
+   "vllm_weight": 0.9241418016541747,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/679.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.03379076346755028
+     ],
+     "hf": -0.03379076346755028,
+     "vllm": -0.02988695167005062
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.4087908267974854
+     ],
+     "hf": -3.4087908267974854,
+     "vllm": -3.5298869609832764
+    }
+   },
+   "hf": 3.375000063329935,
+   "vllm": 3.5000000093132257,
+   "difference": -0.12499994598329067,
+   "hf_weight": 0.25683198112182665,
+   "vllm_weight": 0.26894140548527823,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/151",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.11315827071666718
+     ],
+     "hf": -0.11315827071666718,
+     "vllm": -0.10050719976425171
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.2381582260131836
+     ],
+     "hf": -2.2381582260131836,
+     "vllm": -2.3505072593688965
+    }
+   },
+   "hf": 2.1249999552965164,
+   "vllm": 2.2500000596046448,
+   "difference": -0.12500010430812836,
+   "hf_weight": 0.3557748924463388,
+   "vllm_weight": 0.3702254036700236,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/347",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.14325837790966034
+     ],
+     "hf": -0.14325837790966034,
+     "vllm": -0.16083267331123352
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.0182583332061768
+     ],
+     "hf": -2.0182583332061768,
+     "vllm": -1.9108326435089111
+    }
+   },
+   "hf": 1.8749999552965164,
+   "vllm": 1.7499999701976776,
+   "difference": 0.1249999850988388,
+   "hf_weight": 0.14033623648480661,
+   "vllm_weight": 0.13296422862900406,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/58",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -6.2527923583984375
+     ],
+     "hf": -6.2527923583984375,
+     "vllm": -6.252765655517578
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.0027921521104872227
+     ],
+     "hf": -0.0027921521104872227,
+     "vllm": -0.0027658799663186073
+    }
+   },
+   "hf": -6.25000020628795,
+   "vllm": -6.2499997755512595,
+   "difference": -4.307366907596588e-07,
+   "hf_weight": 0.008315777772809455,
+   "vllm_weight": 0.008315779548871756,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/752.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.10073487460613251
+     ],
+     "hf": -0.10073487460613251,
+     "vllm": -0.08945225179195404
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.3507349491119385
+     ],
+     "hf": -2.3507349491119385,
+     "vllm": -2.4644522666931152
+    }
+   },
+   "hf": 2.250000074505806,
+   "vllm": 2.375000014901161,
+   "difference": -0.12499994039535522,
+   "hf_weight": 0.1645164562719925,
+   "vllm_weight": 0.17328819475534185,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/2066.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0068405019119381905
+     ],
+     "hf": -0.0068405019119381905,
+     "vllm": -0.00684286979958415
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.006840705871582
+     ],
+     "hf": -5.006840705871582,
+     "vllm": -5.006843090057373
+    }
+   },
+   "hf": 5.000000203959644,
+   "vllm": 5.000000220257789,
+   "difference": -1.6298145055770874e-08,
+   "hf_weight": 0.4378235031830385,
+   "vllm_weight": 0.437823505188803,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/217",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.7024058103561401
+     ],
+     "hf": -1.7024058103561401,
+     "vllm": -1.314267873764038
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.20240578055381775
+     ],
+     "hf": -0.20240578055381775,
+     "vllm": -0.3142678737640381
+    }
+   },
+   "hf": -1.5000000298023224,
+   "vllm": -1.0,
+   "difference": -0.5000000298023224,
+   "hf_weight": 0.08269734288698503,
+   "vllm_weight": 0.10374862851175862,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/43",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -9.572047565598041e-05
+     ],
+     "hf": -9.572047565598041e-05,
+     "vllm": -8.594620157964528e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.75009536743164
+     ],
+     "hf": -10.75009536743164,
+     "vllm": -10.875085830688477
+    }
+   },
+   "hf": 10.749999646955985,
+   "vllm": 10.874999884486897,
+   "difference": -0.12500023753091227,
+   "hf_weight": 0.9763105250272327,
+   "vllm_weight": 0.9777138135878557,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/172",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.006105699576437473
+     ],
+     "hf": -0.006105699576437473,
+     "vllm": -0.004224543459713459
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.131105899810791
+     ],
+     "hf": -5.131105899810791,
+     "vllm": -5.50422477722168
+    }
+   },
+   "hf": 5.1250002002343535,
+   "vllm": 5.500000233761966,
+   "difference": -0.3750000335276127,
+   "hf_weight": 0.7122322083854619,
+   "vllm_weight": 0.7490872384090552,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/226",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.5796267986297607
+     ],
+     "hf": -2.5796267986297607,
+     "vllm": -2.464700937271118
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.07962670922279358
+     ],
+     "hf": -0.07962670922279358,
+     "vllm": -0.08970087021589279
+    }
+   },
+   "hf": -2.500000089406967,
+   "vllm": -2.3750000670552254,
+   "difference": -0.1250000223517418,
+   "hf_weight": 0.05184546532211627,
+   "vllm_weight": 0.055005287470486296,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/111",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.10051032900810242
+     ],
+     "hf": -0.10051032900810242,
+     "vllm": -0.12728089094161987
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.350510358810425
+     ],
+     "hf": -2.350510358810425,
+     "vllm": -2.1272809505462646
+    }
+   },
+   "hf": 2.2500000298023224,
+   "vllm": 2.0000000596046448,
+   "difference": 0.2499999701976776,
+   "hf_weight": 0.37022540019569045,
+   "vllm_weight": 0.34158251012067886,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/125",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.033880192786455154
+     ],
+     "hf": -0.033880192786455154,
+     "vllm": -0.04325544089078903
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.4088802337646484
+     ],
+     "hf": -3.4088802337646484,
+     "vllm": -3.16825532913208
+    }
+   },
+   "hf": 3.3750000409781933,
+   "vllm": 3.124999888241291,
+   "difference": 0.25000015273690224,
+   "hf_weight": 0.5078118738229306,
+   "vllm_weight": 0.47657964153856414,
+   "hard_match": false,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/counting_and_probability/test/149",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.1374098062515259
+     ],
+     "hf": -1.1374098062515259,
+     "vllm": -1.0542733669281006
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.3874097764492035
+     ],
+     "hf": -0.3874097764492035,
+     "vllm": -0.4292733669281006
+    }
+   },
+   "hf": -0.7500000298023224,
+   "vllm": -0.625,
+   "difference": -0.1250000298023224,
+   "hf_weight": 0.04208772386987289,
+   "vllm_weight": 0.044680866625309915,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2584.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.7017887830734253
+     ],
+     "hf": -1.7017887830734253,
+     "vllm": -1.7018401622772217
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.2017887830734253
+     ],
+     "hf": -0.2017887830734253,
+     "vllm": -0.2018401324748993
+    }
+   },
+   "hf": -1.5,
+   "vllm": -1.5000000298023224,
+   "difference": 2.9802322387695312e-08,
+   "hf_weight": 0.029312228320078352,
+   "vllm_weight": 0.029312227896095295,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/275",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.12734155356884003
+     ],
+     "hf": -0.12734155356884003,
+     "vllm": -0.14315693080425262
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.1273415088653564
+     ],
+     "hf": -2.1273415088653564,
+     "vllm": -2.0181570053100586
+    }
+   },
+   "hf": 1.9999999552965164,
+   "vllm": 1.875000074505806,
+   "difference": 0.12499988079071045,
+   "hf_weight": 0.3415824983910266,
+   "vllm_weight": 0.32766831292586357,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/259",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0014763895887881517
+     ],
+     "hf": -0.0014763895887881517,
+     "vllm": -0.0014855550834909081
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.626476287841797
+     ],
+     "hf": -6.626476287841797,
+     "vllm": -6.626485347747803
+    }
+   },
+   "hf": 6.624999898253009,
+   "vllm": 6.624999792664312,
+   "difference": 1.0558869689702988e-07,
+   "hf_weight": 0.8397339632070671,
+   "vllm_weight": 0.8397339561019596,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/8",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.2522764503955841
+     ],
+     "hf": -0.2522764503955841,
+     "vllm": -0.22576862573623657
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.5022764205932617
+     ],
+     "hf": -1.5022764205932617,
+     "vllm": -1.6007685661315918
+    }
+   },
+   "hf": 1.2499999701976776,
+   "vllm": 1.3749999403953552,
+   "difference": -0.12499997019767761,
+   "hf_weight": 0.2628418379126647,
+   "vllm_weight": 0.275129721408597,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/45",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.018320510163903236
+     ],
+     "hf": -0.018320510163903236,
+     "vllm": -0.01432692352682352
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.018320560455322
+     ],
+     "hf": -4.018320560455322,
+     "vllm": -4.264327049255371
+    }
+   },
+   "hf": 4.000000050291419,
+   "vllm": 4.250000125728548,
+   "difference": -0.25000007543712854,
+   "hf_weight": 0.5851011646031785,
+   "vllm_weight": 0.6150878745888905,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/958",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003413571394048631
+     ],
+     "hf": -0.0003413571394048631,
+     "vllm": -0.00028272447525523603
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.625341415405273
+     ],
+     "hf": -8.625341415405273,
+     "vllm": -8.875282287597656
+    }
+   },
+   "hf": 8.625000058265869,
+   "vllm": 8.874999563122401,
+   "difference": -0.24999950485653244,
+   "hf_weight": 0.8267117860028893,
+   "vllm_weight": 0.8438950625215474,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/297",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.6940295100212097
+     ],
+     "hf": -0.6940295100212097,
+     "vllm": -0.5239039063453674
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.6940295100212097
+     ],
+     "hf": -0.6940295100212097,
+     "vllm": -0.8989039063453674
+    }
+   },
+   "hf": 0.0,
+   "vllm": 0.375,
+   "difference": -0.375,
+   "hf_weight": 0.060086645348177856,
+   "vllm_weight": 0.07159119376511826,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1349.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.5317695140838623
+     ],
+     "hf": -3.5317695140838623,
+     "vllm": -3.7750508785247803
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.03176956996321678
+     ],
+     "hf": -0.03176956996321678,
+     "vllm": -0.025050850585103035
+    }
+   },
+   "hf": -3.4999999441206455,
+   "vllm": -3.7500000279396772,
+   "difference": 0.2500000838190317,
+   "hf_weight": 0.010986942005685358,
+   "vllm_weight": 0.00970847552564081,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/197",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.896818161010742
+     ],
+     "hf": -3.896818161010742,
+     "vllm": -3.8968212604522705
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.0218181349337101
+     ],
+     "hf": -0.0218181349337101,
+     "vllm": -0.021821167320013046
+    }
+   },
+   "hf": -3.875000026077032,
+   "vllm": -3.8750000931322575,
+   "difference": 6.705522537231445e-08,
+   "hf_weight": 0.026759283306716362,
+   "vllm_weight": 0.026759282433549244,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/336",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00025459862081333995
+     ],
+     "hf": -0.00025459862081333995,
+     "vllm": -0.00022837892174720764
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.75025463104248
+     ],
+     "hf": -8.75025463104248,
+     "vllm": -9.000227928161621
+    }
+   },
+   "hf": 8.750000032421667,
+   "vllm": 8.999999549239874,
+   "difference": -0.24999951681820676,
+   "hf_weight": 0.8354835275866166,
+   "vllm_weight": 0.8519527627636968,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/182",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.5799872875213623
+     ],
+     "hf": -2.5799872875213623,
+     "vllm": -2.695908308029175
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.07998728007078171
+     ],
+     "hf": -0.07998728007078171,
+     "vllm": -0.07090827077627182
+    }
+   },
+   "hf": -2.5000000074505806,
+   "vllm": -2.625000037252903,
+   "difference": 0.1250000298023224,
+   "hf_weight": 0.01798620838703505,
+   "vllm_weight": 0.016914911536079394,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/32",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -4.018893241882324
+     ],
+     "hf": -4.018893241882324,
+     "vllm": -4.018894672393799
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.0188931655138731
+     ],
+     "hf": -0.0188931655138731,
+     "vllm": -0.01889445260167122
+    }
+   },
+   "hf": -4.000000076368451,
+   "vllm": -4.000000219792128,
+   "difference": 1.434236764907837e-07,
+   "hf_weight": 0.025178841197699697,
+   "vllm_weight": 0.025178839437542212,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1035.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -5.9126061387360096e-05
+     ],
+     "hf": -5.9126061387360096e-05,
+     "vllm": -6.83045873302035e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -11.625059127807617
+     ],
+     "hf": -11.625059127807617,
+     "vllm": -11.375068664550781
+    }
+   },
+   "hf": 11.62500000174623,
+   "vllm": 11.375000359963451,
+   "difference": 0.24999964178277878,
+   "hf_weight": 0.9553191261172777,
+   "vllm_weight": 0.9496693719209545,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/20",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0009072478278540075
+     ],
+     "hf": -0.0009072478278540075,
+     "vllm": -0.0008180370787158608
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.1259074211120605
+     ],
+     "hf": -7.1259074211120605,
+     "vllm": -7.250818252563477
+    }
+   },
+   "hf": 7.1250001732842065,
+   "vllm": 7.250000215484761,
+   "difference": -0.12500004220055416,
+   "hf_weight": 0.8705972801627494,
+   "vllm_weight": 0.8774768009677866,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/285",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.026523247361183167
+     ],
+     "hf": -0.026523247361183167,
+     "vllm": -0.023461824283003807
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.6515233516693115
+     ],
+     "hf": -3.6515233516693115,
+     "vllm": -3.7734618186950684
+    }
+   },
+   "hf": 3.6250001043081284,
+   "vllm": 3.7499999944120646,
+   "difference": -0.1249998901039362,
+   "hf_weight": 0.5389832380438331,
+   "vllm_weight": 0.5544704686415054,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/77",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.0494372844696045
+     ],
+     "hf": -3.0494372844696045,
+     "vllm": -3.049440383911133
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.04943738505244255
+     ],
+     "hf": -0.04943738505244255,
+     "vllm": -0.04944033548235893
+    }
+   },
+   "hf": -2.999999899417162,
+   "vllm": -3.000000048428774,
+   "difference": 1.4901161193847656e-07,
+   "hf_weight": 0.04084571857348173,
+   "vllm_weight": 0.0408457156545421,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/146",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.2524394690990448
+     ],
+     "hf": -0.2524394690990448,
+     "vllm": -0.22587695717811584
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.5024394989013672
+     ],
+     "hf": -1.5024394989013672,
+     "vllm": -1.6008769273757935
+    }
+   },
+   "hf": 1.2500000298023224,
+   "vllm": 1.3749999701976776,
+   "difference": -0.12499994039535522,
+   "hf_weight": 0.26284184368704366,
+   "vllm_weight": 0.2751297243803856,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/521.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014029949670657516
+     ],
+     "hf": -0.00014029949670657516,
+     "vllm": -0.00013648532330989838
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.625140190124512
+     ],
+     "hf": -10.625140190124512,
+     "vllm": -10.750136375427246
+    }
+   },
+   "hf": 10.624999890627805,
+   "vllm": 10.749999890103936,
+   "difference": -0.12499999947613105,
+   "hf_weight": 0.9284087912412519,
+   "vllm_weight": 0.9324533000175943,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/precalculus/695.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001299296854995191
+     ],
+     "hf": -0.0001299296854995191,
+     "vllm": -0.00015138434537220746
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -11.250129699707031
+     ],
+     "hf": -11.250129699707031,
+     "vllm": -11.000151634216309
+    }
+   },
+   "hf": 11.249999770021532,
+   "vllm": 11.000000249870936,
+   "difference": 0.24999952015059534,
+   "hf_weight": 0.9465966600677465,
+   "vllm_weight": 0.9399133520560484,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/1102.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0013261580606922507
+     ],
+     "hf": -0.0013261580606922507,
+     "vllm": -0.001479484373703599
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.751326084136963
+     ],
+     "hf": -6.751326084136963,
+     "vllm": -6.626479625701904
+    }
+   },
+   "hf": 6.749999926076271,
+   "vllm": 6.625000141328201,
+   "difference": 0.12499978474806994,
+   "hf_weight": 0.6513548368675967,
+   "vllm_weight": 0.6370307910618164,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1339.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001234931987710297
+     ],
+     "hf": -0.0001234931987710297,
+     "vllm": -0.00011443436960689723
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.875123023986816
+     ],
+     "hf": -9.875123023986816,
+     "vllm": -9.875114440917969
+    }
+   },
+   "hf": 9.874999530788045,
+   "vllm": 9.875000006548362,
+   "difference": -4.7576031647622585e-07,
+   "hf_weight": 0.8991213482402868,
+   "vllm_weight": 0.8991213698165265,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1547.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.18028293550014496
+     ],
+     "hf": -0.18028293550014496,
+     "vllm": -0.14323318004608154
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.8052829504013062
+     ],
+     "hf": -1.8052829504013062,
+     "vllm": -2.018233299255371
+    }
+   },
+   "hf": 1.6250000149011612,
+   "vllm": 1.8750001192092896,
+   "difference": -0.25000010430812836,
+   "hf_weight": 0.1259227562501581,
+   "vllm_weight": 0.14033624637218745,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/234",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002795067266561091
+     ],
+     "hf": -0.0002795067266561091,
+     "vllm": -0.000289159914245829
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.625279426574707
+     ],
+     "hf": -8.625279426574707,
+     "vllm": -8.625288963317871
+    }
+   },
+   "hf": 8.624999919848051,
+   "vllm": 8.624999803403625,
+   "difference": 1.1644442565739155e-07,
+   "hf_weight": 0.934395161168966,
+   "vllm_weight": 0.9343951575998951,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/25",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003424296446610242
+     ],
+     "hf": -0.0003424296446610242,
+     "vllm": -0.00043335105874575675
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.25034236907959
+     ],
+     "hf": -8.25034236907959,
+     "vllm": -8.000432968139648
+    }
+   },
+   "hf": 8.249999939434929,
+   "vllm": 7.999999617080903,
+   "difference": 0.25000032235402614,
+   "hf_weight": 0.9219218339489829,
+   "vllm_weight": 0.9124361465937864,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/363",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0014709139941260219
+     ],
+     "hf": -0.0014709139941260219,
+     "vllm": -0.0011761421337723732
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.626471042633057
+     ],
+     "hf": -6.626471042633057,
+     "vllm": -6.876176357269287
+    }
+   },
+   "hf": 6.625000128638931,
+   "vllm": 6.875000215135515,
+   "difference": -0.2500000864965841,
+   "hf_weight": 0.6370307895947936,
+   "vllm_weight": 0.6654105636713539,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/184",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.004227748606353998
+     ],
+     "hf": -0.004227748606353998,
+     "vllm": -0.004246029071509838
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.504227638244629
+     ],
+     "hf": -5.504227638244629,
+     "vllm": -5.504246234893799
+    }
+   },
+   "hf": 5.499999889638275,
+   "vllm": 5.500000205822289,
+   "difference": -3.1618401408195496e-07,
+   "hf_weight": 0.7490872060690754,
+   "vllm_weight": 0.7490872357833466,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1114.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.3495263159275055
+     ],
+     "hf": -0.3495263159275055,
+     "vllm": -0.2820855975151062
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.224526286125183
+     ],
+     "hf": -1.224526286125183,
+     "vllm": -1.407085657119751
+    }
+   },
+   "hf": 0.8749999701976776,
+   "vllm": 1.1250000596046448,
+   "difference": -0.25000008940696716,
+   "hf_weight": 0.09009298573563523,
+   "vllm_weight": 0.10087861768279861,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1338.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.004824070259928703
+     ],
+     "hf": -0.004824070259928703,
+     "vllm": -0.005447306204587221
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.379824161529541
+     ],
+     "hf": -5.379824161529541,
+     "vllm": -5.2554473876953125
+    }
+   },
+   "hf": 5.375000091269612,
+   "vllm": 5.250000081490725,
+   "difference": 0.12500000977888703,
+   "hf_weight": 0.4843800743331883,
+   "vllm_weight": 0.46879061549391515,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/161",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -5.256842136383057
+     ],
+     "hf": -5.256842136383057,
+     "vllm": -5.256844997406006
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.006841922644525766
+     ],
+     "hf": -0.006841922644525766,
+     "vllm": -0.006844764109700918
+    }
+   },
+   "hf": -5.250000213738531,
+   "vllm": -5.250000233296305,
+   "difference": 1.955777406692505e-08,
+   "hf_weight": 0.013636834081960033,
+   "vllm_weight": 0.013636833950425488,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/651",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002951186615973711
+     ],
+     "hf": -0.0002951186615973711,
+     "vllm": -0.00035494225448928773
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.50029468536377
+     ],
+     "hf": -8.50029468536377,
+     "vllm": -8.250354766845703
+    }
+   },
+   "hf": 8.499999566702172,
+   "vllm": 8.249999824591214,
+   "difference": 0.24999974211095832,
+   "hf_weight": 0.8175744311368303,
+   "vllm_weight": 0.7981867498472914,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/978.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.5765063166618347
+     ],
+     "hf": -0.5765063166618347,
+     "vllm": -0.523740291595459
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.8265063166618347
+     ],
+     "hf": -0.8265063166618347,
+     "vllm": -0.898740291595459
+    }
+   },
+   "hf": 0.25,
+   "vllm": 0.375,
+   "difference": -0.125,
+   "hf_weight": 0.06754668575770757,
+   "vllm_weight": 0.07159119376511826,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/483.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.05521874874830246
+     ],
+     "hf": -0.05521874874830246,
+     "vllm": -0.055186256766319275
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.9302186965942383
+     ],
+     "hf": -2.9302186965942383,
+     "vllm": -2.9301862716674805
+    }
+   },
+   "hf": 2.874999947845936,
+   "vllm": 2.875000014901161,
+   "difference": -6.705522537231445e-08,
+   "hf_weight": 0.21206878572161944,
+   "vllm_weight": 0.21206879132393658,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/geometry/1108.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.409255266189575
+     ],
+     "hf": -3.409255266189575,
+     "vllm": -3.409203290939331
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.034255221486091614
+     ],
+     "hf": -0.034255221486091614,
+     "vllm": -0.034203384071588516
+    }
+   },
+   "hf": -3.3750000447034836,
+   "vllm": -3.3749999068677425,
+   "difference": -1.3783574104309082e-07,
+   "hf_weight": 0.011687256750525914,
+   "vllm_weight": 0.011687257546573161,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/199",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.8129329681396484
+     ],
+     "hf": -2.8129329681396484,
+     "vllm": -2.930820941925049
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.06293299049139023
+     ],
+     "hf": -0.06293299049139023,
+     "vllm": -0.05582105740904808
+    }
+   },
+   "hf": -2.749999977648258,
+   "vllm": -2.8749998845160007,
+   "difference": 0.12499990686774254,
+   "hf_weight": 0.04603390366710407,
+   "vllm_weight": 0.04336580189343171,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/104",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.5767868757247925
+     ],
+     "hf": -0.5767868757247925,
+     "vllm": -0.6335298418998718
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.8267868757247925
+     ],
+     "hf": -0.8267868757247925,
+     "vllm": -0.7585298418998718
+    }
+   },
+   "hf": 0.25,
+   "vllm": 0.125,
+   "difference": 0.125,
+   "hf_weight": 0.1778108720649742,
+   "vllm_weight": 0.16885695462509334,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/87",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.011194281280040741
+     ],
+     "hf": -0.011194281280040741,
+     "vllm": -0.009904288686811924
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.511194229125977
+     ],
+     "hf": -4.511194229125977,
+     "vllm": -4.634904384613037
+    }
+   },
+   "hf": 4.499999947845936,
+   "vllm": 4.625000095926225,
+   "difference": -0.12500014808028936,
+   "hf_weight": 0.6442251045652448,
+   "vllm_weight": 0.6584175153284771,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/345",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.006124656647443771
+     ],
+     "hf": -0.006124656647443771,
+     "vllm": -0.006123827304691076
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.131124496459961
+     ],
+     "hf": -5.131124496459961,
+     "vllm": -5.131124019622803
+    }
+   },
+   "hf": 5.124999839812517,
+   "vllm": 5.125000192318112,
+   "difference": -3.525055944919586e-07,
+   "hf_weight": 0.4532618069913599,
+   "vllm_weight": 0.4532618506695426,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/282",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002047805901383981
+     ],
+     "hf": -0.0002047805901383981,
+     "vllm": -0.00022194306075107306
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.875205039978027
+     ],
+     "hf": -8.875205039978027,
+     "vllm": -8.750222206115723
+    }
+   },
+   "hf": 8.875000259387889,
+   "vllm": 8.750000263054972,
+   "difference": 0.12499999633291736,
+   "hf_weight": 0.9416541674861105,
+   "vllm_weight": 0.9381240229383339,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/22",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.2522856295108795
+     ],
+     "hf": -0.2522856295108795,
+     "vllm": -0.3488602042198181
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.5022855997085571
+     ],
+     "hf": -1.5022855997085571,
+     "vllm": -1.223860263824463
+    }
+   },
+   "hf": 1.2499999701976776,
+   "vllm": 0.8750000596046448,
+   "difference": 0.37499991059303284,
+   "hf_weight": 0.2628418379126647,
+   "vllm_weight": 0.22815651052527947,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/202",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001438752660760656
+     ],
+     "hf": -0.0001438752660760656,
+     "vllm": -0.00014399446081370115
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.000144004821777
+     ],
+     "hf": -10.000144004821777,
+     "vllm": -9.875144004821777
+    }
+   },
+   "hf": 10.000000129555701,
+   "vllm": 9.875000010360964,
+   "difference": 0.12500011919473764,
+   "hf_weight": 0.9658995770041493,
+   "vllm_weight": 0.9637799449335707,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/174",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.018939256668091
+     ],
+     "hf": -2.018939256668091,
+     "vllm": -2.3514516353607178
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.14393919706344604
+     ],
+     "hf": -0.14393919706344604,
+     "vllm": -0.10145160555839539
+    }
+   },
+   "hf": -1.8750000596046448,
+   "vllm": -2.2500000298023224,
+   "difference": 0.3749999701976776,
+   "hf_weight": 0.06954174372242379,
+   "vllm_weight": 0.05834584076518613,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/105.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -9.7508447652217e-05
+     ],
+     "hf": -9.7508447652217e-05,
+     "vllm": -0.0001012035645544529
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -14.375097274780273
+     ],
+     "hf": -14.375097274780273,
+     "vllm": -14.375101089477539
+    }
+   },
+   "hf": 14.374999766332621,
+   "vllm": 14.374999885912985,
+   "difference": -1.195803633891046e-07,
+   "hf_weight": 0.9883127396678073,
+   "vllm_weight": 0.9883127403584239,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/211",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.10054008662700653
+     ],
+     "hf": -0.10054008662700653,
+     "vllm": -0.10051647573709488
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.3505401611328125
+     ],
+     "hf": -2.3505401611328125,
+     "vllm": -2.3505165576934814
+    }
+   },
+   "hf": 2.250000074505806,
+   "vllm": 2.2500000819563866,
+   "difference": -7.450580596923828e-09,
+   "hf_weight": 0.1645164562719925,
+   "vllm_weight": 0.1645164567840366,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/69",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.04314948990941048
+     ],
+     "hf": -0.04314948990941048,
+     "vllm": -0.062131524085998535
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.168149471282959
+     ],
+     "hf": -3.168149471282959,
+     "vllm": -2.812131404876709
+    }
+   },
+   "hf": 3.1249999813735485,
+   "vllm": 2.7499998807907104,
+   "difference": 0.37500010058283806,
+   "hf_weight": 0.4765796531545542,
+   "vllm_weight": 0.43014733831295693,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/152",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.033853571861982346
+     ],
+     "hf": -0.033853571861982346,
+     "vllm": -0.029934849590063095
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.408853530883789
+     ],
+     "hf": -3.408853530883789,
+     "vllm": -3.529934883117676
+    }
+   },
+   "hf": 3.3749999590218067,
+   "vllm": 3.5000000335276127,
+   "difference": -0.12500007450580597,
+   "hf_weight": 0.507811863580883,
+   "vllm_weight": 0.5234203575321567,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/139",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -8.987976616481319e-05
+     ],
+     "hf": -8.987976616481319e-05,
+     "vllm": -0.00010609064338495955
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.375089645385742
+     ],
+     "hf": -10.375089645385742,
+     "vllm": -10.250105857849121
+    }
+   },
+   "hf": 10.374999765619577,
+   "vllm": 10.249999767205736,
+   "difference": 0.12499999841384124,
+   "hf_weight": 0.9715639642063543,
+   "vllm_weight": 0.9697854100404728,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/459.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0004936429904773831
+     ],
+     "hf": -0.0004936429904773831,
+     "vllm": -0.00037424711626954377
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.87549352645874
+     ],
+     "hf": -7.87549352645874,
+     "vllm": -8.250373840332031
+    }
+   },
+   "hf": 7.874999883468263,
+   "vllm": 8.249999593215762,
+   "difference": -0.37499970974749885,
+   "hf_weight": 0.7662936173484216,
+   "vllm_weight": 0.7981867312117726,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/48",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.006828307174146175
+     ],
+     "hf": -0.006828307174146175,
+     "vllm": -0.004724885802716017
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.006828308105469
+     ],
+     "hf": -5.006828308105469,
+     "vllm": -5.379724979400635
+    }
+   },
+   "hf": 5.000000000931323,
+   "vllm": 5.375000093597919,
+   "difference": -0.3750000926665962,
+   "hf_weight": 0.4378234781969437,
+   "vllm_weight": 0.48438007462394256,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/251",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.1374835968017578
+     ],
+     "hf": -1.1374835968017578,
+     "vllm": -1.4067976474761963
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.3874836564064026
+     ],
+     "hf": -0.3874836564064026,
+     "vllm": -0.2817976772785187
+    }
+   },
+   "hf": -0.7499999403953552,
+   "vllm": -1.1249999701976776,
+   "difference": 0.3750000298023224,
+   "hf_weight": 0.11596072312311251,
+   "vllm_weight": 0.09807932635392039,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/972.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.1430390477180481
+     ],
+     "hf": -0.1430390477180481,
+     "vllm": -0.12726303935050964
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.0180389881134033
+     ],
+     "hf": -2.0180389881134033,
+     "vllm": -2.127263069152832
+    }
+   },
+   "hf": 1.8749999403953552,
+   "vllm": 2.0000000298023224,
+   "difference": -0.12500008940696716,
+   "hf_weight": 0.14033623558595384,
+   "vllm_weight": 0.14804718913356482,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/156",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0008079125545918941
+     ],
+     "hf": -0.0008079125545918941,
+     "vllm": -0.0005990855861455202
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.375807762145996
+     ],
+     "hf": -7.375807762145996,
+     "vllm": -7.750598907470703
+    }
+   },
+   "hf": 7.374999849591404,
+   "vllm": 7.749999821884558,
+   "difference": -0.3749999722931534,
+   "hf_weight": 0.8840392758505479,
+   "vllm_weight": 0.9019206702168213,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/79",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.2019408494234085
+     ],
+     "hf": -0.2019408494234085,
+     "vllm": -0.14311426877975464
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.701940894126892
+     ],
+     "hf": -1.701940894126892,
+     "vllm": -2.0181143283843994
+    }
+   },
+   "hf": 1.5000000447034836,
+   "vllm": 1.8750000596046448,
+   "difference": -0.3750000149011612,
+   "hf_weight": 0.28776782396895967,
+   "vllm_weight": 0.3276683112844873,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1796.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.5766940116882324
+     ],
+     "hf": -0.5766940116882324,
+     "vllm": -0.7584562301635742
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.8266940116882324
+     ],
+     "hf": -0.8266940116882324,
+     "vllm": -0.6334562301635742
+    }
+   },
+   "hf": 0.25,
+   "vllm": -0.125,
+   "difference": 0.375,
+   "hf_weight": 0.06754668575770757,
+   "vllm_weight": 0.056652420741337466,
+   "hard_match": true,
+   "zero_threshold_match": false
+  },
+  {
+   "item_id": "math/number_theory/test/282",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.04325247183442116
+     ],
+     "hf": -0.04325247183442116,
+     "vllm": -0.03826264664530754
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.168252468109131
+     ],
+     "hf": -3.168252468109131,
+     "vllm": -3.2882626056671143
+    }
+   },
+   "hf": 3.1249999962747097,
+   "vllm": 3.2499999590218067,
+   "difference": -0.12499996274709702,
+   "hf_weight": 0.23370634127762685,
+   "vllm_weight": 0.2450849935319089,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/59",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.224656343460083
+     ],
+     "hf": -1.224656343460083,
+     "vllm": -1.1380507946014404
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.3496563136577606
+     ],
+     "hf": -0.3496563136577606,
+     "vllm": -0.38805079460144043
+    }
+   },
+   "hf": -0.8750000298023224,
+   "vllm": -0.75,
+   "difference": -0.1250000298023224,
+   "hf_weight": 0.10970577415085875,
+   "vllm_weight": 0.11596072006796222,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/counting_and_probability/test/401",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.2819708585739136
+     ],
+     "hf": -0.2819708585739136,
+     "vllm": -0.34937846660614014
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.4069708585739136
+     ],
+     "hf": -1.4069708585739136,
+     "vllm": -1.2243784666061401
+    }
+   },
+   "hf": 1.125,
+   "vllm": 0.875,
+   "difference": 0.25,
+   "hf_weight": 0.10087861497966476,
+   "vllm_weight": 0.0900929869571764,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/722.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.029973259195685387
+     ],
+     "hf": -0.029973259195685387,
+     "vllm": -0.033892638981342316
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.529973268508911
+     ],
+     "hf": -3.529973268508911,
+     "vllm": -3.4088926315307617
+    }
+   },
+   "hf": 3.5000000093132257,
+   "vllm": 3.3749999925494194,
+   "difference": 0.12500001676380634,
+   "hf_weight": 0.26894140548527823,
+   "vllm_weight": 0.25683197436691246,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/170.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -8.701899787411094e-05
+     ],
+     "hf": -8.701899787411094e-05,
+     "vllm": -7.70062324590981e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.875086784362793
+     ],
+     "hf": -10.875086784362793,
+     "vllm": -11.125077247619629
+    }
+   },
+   "hf": 10.874999765364919,
+   "vllm": 11.12500024138717,
+   "difference": -0.25000047602225095,
+   "hf_weight": 0.9362849936519251,
+   "vllm_weight": 0.9433475765756082,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/geometry/802.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.000720956246368587
+     ],
+     "hf": -0.000720956246368587,
+     "vllm": -0.0008025524439290166
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.375720977783203
+     ],
+     "hf": -7.375720977783203,
+     "vllm": -7.250802516937256
+    }
+   },
+   "hf": 7.3750000215368345,
+   "vllm": 7.249999964493327,
+   "difference": 0.1250000570435077,
+   "hf_weight": 0.7185943774692416,
+   "vllm_weight": 0.7057850064068172,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1436.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0026295154821127653
+     ],
+     "hf": -0.0026295154821127653,
+     "vllm": -0.0042466227896511555
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.002629280090332
+     ],
+     "hf": -6.002629280090332,
+     "vllm": -5.504246711730957
+    }
+   },
+   "hf": 5.999999764608219,
+   "vllm": 5.500000088941306,
+   "difference": 0.4999996756669134,
+   "hf_weight": 0.562176450884954,
+   "vllm_weight": 0.4999999897554517,
+   "hard_match": false,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/280",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.7585907578468323
+     ],
+     "hf": -0.7585907578468323,
+     "vllm": -0.7585961818695068
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.6335907578468323
+     ],
+     "hf": -0.6335907578468323,
+     "vllm": -0.6335961818695068
+    }
+   },
+   "hf": -0.125,
+   "vllm": -0.125,
+   "difference": 0.0,
+   "hf_weight": 0.15203224390340267,
+   "vllm_weight": 0.15203224390340267,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/28",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.702009677886963
+     ],
+     "hf": -1.702009677886963,
+     "vllm": -1.4067447185516357
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.20200972259044647
+     ],
+     "hf": -0.20200972259044647,
+     "vllm": -0.28174468874931335
+    }
+   },
+   "hf": -1.4999999552965164,
+   "vllm": -1.1250000298023224,
+   "difference": -0.37499992549419403,
+   "hf_weight": 0.08269734571293413,
+   "vllm_weight": 0.09807932371761377,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/1182",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -7.176141662057489e-05
+     ],
+     "hf": -7.176141662057489e-05,
+     "vllm": -6.603976362384856e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -11.75007152557373
+     ],
+     "hf": -11.75007152557373,
+     "vllm": -11.875065803527832
+    }
+   },
+   "hf": 11.74999976415711,
+   "vllm": 11.874999763764208,
+   "difference": -0.12499999960709829,
+   "hf_weight": 0.9579122638852323,
+   "vllm_weight": 0.9603611531497317,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/395",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.008782332763075829
+     ],
+     "hf": -0.008782332763075829,
+     "vllm": -0.011249330826103687
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.758782386779785
+     ],
+     "hf": -4.758782386779785,
+     "vllm": -4.511249542236328
+    }
+   },
+   "hf": 4.750000054016709,
+   "vllm": 4.500000211410224,
+   "difference": 0.2499998426064849,
+   "hf_weight": 0.40733338593764173,
+   "vllm_weight": 0.3775406735584431,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/274",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.002922432729974389
+     ],
+     "hf": -0.002922432729974389,
+     "vllm": -0.004228104837238789
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.877922534942627
+     ],
+     "hf": -5.877922534942627,
+     "vllm": -5.504228115081787
+    }
+   },
+   "hf": 5.875000102212653,
+   "vllm": 5.500000010244548,
+   "difference": 0.37500009196810424,
+   "hf_weight": 0.7826624906561972,
+   "vllm_weight": 0.7490872174033852,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/768",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.6937387585639954
+     ],
+     "hf": -0.6937387585639954,
+     "vllm": -0.6937845349311829
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.6937387585639954
+     ],
+     "hf": -0.6937387585639954,
+     "vllm": -0.6937845349311829
+    }
+   },
+   "hf": 0.0,
+   "vllm": 0.0,
+   "difference": 0.0,
+   "hf_weight": 0.060086645348177856,
+   "vllm_weight": 0.060086645348177856,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1655.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.003691170597448945
+     ],
+     "hf": -0.003691170597448945,
+     "vllm": -0.003275507828220725
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.62869119644165
+     ],
+     "hf": -5.62869119644165,
+     "vllm": -5.753275394439697
+    }
+   },
+   "hf": 5.6250000258442014,
+   "vllm": 5.7499998866114765,
+   "difference": -0.1249998607672751,
+   "hf_weight": 0.5156198976090244,
+   "vllm_weight": 0.53120933797643,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/284",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00610747653990984
+     ],
+     "hf": -0.00610747653990984,
+     "vllm": -0.0099415872246027
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.131107330322266
+     ],
+     "hf": -5.131107330322266,
+     "vllm": -4.634941577911377
+    }
+   },
+   "hf": 5.124999853782356,
+   "vllm": 4.624999990686774,
+   "difference": 0.49999986309558153,
+   "hf_weight": 0.7122321728814948,
+   "vllm_weight": 0.658417503494096,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/73",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.004740547388792038
+     ],
+     "hf": -0.004740547388792038,
+     "vllm": -0.0047404286451637745
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.3797407150268555
+     ],
+     "hf": -5.3797407150268555,
+     "vllm": -5.379740238189697
+    }
+   },
+   "hf": 5.375000167638063,
+   "vllm": 5.3749998095445335,
+   "difference": 3.580935299396515e-07,
+   "hf_weight": 0.7371581822976612,
+   "vllm_weight": 0.7371581476062753,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/50",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00013720047718379647
+     ],
+     "hf": -0.00013720047718379647,
+     "vllm": -0.00012408917245920748
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.625137329101562
+     ],
+     "hf": -9.625137329101562,
+     "vllm": -9.750123977661133
+    }
+   },
+   "hf": 9.625000128624379,
+   "vllm": 9.749999888488674,
+   "difference": -0.1249997598642949,
+   "hf_weight": 0.9591542873028793,
+   "vllm_weight": 0.961533806573948,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/661.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0053656138479709625
+     ],
+     "hf": -0.0053656138479709625,
+     "vllm": -0.0060570016503334045
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.25536584854126
+     ],
+     "hf": -5.25536584854126,
+     "vllm": -5.131056785583496
+    }
+   },
+   "hf": 5.250000234693289,
+   "vllm": 5.124999783933163,
+   "difference": 0.12500045076012611,
+   "hf_weight": 0.468790634569624,
+   "vllm_weight": 0.45326180006747363,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2593.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00039545822073705494
+     ],
+     "hf": -0.00039545822073705494,
+     "vllm": -0.000328367663314566
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.125395774841309
+     ],
+     "hf": -8.125395774841309,
+     "vllm": -8.375328063964844
+    }
+   },
+   "hf": 8.125000316620572,
+   "vllm": 8.37499969630153,
+   "difference": -0.24999937968095765,
+   "hf_weight": 0.7879312078177223,
+   "vllm_weight": 0.8080671767491114,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/313",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0060407682321965694
+     ],
+     "hf": -0.0060407682321965694,
+     "vllm": -0.005342136137187481
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.131040573120117
+     ],
+     "hf": -5.131040573120117,
+     "vllm": -5.25534200668335
+    }
+   },
+   "hf": 5.124999804887921,
+   "vllm": 5.249999870546162,
+   "difference": -0.1250000656582415,
+   "hf_weight": 0.712232167870854,
+   "vllm_weight": 0.7248702667971169,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/counting_and_probability/339.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.008752081543207169
+     ],
+     "hf": -0.008752081543207169,
+     "vllm": -0.008746291510760784
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.75875186920166
+     ],
+     "hf": -4.75875186920166,
+     "vllm": -4.758746147155762
+    }
+   },
+   "hf": 4.749999787658453,
+   "vllm": 4.749999855645001,
+   "difference": -6.798654794692993e-08,
+   "hf_weight": 0.4073333537864827,
+   "vllm_weight": 0.4073333619928974,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/137",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.1604878157377243
+     ],
+     "hf": -0.1604878157377243,
+     "vllm": -0.2017037272453308
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.9104877710342407
+     ],
+     "hf": -1.9104877710342407,
+     "vllm": -1.7017037868499756
+    }
+   },
+   "hf": 1.7499999552965164,
+   "vllm": 1.5000000596046448,
+   "difference": 0.24999989569187164,
+   "hf_weight": 0.3140505439886669,
+   "vllm_weight": 0.2877678254960121,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/815",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.000573351513594389
+     ],
+     "hf": -0.000573351513594389,
+     "vllm": -0.0005807381821796298
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.62557315826416
+     ],
+     "hf": -7.62557315826416,
+     "vllm": -7.625580787658691
+    }
+   },
+   "hf": 7.624999806750566,
+   "vllm": 7.625000049476512,
+   "difference": -2.427259460091591e-07,
+   "hf_weight": 0.7431679738602224,
+   "vllm_weight": 0.7431679970246919,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/geometry/test/221",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.003290122374892235
+     ],
+     "hf": -0.003290122374892235,
+     "vllm": -0.003712073899805546
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.753290176391602
+     ],
+     "hf": -5.753290176391602,
+     "vllm": -5.628712177276611
+    }
+   },
+   "hf": 5.750000054016709,
+   "vllm": 5.625000103376806,
+   "difference": 0.12499995063990355,
+   "hf_weight": 0.5312093588205559,
+   "vllm_weight": 0.5156199072911417,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/589",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.464498996734619
+     ],
+     "hf": -2.464498996734619,
+     "vllm": -2.5793895721435547
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.08949901908636093
+     ],
+     "hf": -0.08949901908636093,
+     "vllm": -0.07938966900110245
+    }
+   },
+   "hf": -2.374999977648258,
+   "vllm": -2.4999999031424522,
+   "difference": 0.12499992549419403,
+   "hf_weight": 0.019124035357653606,
+   "vllm_weight": 0.01798620930821691,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/46",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001731960946926847
+     ],
+     "hf": -0.0001731960946926847,
+     "vllm": -0.0001517419150331989
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.125173568725586
+     ],
+     "hf": -10.125173568725586,
+     "vllm": -10.125151634216309
+    }
+   },
+   "hf": 10.125000372630893,
+   "vllm": 10.124999892301275,
+   "difference": 4.80329617857933e-07,
+   "hf_weight": 0.9099070143067131,
+   "vllm_weight": 0.9099069946189031,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/846.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0016301688738167286
+     ],
+     "hf": -0.0016301688738167286,
+     "vllm": -0.002057222882285714
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.5016303062438965
+     ],
+     "hf": -6.5016303062438965,
+     "vllm": -6.252057075500488
+    }
+   },
+   "hf": 6.50000013737008,
+   "vllm": 6.249999852618203,
+   "difference": 0.2500002847518772,
+   "hf_weight": 0.6224593272622978,
+   "vllm_weight": 0.5926665615356816,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/1053",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0004354958946350962
+     ],
+     "hf": -0.0004354958946350962,
+     "vllm": -0.00047302976599894464
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.125435829162598
+     ],
+     "hf": -8.125435829162598,
+     "vllm": -8.000473022460938
+    }
+   },
+   "hf": 8.125000333267963,
+   "vllm": 7.9999999926949386,
+   "difference": 0.125000340573024,
+   "hf_weight": 0.7879312092085753,
+   "vllm_weight": 0.7772998457508158,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/19",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.062130965292453766
+     ],
+     "hf": -0.062130965292453766,
+     "vllm": -0.04873301088809967
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.812130928039551
+     ],
+     "hf": -2.812130928039551,
+     "vllm": -3.0487329959869385
+    }
+   },
+   "hf": 2.749999962747097,
+   "vllm": 2.999999985098839,
+   "difference": -0.2500000223517418,
+   "hf_weight": 0.4301473483575565,
+   "vllm_weight": 0.4610167818578844,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/954.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003784178989008069
+     ],
+     "hf": -0.0003784178989008069,
+     "vllm": -0.00034731553751043975
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.125378608703613
+     ],
+     "hf": -8.125378608703613,
+     "vllm": -8.250347137451172
+    }
+   },
+   "hf": 8.125000190804712,
+   "vllm": 8.249999821913661,
+   "difference": -0.12499963110894896,
+   "hf_weight": 0.7879311973060826,
+   "vllm_weight": 0.7981867496316353,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2199.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -6.16293036728166e-05
+     ],
+     "hf": -6.16293036728166e-05,
+     "vllm": -6.16293036728166e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -12.500061988830566
+     ],
+     "hf": -12.500061988830566,
+     "vllm": -12.500061988830566
+    }
+   },
+   "hf": 12.500000359526894,
+   "vllm": 12.500000359526894,
+   "difference": 0.0,
+   "hf_weight": 0.970687771932179,
+   "vllm_weight": 0.970687771932179,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/precalculus/779.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -4.883387565612793
+     ],
+     "hf": -4.883387565612793,
+     "vllm": -5.0074143409729
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.008387577719986439
+     ],
+     "hf": -0.008387577719986439,
+     "vllm": -0.007414560765028
+    }
+   },
+   "hf": -4.8749999878928065,
+   "vllm": -4.999999780207872,
+   "difference": 0.12499979231506586,
+   "hf_weight": 0.005554924265106401,
+   "vllm_weight": 0.005220125820509769,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/122",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.168804407119751
+     ],
+     "hf": -3.168804407119751,
+     "vllm": -3.168858528137207
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.043804410845041275
+     ],
+     "hf": -0.043804410845041275,
+     "vllm": -0.043858494609594345
+    }
+   },
+   "hf": -3.1249999962747097,
+   "vllm": -3.1250000335276127,
+   "difference": 3.725290298461914e-08,
+   "hf_weight": 0.03846619274169877,
+   "vllm_weight": 0.038466192052770694,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/844",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.20180535316467285
+     ],
+     "hf": -0.20180535316467285,
+     "vllm": -0.20185630023479462
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.7018053531646729
+     ],
+     "hf": -1.7018053531646729,
+     "vllm": -1.701856255531311
+    }
+   },
+   "hf": 1.5,
+   "vllm": 1.4999999552965164,
+   "difference": 4.470348358154297e-08,
+   "hf_weight": 0.11920291305053711,
+   "vllm_weight": 0.11920291070374779,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/303",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -9.786603914108127e-05
+     ],
+     "hf": -9.786603914108127e-05,
+     "vllm": -0.0001147919538198039
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -12.37509822845459
+     ],
+     "hf": -12.37509822845459,
+     "vllm": -12.000114440917969
+    }
+   },
+   "hf": 12.375000362415449,
+   "vllm": 11.999999648964149,
+   "difference": 0.3750007134512998,
+   "hf_weight": 0.9688561723546395,
+   "vllm_weight": 0.9626731032783963,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/76",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.04341936483979225
+     ],
+     "hf": -0.04341936483979225,
+     "vllm": -0.033970076590776443
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.168419361114502
+     ],
+     "hf": -3.168419361114502,
+     "vllm": -3.4089701175689697
+    }
+   },
+   "hf": 3.1249999962747097,
+   "vllm": 3.3750000409781933,
+   "difference": -0.2500000447034836,
+   "hf_weight": 0.47657965501311256,
+   "vllm_weight": 0.5078118738229306,
+   "hard_match": false,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1251.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.003718368476256728
+     ],
+     "hf": -0.003718368476256728,
+     "vllm": -0.003720743814483285
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.628718376159668
+     ],
+     "hf": -5.628718376159668,
+     "vllm": -5.628720760345459
+    }
+   },
+   "hf": 5.625000007683411,
+   "vllm": 5.625000016530976,
+   "difference": -8.847564458847046e-09,
+   "hf_weight": 0.5156198953411412,
+   "vllm_weight": 0.5156198964460074,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/208",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.8266347646713257
+     ],
+     "hf": -0.8266347646713257,
+     "vllm": -0.8266012072563171
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.5766347646713257
+     ],
+     "hf": -0.5766347646713257,
+     "vllm": -0.5766012072563171
+    }
+   },
+   "hf": -0.25,
+   "vllm": -0.25,
+   "difference": 0.0,
+   "hf_weight": 0.144148855215788,
+   "vllm_weight": 0.144148855215788,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/68",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.9749206304550171
+     ],
+     "hf": -0.9749206304550171,
+     "vllm": -1.407003402709961
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.4749206304550171
+     ],
+     "hf": -0.4749206304550171,
+     "vllm": -0.28200340270996094
+    }
+   },
+   "hf": -0.5,
+   "vllm": -1.125,
+   "difference": 0.625,
+   "hf_weight": 0.129402733585131,
+   "vllm_weight": 0.09807932503576706,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/181",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00034278715611435473
+     ],
+     "hf": -0.00034278715611435473,
+     "vllm": -0.0004328744253143668
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.12534236907959
+     ],
+     "hf": -8.12534236907959,
+     "vllm": -7.875432968139648
+    }
+   },
+   "hf": 8.124999581923475,
+   "vllm": 7.875000093714334,
+   "difference": 0.24999948820914142,
+   "hf_weight": 0.7879311464353826,
+   "vllm_weight": 0.7662936361746647,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/149",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00030071981018409133
+     ],
+     "hf": -0.00030071981018409133,
+     "vllm": -0.00027533553657121956
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.375300407409668
+     ],
+     "hf": -8.375300407409668,
+     "vllm": -8.500275611877441
+    }
+   },
+   "hf": 8.374999687599484,
+   "vllm": 8.50000027634087,
+   "difference": -0.1250005887413863,
+   "hf_weight": 0.9263037208388805,
+   "vllm_weight": 0.9304582655795601,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/856",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.6938208341598511
+     ],
+     "hf": -0.6938208341598511,
+     "vllm": -0.89887535572052
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.6938208341598511
+     ],
+     "hf": -0.6938208341598511,
+     "vllm": -0.52387535572052
+    }
+   },
+   "hf": 0.0,
+   "vllm": -0.375,
+   "difference": 0.375,
+   "hf_weight": 0.060086645348177856,
+   "vllm_weight": 0.05033062851323923,
+   "hard_match": true,
+   "zero_threshold_match": false
+  },
+  {
+   "item_id": "kk/test/5/296",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003846143954433501
+     ],
+     "hf": -0.0003846143954433501,
+     "vllm": -0.00038425691309385
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.125384330749512
+     ],
+     "hf": -8.125384330749512,
+     "vllm": -8.125384330749512
+    }
+   },
+   "hf": 8.124999716354068,
+   "vllm": 8.125000073836418,
+   "difference": -3.574823495000601e-07,
+   "hf_weight": 0.9173026479088101,
+   "vllm_weight": 0.9173026614678464,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/552",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.05513596534729
+     ],
+     "hf": -1.05513596534729,
+     "vllm": -0.899468719959259
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.43013593554496765
+     ],
+     "hf": -0.43013593554496765,
+     "vllm": -0.524468719959259
+    }
+   },
+   "hf": -0.6250000298023224,
+   "vllm": -0.375,
+   "difference": -0.2500000298023224,
+   "hf_weight": 0.0446808659892615,
+   "vllm_weight": 0.05033062851323923,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/362",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014041867689229548
+     ],
+     "hf": -0.00014041867689229548,
+     "vllm": -0.00012337400403339416
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.125140190124512
+     ],
+     "hf": -10.125140190124512,
+     "vllm": -10.250123023986816
+    }
+   },
+   "hf": 10.12499977144762,
+   "vllm": 10.249999649982783,
+   "difference": -0.12499987853516359,
+   "hf_weight": 0.909906989665338,
+   "vllm_weight": 0.9149009347144901,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/255.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014518637908622622
+     ],
+     "hf": -0.00014518637908622622,
+     "vllm": -0.00011765264935093
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.750144958496094
+     ],
+     "hf": -9.750144958496094,
+     "vllm": -10.125117301940918
+    }
+   },
+   "hf": 9.749999772117008,
+   "vllm": 10.124999649291567,
+   "difference": -0.3749998771745595,
+   "hf_weight": 0.8933093870509102,
+   "vllm_weight": 0.9099069846583897,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/208",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0006448334897868335
+     ],
+     "hf": -0.0006448334897868335,
+     "vllm": -0.0005382042727433145
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.625644683837891
+     ],
+     "hf": -7.625644683837891,
+     "vllm": -7.875538349151611
+    }
+   },
+   "hf": 7.624999850348104,
+   "vllm": 7.875000144878868,
+   "difference": -0.2500002945307642,
+   "hf_weight": 0.8962513678213195,
+   "vllm_weight": 0.9073122289406478,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/75",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.1432938128709793
+     ],
+     "hf": -0.1432938128709793,
+     "vllm": -0.12745994329452515
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.018293857574463
+     ],
+     "hf": -2.018293857574463,
+     "vllm": -2.12746000289917
+    }
+   },
+   "hf": 1.8750000447034836,
+   "vllm": 2.0000000596046448,
+   "difference": -0.1250000149011612,
+   "hf_weight": 0.3276683096431111,
+   "vllm_weight": 0.34158251012067886,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/46",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.2256961315870285
+     ],
+     "hf": -0.2256961315870285,
+     "vllm": -0.4291018545627594
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.600696086883545
+     ],
+     "hf": -1.600696086883545,
+     "vllm": -1.054101824760437
+    }
+   },
+   "hf": 1.3749999552965164,
+   "vllm": 0.6249999701976776,
+   "difference": 0.7499999850988388,
+   "hf_weight": 0.2751297228944913,
+   "vllm_weight": 0.20689404927434718,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2159.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00029690624796785414
+     ],
+     "hf": -0.00029690624796785414,
+     "vllm": -0.00026222606538794935
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.500296592712402
+     ],
+     "hf": -8.500296592712402,
+     "vllm": -8.625262260437012
+    }
+   },
+   "hf": 8.499999686464434,
+   "vllm": 8.625000034371624,
+   "difference": -0.12500034790718928,
+   "hf_weight": 0.8175744400678902,
+   "vllm_weight": 0.8267117842913516,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/43",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.11307863891124725
+     ],
+     "hf": -0.11307863891124725,
+     "vllm": -0.11307299882173538
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.2380785942077637
+     ],
+     "hf": -2.2380785942077637,
+     "vllm": -2.2380731105804443
+    }
+   },
+   "hf": 2.1249999552965164,
+   "vllm": 2.125000111758709,
+   "difference": -1.564621925354004e-07,
+   "hf_weight": 0.3557748924463388,
+   "vllm_weight": 0.3557749103768373,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/1365.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -6.253267288208008
+     ],
+     "hf": -6.253267288208008,
+     "vllm": -6.253115653991699
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.003267190419137478
+     ],
+     "hf": -0.003267190419137478,
+     "vllm": -0.0031158016063272953
+    }
+   },
+   "hf": -6.25000009778887,
+   "vllm": -6.249999852385372,
+   "difference": -2.454034984111786e-07,
+   "hf_weight": 0.002800926591889227,
+   "vllm_weight": 0.002800926934605222,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/1407.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0068259392865002155
+     ],
+     "hf": -0.0068259392865002155,
+     "vllm": -0.008714384399354458
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.006825923919678
+     ],
+     "hf": -5.006825923919678,
+     "vllm": -4.758714199066162
+    }
+   },
+   "hf": 4.9999999846331775,
+   "vllm": 4.749999814666808,
+   "difference": 0.25000016996636987,
+   "hf_weight": 0.4378234761911793,
+   "vllm_weight": 0.40733335704656526,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/224",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003289635351393372
+     ],
+     "hf": -0.0003289635351393372,
+     "vllm": -0.00030596344731748104
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.25032901763916
+     ],
+     "hf": -8.25032901763916,
+     "vllm": -8.375306129455566
+    }
+   },
+   "hf": 8.25000005410402,
+   "vllm": 8.375000166008249,
+   "difference": -0.1250001119042281,
+   "hf_weight": 0.9219218380760359,
+   "vllm_weight": 0.9263037371681988,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/220",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.0191116333007812
+     ],
+     "hf": -2.0191116333007812,
+     "vllm": -1.9114981889724731
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.14411157369613647
+     ],
+     "hf": -0.14411157369613647,
+     "vllm": -0.16149818897247314
+    }
+   },
+   "hf": -1.8750000596046448,
+   "vllm": -1.75,
+   "difference": -0.12500005960464478,
+   "hf_weight": 0.06954174372242379,
+   "vllm_weight": 0.07369627091400874,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/163",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00010215714428341016
+     ],
+     "hf": -0.00010215714428341016,
+     "vllm": -9.881961887003854e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -11.750102043151855
+     ],
+     "hf": -11.750102043151855,
+     "vllm": -12.000099182128906
+    }
+   },
+   "hf": 11.749999886007572,
+   "vllm": 12.000000362510036,
+   "difference": -0.25000047650246415,
+   "hf_weight": 0.9579122663415157,
+   "vllm_weight": 0.9626731160985302,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/115",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0008868813747540116
+     ],
+     "hf": -0.0008868813747540116,
+     "vllm": -0.001261987374164164
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.125886917114258
+     ],
+     "hf": -7.125886917114258,
+     "vllm": -6.751262187957764
+    }
+   },
+   "hf": 7.125000035739504,
+   "vllm": 6.7500002005835995,
+   "difference": 0.3749998351559043,
+   "hf_weight": 0.8705972724150173,
+   "vllm_weight": 0.8479677735885158,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/249",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00022146634000819176
+     ],
+     "hf": -0.00022146634000819176,
+     "vllm": -0.0002115741081070155
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.000221252441406
+     ],
+     "hf": -9.000221252441406,
+     "vllm": -9.000211715698242
+    }
+   },
+   "hf": 8.999999786101398,
+   "vllm": 9.000000141590135,
+   "difference": -3.554887371137738e-07,
+   "hf_weight": 0.8519527777012798,
+   "vllm_weight": 0.8519528001200407,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/1014.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.000910225382540375
+     ],
+     "hf": -0.000910225382540375,
+     "vllm": -0.0009033175301738083
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.12591028213501
+     ],
+     "hf": -7.12591028213501,
+     "vllm": -7.125903129577637
+    }
+   },
+   "hf": 7.125000056752469,
+   "vllm": 7.124999812047463,
+   "difference": 2.44705006480217e-07,
+   "hf_weight": 0.6926419709846011,
+   "vllm_weight": 0.6926419449370896,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/230",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.014290611259639263
+     ],
+     "hf": -0.014290611259639263,
+     "vllm": -0.01429437194019556
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.264290809631348
+     ],
+     "hf": -4.264290809631348,
+     "vllm": -4.264294147491455
+    }
+   },
+   "hf": 4.250000198371708,
+   "vllm": 4.2499997755512595,
+   "difference": 4.2282044887542725e-07,
+   "hf_weight": 0.6150878831881982,
+   "vllm_weight": 0.615087833135816,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2391.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.239093542098999
+     ],
+     "hf": -2.239093542098999,
+     "vllm": -2.1281750202178955
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.11409346759319305
+     ],
+     "hf": -0.11409346759319305,
+     "vllm": -0.12817497551441193
+    }
+   },
+   "hf": -2.125000074505806,
+   "vllm": -2.0000000447034836,
+   "difference": -0.1250000298023224,
+   "hf_weight": 0.021615330167737694,
+   "vllm_weight": 0.022977367489966097,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/105",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.9112846851348877
+     ],
+     "hf": -1.9112846851348877,
+     "vllm": -2.1280112266540527
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.16128474473953247
+     ],
+     "hf": -0.16128474473953247,
+     "vllm": -0.12801115214824677
+    }
+   },
+   "hf": -1.7499999403953552,
+   "vllm": -2.000000074505806,
+   "difference": 0.25000013411045074,
+   "hf_weight": 0.0736962729484682,
+   "vllm_weight": 0.06560483626016127,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/139",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0008117241668514907
+     ],
+     "hf": -0.0008117241668514907,
+     "vllm": -0.0009178477921523154
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.250811576843262
+     ],
+     "hf": -7.250811576843262,
+     "vllm": -7.125917911529541
+    }
+   },
+   "hf": 7.24999985267641,
+   "vllm": 7.125000063737389,
+   "difference": 0.12499978893902153,
+   "hf_weight": 0.8774767814647931,
+   "vllm_weight": 0.8705972739921054,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/27",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0006275591440498829
+     ],
+     "hf": -0.0006275591440498829,
+     "vllm": -0.0005647733341902494
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.500627517700195
+     ],
+     "hf": -7.500627517700195,
+     "vllm": -7.6255645751953125
+    }
+   },
+   "hf": 7.499999958556145,
+   "vllm": 7.624999801861122,
+   "difference": -0.12499984330497682,
+   "hf_weight": 0.8902942258264005,
+   "vllm_weight": 0.8962513655670421,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/694.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -7.998623186722398e-05
+     ],
+     "hf": -7.998623186722398e-05,
+     "vllm": -8.391981828026474e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -12.000080108642578
+     ],
+     "hf": -12.000080108642578,
+     "vllm": -12.000083923339844
+    }
+   },
+   "hf": 12.000000122410711,
+   "vllm": 12.000000003521563,
+   "difference": 1.1888914741575718e-07,
+   "hf_weight": 0.9626731117847148,
+   "vllm_weight": 0.9626731096486578,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/704",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00011491115583339706
+     ],
+     "hf": -0.00011491115583339706,
+     "vllm": -0.00011789103882620111
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.000114440917969
+     ],
+     "hf": -10.000114440917969,
+     "vllm": -10.000118255615234
+    }
+   },
+   "hf": 9.999999529762135,
+   "vllm": 10.000000364576408,
+   "difference": -8.348142728209496e-07,
+   "hf_weight": 0.9046505074493694,
+   "vllm_weight": 0.904650543454054,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1761.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014494798961095512
+     ],
+     "hf": -0.00014494798961095512,
+     "vllm": -0.00013433984713628888
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.750144958496094
+     ],
+     "hf": -10.750144958496094,
+     "vllm": -11.000134468078613
+    }
+   },
+   "hf": 10.750000010506483,
+   "vllm": 11.000000128231477,
+   "difference": -0.2500001177249942,
+   "hf_weight": 0.9324533038093199,
+   "vllm_weight": 0.9399133486211786,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/113",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.06223928928375244
+     ],
+     "hf": -0.06223928928375244,
+     "vllm": -0.06223144754767418
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.812239170074463
+     ],
+     "hf": -2.812239170074463,
+     "vllm": -2.8122315406799316
+    }
+   },
+   "hf": 2.7499998807907104,
+   "vllm": 2.7500000931322575,
+   "difference": -2.123415470123291e-07,
+   "hf_weight": 0.43014733831295693,
+   "vllm_weight": 0.4301473643376015,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/236",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00535197788849473
+     ],
+     "hf": -0.00535197788849473,
+     "vllm": -0.0060462187975645065
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.255352020263672
+     ],
+     "hf": -5.255352020263672,
+     "vllm": -5.131046295166016
+    }
+   },
+   "hf": 5.250000042375177,
+   "vllm": 5.125000076368451,
+   "difference": 0.12499996600672603,
+   "hf_weight": 0.7248702839313357,
+   "vllm_weight": 0.7122321956918396,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/counting_and_probability/10.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.000163541772053577
+     ],
+     "hf": -0.000163541772053577,
+     "vllm": -0.0001408954558428377
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.375163078308105
+     ],
+     "hf": -9.375163078308105,
+     "vllm": -9.625141143798828
+    }
+   },
+   "hf": 9.374999536536052,
+   "vllm": 9.625000248342985,
+   "difference": -0.2500007118069334,
+   "hf_weight": 0.874077200253969,
+   "vllm_weight": 0.8872045975921826,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/158",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0022977397311478853
+     ],
+     "hf": -0.0022977397311478853,
+     "vllm": -0.002300832187756896
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.127297878265381
+     ],
+     "hf": -6.127297878265381,
+     "vllm": -6.12730073928833
+    }
+   },
+   "hf": 6.125000138534233,
+   "vllm": 6.124999907100573,
+   "difference": 2.314336597919464e-07,
+   "hf_weight": 0.8031738101043843,
+   "vllm_weight": 0.8031737918112143,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2277.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00047100416850298643
+     ],
+     "hf": -0.00047100416850298643,
+     "vllm": -0.0005278385942801833
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.875471115112305
+     ],
+     "hf": -7.875471115112305,
+     "vllm": -7.750527858734131
+    }
+   },
+   "hf": 7.875000110943802,
+   "vllm": 7.750000020139851,
+   "difference": 0.12500009080395103,
+   "hf_weight": 0.7662936377174576,
+   "vllm_weight": 0.7549149729211445,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/741",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0037939015310257673
+     ],
+     "hf": -0.0037939015310257673,
+     "vllm": -0.0029554758220911026
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.628793716430664
+     ],
+     "hf": -5.628793716430664,
+     "vllm": -5.877955436706543
+    }
+   },
+   "hf": 5.624999814899638,
+   "vllm": 5.874999960884452,
+   "difference": -0.25000014598481357,
+   "hf_weight": 0.5156198712666872,
+   "vllm_weight": 0.5467381259623408,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/296",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014602071314584464
+     ],
+     "hf": -0.00014602071314584464,
+     "vllm": -0.0001538873475510627
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.00014591217041
+     ],
+     "hf": -10.00014591217041,
+     "vllm": -10.000153541564941
+    }
+   },
+   "hf": 9.999999891457264,
+   "vllm": 9.99999965421739,
+   "difference": 2.3723987396806479e-07,
+   "hf_weight": 0.9658995730829555,
+   "vllm_weight": 0.9658995691759007,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1730.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003321811091154814
+     ],
+     "hf": -0.0003321811091154814,
+     "vllm": -0.0002840353990904987
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.37533187866211
+     ],
+     "hf": -8.37533187866211,
+     "vllm": -8.625284194946289
+    }
+   },
+   "hf": 8.374999697552994,
+   "vllm": 8.625000159547199,
+   "difference": -0.25000046199420467,
+   "hf_weight": 0.8080671768461591,
+   "vllm_weight": 0.8267117932576409,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/36",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.22586430609226227
+     ],
+     "hf": -0.22586430609226227,
+     "vllm": -0.20185795426368713
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.600864291191101
+     ],
+     "hf": -1.600864291191101,
+     "vllm": -1.7018579244613647
+    }
+   },
+   "hf": 1.3749999850988388,
+   "vllm": 1.4999999701976776,
+   "difference": -0.1249999850988388,
+   "hf_weight": 0.27512972586627993,
+   "vllm_weight": 0.28776781633369775,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/129",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -4.019038677215576
+     ],
+     "hf": -4.019038677215576,
+     "vllm": -4.019038677215576
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.019038792699575424
+     ],
+     "hf": -0.019038792699575424,
+     "vllm": -0.019038910046219826
+    }
+   },
+   "hf": -3.9999998845160007,
+   "vllm": -3.9999997671693563,
+   "difference": -1.1734664440155029e-07,
+   "hf_weight": 0.025178843552196257,
+   "vllm_weight": 0.025178844992325325,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/134.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.10054418444633484
+     ],
+     "hf": -0.10054418444633484,
+     "vllm": -0.08929789066314697
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.3505442142486572
+     ],
+     "hf": -2.3505442142486572,
+     "vllm": -2.4642977714538574
+    }
+   },
+   "hf": 2.2500000298023224,
+   "vllm": 2.3749998807907104,
+   "difference": -0.12499985098838806,
+   "hf_weight": 0.1645164531997279,
+   "vllm_weight": 0.17328818514905095,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/865",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -9.226373367710039e-05
+     ],
+     "hf": -9.226373367710039e-05,
+     "vllm": -9.274052717955783e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -13.250092506408691
+     ],
+     "hf": -13.250092506408691,
+     "vllm": -13.125092506408691
+    }
+   },
+   "hf": 13.250000242675014,
+   "vllm": 13.124999765881512,
+   "difference": 0.12500047679350246,
+   "hf_weight": 0.9796676473722057,
+   "vllm_weight": 0.9783846629546885,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/174",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.001611483283340931
+     ],
+     "hf": -0.001611483283340931,
+     "vllm": -0.0020475867204368114
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.501611709594727
+     ],
+     "hf": -6.501611709594727,
+     "vllm": -6.252047538757324
+    }
+   },
+   "hf": 6.500000226311386,
+   "vllm": 6.249999952036887,
+   "difference": 0.2500002742744982,
+   "hf_weight": 0.8311430662224807,
+   "vllm_weight": 0.8128673168813195,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/42",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.1004931852221489
+     ],
+     "hf": -0.1004931852221489,
+     "vllm": -0.11315454542636871
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.3504931926727295
+     ],
+     "hf": -2.3504931926727295,
+     "vllm": -2.238154649734497
+    }
+   },
+   "hf": 2.2500000074505806,
+   "vllm": 2.1250001043081284,
+   "difference": 0.12499990314245224,
+   "hf_weight": 0.37022539758994055,
+   "vllm_weight": 0.35577490952300395,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/112",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00029845553217455745
+     ],
+     "hf": -0.00029845553217455745,
+     "vllm": -0.0002975021197926253
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.375298500061035
+     ],
+     "hf": -8.375298500061035,
+     "vllm": -8.375297546386719
+    }
+   },
+   "hf": 8.37500004452886,
+   "vllm": 8.375000044266926,
+   "difference": 2.6193447411060333e-10,
+   "hf_weight": 0.926303733021796,
+   "vllm_weight": 0.9263037330128556,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/121",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0007444233051501215
+     ],
+     "hf": -0.0007444233051501215,
+     "vllm": -0.000663894519675523
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.375744342803955
+     ],
+     "hf": -7.375744342803955,
+     "vllm": -7.500663757324219
+    }
+   },
+   "hf": 7.374999919498805,
+   "vllm": 7.499999862804543,
+   "difference": -0.12499994330573827,
+   "hf_weight": 0.8840392794337858,
+   "vllm_weight": 0.8902942211503511,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/21",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0004433602443896234
+     ],
+     "hf": -0.0004433602443896234,
+     "vllm": -0.0004172646440565586
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.000443458557129
+     ],
+     "hf": -8.000443458557129,
+     "vllm": -8.125417709350586
+    }
+   },
+   "hf": 8.00000009831274,
+   "vllm": 8.12500044470653,
+   "difference": -0.1250003463937901,
+   "hf_weight": 0.7772998548922897,
+   "vllm_weight": 0.7879312185190234,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/54",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00013481661153491586
+     ],
+     "hf": -0.00013481661153491586,
+     "vllm": -0.00013362467871047556
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.625134468078613
+     ],
+     "hf": -9.625134468078613,
+     "vllm": -9.625133514404297
+    }
+   },
+   "hf": 9.624999651467078,
+   "vllm": 9.624999889725586,
+   "difference": -2.3825850803405046e-07,
+   "hf_weight": 0.9591542779560014,
+   "vllm_weight": 0.9591542826231696,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/183",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.05520724132657051
+     ],
+     "hf": -0.05520724132657051,
+     "vllm": -0.06231825798749924
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.9302072525024414
+     ],
+     "hf": -2.9302072525024414,
+     "vllm": -2.8123183250427246
+    }
+   },
+   "hf": 2.875000011175871,
+   "vllm": 2.7500000670552254,
+   "difference": 0.12499994412064552,
+   "hf_weight": 0.21206879101269674,
+   "vllm_weight": 0.20181321389666546,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/24",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.011210784316062927
+     ],
+     "hf": -0.011210784316062927,
+     "vllm": -0.011210784316062927
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.511210918426514
+     ],
+     "hf": -4.511210918426514,
+     "vllm": -4.511210918426514
+    }
+   },
+   "hf": 4.500000134110451,
+   "vllm": 4.500000134110451,
+   "difference": 0.0,
+   "hf_weight": 0.644225125911076,
+   "vllm_weight": 0.644225125911076,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1686.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.02082926779985428
+     ],
+     "hf": -0.02082926779985428,
+     "vllm": -0.020800312981009483
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.895829200744629
+     ],
+     "hf": -3.895829200744629,
+     "vllm": -3.8958003520965576
+    }
+   },
+   "hf": 3.8749999329447746,
+   "vllm": 3.875000039115548,
+   "difference": -1.0617077350616455e-07,
+   "hf_weight": 0.3073579915364772,
+   "vllm_weight": 0.3073580028377752,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/74",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.34905311465263367
+     ],
+     "hf": -0.34905311465263367,
+     "vllm": -0.6334104537963867
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.224053144454956
+     ],
+     "hf": -1.224053144454956,
+     "vllm": -0.7584104537963867
+    }
+   },
+   "hf": 0.8750000298023224,
+   "vllm": 0.125,
+   "difference": 0.7500000298023224,
+   "hf_weight": 0.22815650790116837,
+   "vllm_weight": 0.16885695462509334,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/geometry/538.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00019536493346095085
+     ],
+     "hf": -0.00019536493346095085,
+     "vllm": -0.00019536493346095085
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.250195503234863
+     ],
+     "hf": -9.250195503234863,
+     "vllm": -9.250195503234863
+    }
+   },
+   "hf": 9.250000138301402,
+   "vllm": 9.250000138301402,
+   "difference": 0.0,
+   "hf_weight": 0.8670357579232432,
+   "vllm_weight": 0.8670357579232432,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/precalculus/test/394",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0037960391491651535
+     ],
+     "hf": -0.0037960391491651535,
+     "vllm": -0.0048011732287704945
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.628796100616455
+     ],
+     "hf": -5.628796100616455,
+     "vllm": -5.379801273345947
+    }
+   },
+   "hf": 5.62500006146729,
+   "vllm": 5.375000100117177,
+   "difference": 0.24999996135011315,
+   "hf_weight": 0.5156199020575648,
+   "vllm_weight": 0.4843800754380545,
+   "hard_match": false,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/335",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.055637843906879425
+     ],
+     "hf": -0.055637843906879425,
+     "vllm": -0.055726129561662674
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.930637836456299
+     ],
+     "hf": -2.930637836456299,
+     "vllm": -2.9307260513305664
+    }
+   },
+   "hf": 2.8749999925494194,
+   "vllm": 2.8749999217689037,
+   "difference": 7.078051567077637e-08,
+   "hf_weight": 0.2120687894564975,
+   "vllm_weight": 0.21206878354294056,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1252.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0018098655855283141
+     ],
+     "hf": -0.0018098655855283141,
+     "vllm": -0.0016046992968767881
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.376810073852539
+     ],
+     "hf": -6.376810073852539,
+     "vllm": -6.5016045570373535
+    }
+   },
+   "hf": 6.375000208267011,
+   "vllm": 6.499999857740477,
+   "difference": -0.12499964947346598,
+   "hf_weight": 0.6076631742874758,
+   "vllm_weight": 0.6224592944052998,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/578",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00020990552729927003
+     ],
+     "hf": -0.00020990552729927003,
+     "vllm": -0.0002097863471135497
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.25020980834961
+     ],
+     "hf": -9.25020980834961,
+     "vllm": -9.25020980834961
+    }
+   },
+   "hf": 9.24999990282231,
+   "vllm": 9.250000022002496,
+   "difference": -1.1918018572032452e-07,
+   "hf_weight": 0.8670357443496681,
+   "vllm_weight": 0.8670357512194976,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1961.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0009297577198594809
+     ],
+     "hf": -0.0009297577198594809,
+     "vllm": -0.0008203001925721765
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.125929832458496
+     ],
+     "hf": -7.125929832458496,
+     "vllm": -7.250820159912109
+    }
+   },
+   "hf": 7.125000074738637,
+   "vllm": 7.249999859719537,
+   "difference": -0.12499978498090059,
+   "hf_weight": 0.6926419728991302,
+   "vllm_weight": 0.7057849955285457,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/112",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.04882054403424263
+     ],
+     "hf": -0.04882054403424263,
+     "vllm": -0.04323660209774971
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.0488204956054688
+     ],
+     "hf": -3.0488204956054688,
+     "vllm": -3.168236494064331
+    }
+   },
+   "hf": 2.999999951571226,
+   "vllm": 3.1249998919665813,
+   "difference": -0.12499994039535522,
+   "hf_weight": 0.4610167776924087,
+   "vllm_weight": 0.4765796420032037,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/65",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.01836124248802662
+     ],
+     "hf": -0.01836124248802662,
+     "vllm": -0.016238803043961525
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.0183610916137695
+     ],
+     "hf": -4.0183610916137695,
+     "vllm": -4.141238689422607
+    }
+   },
+   "hf": 3.999999849125743,
+   "vllm": 4.124999886378646,
+   "difference": -0.12500003725290298,
+   "hf_weight": 0.5851011401859106,
+   "vllm_weight": 0.6001883498739484,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/330",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.12726619839668274
+     ],
+     "hf": -0.12726619839668274,
+     "vllm": -0.14300815761089325
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.1272661685943604
+     ],
+     "hf": -2.1272661685943604,
+     "vllm": -2.018008232116699
+    }
+   },
+   "hf": 1.9999999701976776,
+   "vllm": 1.875000074505806,
+   "difference": 0.12499989569187164,
+   "hf_weight": 0.14804718537462122,
+   "vllm_weight": 0.14033624367562897,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/48",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -2.696129322052002
+     ],
+     "hf": -2.696129322052002,
+     "vllm": -2.9310176372528076
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.07112923264503479
+     ],
+     "hf": -0.07112923264503479,
+     "vllm": -0.05601754039525986
+    }
+   },
+   "hf": -2.625000089406967,
+   "vllm": -2.8750000968575478,
+   "difference": 0.2500000074505806,
+   "hf_weight": 0.04885777736707788,
+   "vllm_weight": 0.043365797488915184,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1842.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.006150959059596062
+     ],
+     "hf": -0.006150959059596062,
+     "vllm": -0.004282708279788494
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.131150722503662
+     ],
+     "hf": -5.131150722503662,
+     "vllm": -5.504282474517822
+    }
+   },
+   "hf": 5.124999763444066,
+   "vllm": 5.499999766238034,
+   "difference": -0.3750000027939677,
+   "hf_weight": 0.4532617975287153,
+   "vllm_weight": 0.49999994941754267,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/199",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0009818024700507522
+     ],
+     "hf": -0.0009818024700507522,
+     "vllm": -0.0008753282018005848
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.00098180770874
+     ],
+     "hf": -7.00098180770874,
+     "vllm": -7.125875473022461
+    }
+   },
+   "hf": 7.0000000052386895,
+   "vllm": 7.12500014482066,
+   "difference": -0.12500013958197087,
+   "hf_weight": 0.8633916123698024,
+   "vllm_weight": 0.8705972785594311,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/907.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.000563224486541003
+     ],
+     "hf": -0.000563224486541003,
+     "vllm": -0.0006224363460205495
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.625563144683838
+     ],
+     "hf": -7.625563144683838,
+     "vllm": -7.500622272491455
+    }
+   },
+   "hf": 7.624999920197297,
+   "vllm": 7.4999998361454345,
+   "difference": 0.12500008405186236,
+   "hf_weight": 0.7431679846869734,
+   "vllm_weight": 0.7310585457218594,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/72",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0018329500453546643
+     ],
+     "hf": -0.0018329500453546643,
+     "vllm": -0.002606805879622698
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.376832962036133
+     ],
+     "hf": -6.376832962036133,
+     "vllm": -6.0026068687438965
+    }
+   },
+   "hf": 6.375000011990778,
+   "vllm": 6.000000062864274,
+   "difference": 0.37499994912650436,
+   "hf_weight": 0.8221891339853659,
+   "vllm_weight": 0.7931059592453509,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/267",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0892820805311203
+     ],
+     "hf": -0.0892820805311203,
+     "vllm": -0.08928011357784271
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.4642820358276367
+     ],
+     "hf": -2.4642820358276367,
+     "vllm": -2.464280128479004
+    }
+   },
+   "hf": 2.3749999552965164,
+   "vllm": 2.375000014901161,
+   "difference": -5.960464477539063e-08,
+   "hf_weight": 0.38491214338145807,
+   "vllm_weight": 0.3849121504373006,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/precalculus/test/42",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.25245586037635803
+     ],
+     "hf": -0.25245586037635803,
+     "vllm": -0.22590415179729462
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.5024558305740356
+     ],
+     "hf": -1.5024558305740356,
+     "vllm": -1.600904107093811
+    }
+   },
+   "hf": 1.2499999701976776,
+   "vllm": 1.3749999552965164,
+   "difference": -0.1249999850988388,
+   "hf_weight": 0.10669058438152206,
+   "vllm_weight": 0.11279539549500828,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/654",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.002355540869757533
+     ],
+     "hf": -0.002355540869757533,
+     "vllm": -0.001850322587415576
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.127355575561523
+     ],
+     "hf": -6.127355575561523,
+     "vllm": -6.376850128173828
+    }
+   },
+   "hf": 6.125000034691766,
+   "vllm": 6.3749998055864125,
+   "difference": -0.24999977089464664,
+   "hf_weight": 0.5774953485690654,
+   "vllm_weight": 0.6076631262862077,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/prealgebra/1995.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.038254156708717346
+     ],
+     "hf": -0.038254156708717346,
+     "vllm": -0.04318876564502716
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.2882542610168457
+     ],
+     "hf": -3.2882542610168457,
+     "vllm": -3.1681888103485107
+    }
+   },
+   "hf": 3.2500001043081284,
+   "vllm": 3.1250000447034836,
+   "difference": 0.12500005960464478,
+   "hf_weight": 0.24508500697222618,
+   "vllm_weight": 0.23370634561412543,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/precalculus/1252.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.079532690346241
+     ],
+     "hf": -0.079532690346241,
+     "vllm": -0.08963602781295776
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.5795326232910156
+     ],
+     "hf": -2.5795326232910156,
+     "vllm": -2.4646360874176025
+    }
+   },
+   "hf": 2.4999999329447746,
+   "vllm": 2.3750000596046448,
+   "difference": 0.12499987334012985,
+   "hf_weight": 0.18242550606144028,
+   "vllm_weight": 0.1732881979574389,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2476.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.897571325302124
+     ],
+     "hf": -3.897571325302124,
+     "vllm": -3.7755069732666016
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.022571438923478127
+     ],
+     "hf": -0.022571438923478127,
+     "vllm": -0.025507068261504173
+    }
+   },
+   "hf": -3.874999886378646,
+   "vllm": -3.7499999050050974,
+   "difference": -0.12499998137354851,
+   "hf_weight": 0.009125637130223883,
+   "vllm_weight": 0.00970847611660094,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1275.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.04886516183614731
+     ],
+     "hf": -0.04886516183614731,
+     "vllm": -0.02998112514615059
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.0488650798797607
+     ],
+     "hf": -3.0488650798797607,
+     "vllm": -3.5299811363220215
+    }
+   },
+   "hf": 2.9999999180436134,
+   "vllm": 3.500000011175871,
+   "difference": -0.5000000931322575,
+   "hf_weight": 0.22270011694018385,
+   "vllm_weight": 0.26894140566838737,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/447",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.007795624900609255
+     ],
+     "hf": -0.007795624900609255,
+     "vllm": -0.006920535117387772
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.882795810699463
+     ],
+     "hf": -4.882795810699463,
+     "vllm": -5.006920337677002
+    }
+   },
+   "hf": 4.875000185798854,
+   "vllm": 4.999999802559614,
+   "difference": -0.12499961676076055,
+   "hf_weight": 0.4225046366320887,
+   "vllm_weight": 0.4378234537839249,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/203.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.010123454965651035
+     ],
+     "hf": -0.010123454965651035,
+     "vllm": -0.014539835974574089
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.635123252868652
+     ],
+     "hf": -4.635123252868652,
+     "vllm": -4.26453971862793
+    }
+   },
+   "hf": 4.624999797903001,
+   "vllm": 4.249999882653356,
+   "difference": 0.3749999152496457,
+   "hf_weight": 0.3923367857045304,
+   "vllm_weight": 0.34864510260499754,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/286",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.016187546774744987
+     ],
+     "hf": -0.016187546774744987,
+     "vllm": -0.018311848863959312
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.14118766784668
+     ],
+     "hf": -4.14118766784668,
+     "vllm": -4.018311977386475
+    }
+   },
+   "hf": 4.125000121071935,
+   "vllm": 4.000000128522515,
+   "difference": 0.1249999925494194,
+   "hf_weight": 0.600188378032718,
+   "vllm_weight": 0.5851011740987826,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/1151.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.911753535270691
+     ],
+     "hf": -1.911753535270691,
+     "vllm": -2.019221067428589
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.1617535501718521
+     ],
+     "hf": -0.1617535501718521,
+     "vllm": -0.1442209631204605
+    }
+   },
+   "hf": -1.7499999850988388,
+   "vllm": -1.8750001043081284,
+   "difference": 0.12500011920928955,
+   "hf_weight": 0.02595735522572209,
+   "vllm_weight": 0.024423086775497545,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/1265.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0012343652779236436
+     ],
+     "hf": -0.0012343652779236436,
+     "vllm": -0.0017751187551766634
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.751234531402588
+     ],
+     "hf": -6.751234531402588,
+     "vllm": -6.37677526473999
+    }
+   },
+   "hf": 6.750000166124664,
+   "vllm": 6.375000145984814,
+   "difference": 0.3750000201398507,
+   "hf_weight": 0.6513548641240967,
+   "vllm_weight": 0.6076631668631689,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/134",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -6.8662193370983e-05
+     ],
+     "hf": -6.8662193370983e-05,
+     "vllm": -7.176141662057489e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -11.125068664550781
+     ],
+     "hf": -11.125068664550781,
+     "vllm": -11.00007152557373
+    }
+   },
+   "hf": 11.12500000235741,
+   "vllm": 10.99999976415711,
+   "difference": 0.12500023820030037,
+   "hf_weight": 0.9802808722574899,
+   "vllm_weight": 0.9790357571247532,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/33",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.47475725412368774
+     ],
+     "hf": -0.47475725412368774,
+     "vllm": -0.47469156980514526
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.9747572541236877
+     ],
+     "hf": -0.9747572541236877,
+     "vllm": -0.9746915698051453
+    }
+   },
+   "hf": 0.5,
+   "vllm": 0.5,
+   "difference": 0.0,
+   "hf_weight": 0.19682620644044443,
+   "vllm_weight": 0.19682620644044443,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/103",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.12731468677520752
+     ],
+     "hf": -0.12731468677520752,
+     "vllm": -0.14308564364910126
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.127314567565918
+     ],
+     "hf": -2.127314567565918,
+     "vllm": -2.0180857181549072
+    }
+   },
+   "hf": 1.9999998807907104,
+   "vllm": 1.875000074505806,
+   "difference": 0.12499980628490448,
+   "hf_weight": 0.3415824900127037,
+   "vllm_weight": 0.32766831292586357,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/185",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.774158000946045
+     ],
+     "hf": -3.774158000946045,
+     "vllm": -3.6523306369781494
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.024157922714948654
+     ],
+     "hf": -0.024157922714948654,
+     "vllm": -0.02733055129647255
+    }
+   },
+   "hf": -3.7500000782310963,
+   "vllm": -3.625000085681677,
+   "difference": -0.1249999925494194,
+   "hf_weight": 0.02843603245306164,
+   "vllm_weight": 0.03021458633058281,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/1185.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014435203047469258
+     ],
+     "hf": -0.00014435203047469258,
+     "vllm": -0.00012599628826137632
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.625144004821777
+     ],
+     "hf": -9.625144004821777,
+     "vllm": -10.000125885009766
+    }
+   },
+   "hf": 9.624999652791303,
+   "vllm": 9.999999888721504,
+   "difference": -0.3750002359302016,
+   "hf_weight": 0.8872045677929767,
+   "vllm_weight": 0.9046505229309209,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/62",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.07022986561059952
+     ],
+     "hf": -0.07022986561059952,
+     "vllm": -0.05515060946345329
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.6952297687530518
+     ],
+     "hf": -2.6952297687530518,
+     "vllm": -2.9301505088806152
+    }
+   },
+   "hf": 2.6249999031424522,
+   "vllm": 2.874999899417162,
+   "difference": -0.2499999962747097,
+   "hf_weight": 0.41489883833593705,
+   "vllm_weight": 0.4455295269872144,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/39",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0008187517523765564
+     ],
+     "hf": -0.0008187517523765564,
+     "vllm": -0.0010271755745634437
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.250818729400635
+     ],
+     "hf": -7.250818729400635,
+     "vllm": -7.0010271072387695
+    }
+   },
+   "hf": 7.249999977648258,
+   "vllm": 6.999999931664206,
+   "difference": 0.2500000459840521,
+   "hf_weight": 0.8774767881827346,
+   "vllm_weight": 0.8633916080308747,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/547",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00010918975021922961
+     ],
+     "hf": -0.00010918975021922961,
+     "vllm": -0.00011801023356383666
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.50010871887207
+     ],
+     "hf": -10.50010871887207,
+     "vllm": -10.375118255615234
+    }
+   },
+   "hf": 10.499999529121851,
+   "vllm": 10.37500024538167,
+   "difference": 0.12499928374018054,
+   "hf_weight": 0.9241417974833176,
+   "vllm_weight": 0.9196425339299813,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/78",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00024482590379193425
+     ],
+     "hf": -0.00024482590379193425,
+     "vllm": -0.00020323118951637298
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.000245094299316
+     ],
+     "hf": -9.000245094299316,
+     "vllm": -9.375203132629395
+    }
+   },
+   "hf": 9.000000268395524,
+   "vllm": 9.374999901439878,
+   "difference": -0.3749996330443537,
+   "hf_weight": 0.9449947196018932,
+   "vllm_weight": 0.9539660962137141,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/counting_and_probability/913.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0010219357209280133
+     ],
+     "hf": -0.0010219357209280133,
+     "vllm": -0.001022888463921845
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.001021862030029
+     ],
+     "hf": -7.001021862030029,
+     "vllm": -7.001022815704346
+    }
+   },
+   "hf": 6.999999926309101,
+   "vllm": 6.999999927240424,
+   "difference": -9.313225746154785e-10,
+   "hf_weight": 0.6791786725280776,
+   "vllm_weight": 0.6791786726295429,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/183",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.3142609596252441
+     ],
+     "hf": -1.3142609596252441,
+     "vllm": -1.2243609428405762
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.31426092982292175
+     ],
+     "hf": -0.31426092982292175,
+     "vllm": -0.34936097264289856
+    }
+   },
+   "hf": -1.0000000298023224,
+   "vllm": -0.8749999701976776,
+   "difference": -0.12500005960464478,
+   "hf_weight": 0.10374862712617638,
+   "vllm_weight": 0.10970577706166404,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/98",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003355178632773459
+     ],
+     "hf": -0.0003355178632773459,
+     "vllm": -0.000380324519937858
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.375335693359375
+     ],
+     "hf": -8.375335693359375,
+     "vllm": -8.250380516052246
+    }
+   },
+   "hf": 8.375000175496098,
+   "vllm": 8.250000191532308,
+   "difference": 0.12499998396378942,
+   "hf_weight": 0.9263037374920434,
+   "vllm_weight": 0.9219218430222148,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/50",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0005421360838226974
+     ],
+     "hf": -0.0005421360838226974,
+     "vllm": -0.00047755756531842053
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.750542163848877
+     ],
+     "hf": -7.750542163848877,
+     "vllm": -7.8754777908325195
+    }
+   },
+   "hf": 7.750000027765054,
+   "vllm": 7.875000233267201,
+   "difference": -0.12500020550214685,
+   "hf_weight": 0.7549149736265457,
+   "vllm_weight": 0.7662936486707654,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/148",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0003680505615193397
+     ],
+     "hf": -0.0003680505615193397,
+     "vllm": -0.0003292018664069474
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.250368118286133
+     ],
+     "hf": -8.250368118286133,
+     "vllm": -8.37532901763916
+    }
+   },
+   "hf": 8.250000067724613,
+   "vllm": 8.374999815772753,
+   "difference": -0.12499974804813974,
+   "hf_weight": 0.9219218385662546,
+   "vllm_weight": 0.9263037252137633,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/280",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.7583274245262146
+     ],
+     "hf": -0.7583274245262146,
+     "vllm": -1.1376469135284424
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.6333274245262146
+     ],
+     "hf": -0.6333274245262146,
+     "vllm": -0.3876469135284424
+    }
+   },
+   "hf": -0.125,
+   "vllm": -0.75,
+   "difference": 0.625,
+   "hf_weight": 0.056652420741337466,
+   "vllm_weight": 0.04208772447063329,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/64",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.05503609776496887
+     ],
+     "hf": -0.05503609776496887,
+     "vllm": -0.06214754655957222
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.9300360679626465
+     ],
+     "hf": -2.9300360679626465,
+     "vllm": -2.812147617340088
+    }
+   },
+   "hf": 2.8749999701976776,
+   "vllm": 2.7500000707805157,
+   "difference": 0.12499989941716194,
+   "hf_weight": 0.44552953572977483,
+   "vllm_weight": 0.43014736159816513,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/107",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.006869863718748093
+     ],
+     "hf": -0.006869863718748093,
+     "vllm": -0.00687566539272666
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.006869792938232
+     ],
+     "hf": -5.006869792938232,
+     "vllm": -5.006875514984131
+    }
+   },
+   "hf": 4.999999929219484,
+   "vllm": 4.999999849591404,
+   "difference": 7.962808012962341e-08,
+   "hf_weight": 0.6992544173375139,
+   "vllm_weight": 0.6992544089647137,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/248",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.011183671653270721
+     ],
+     "hf": -0.011183671653270721,
+     "vllm": -0.007731749676167965
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.511183738708496
+     ],
+     "hf": -4.511183738708496,
+     "vllm": -4.882731914520264
+    }
+   },
+   "hf": 4.500000067055225,
+   "vllm": 4.875000164844096,
+   "difference": -0.37500009778887033,
+   "hf_weight": 0.6442251182265768,
+   "vllm_weight": 0.6859494765757147,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/number_theory/1201.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002348147245356813
+     ],
+     "hf": -0.0002348147245356813,
+     "vllm": -0.00023850933939684182
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.625234603881836
+     ],
+     "hf": -10.625234603881836,
+     "vllm": -10.625238418579102
+    }
+   },
+   "hf": 10.6249997891573,
+   "vllm": 10.624999909239705,
+   "difference": -1.2008240446448326e-07,
+   "hf_weight": 0.9284087878690872,
+   "vllm_weight": 0.9284087918597803,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/1572.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0014588914345949888
+     ],
+     "hf": -0.0014588914345949888,
+     "vllm": -0.0016386188799515367
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.626459121704102
+     ],
+     "hf": -6.626459121704102,
+     "vllm": -6.501638412475586
+    }
+   },
+   "hf": 6.625000230269507,
+   "vllm": 6.499999793595634,
+   "difference": 0.12500043667387217,
+   "hf_weight": 0.6370308013444347,
+   "vllm_weight": 0.6224592868681613,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/618",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -8.689979586051777e-05
+     ],
+     "hf": -8.689979586051777e-05,
+     "vllm": -9.107174992095679e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -11.625086784362793
+     ],
+     "hf": -11.625086784362793,
+     "vllm": -11.625090599060059
+    }
+   },
+   "hf": 11.624999884566932,
+   "vllm": 11.624999527310138,
+   "difference": 3.572567948140204e-07,
+   "hf_weight": 0.955319123616408,
+   "vllm_weight": 0.9553191159917443,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/299",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.029920272529125214
+     ],
+     "hf": -0.029920272529125214,
+     "vllm": -0.04320714995265007
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.5299203395843506
+     ],
+     "hf": -3.5299203395843506,
+     "vllm": -3.1682071685791016
+    }
+   },
+   "hf": 3.5000000670552254,
+   "vllm": 3.1250000186264515,
+   "difference": 0.3750000484287739,
+   "hf_weight": 0.523420361713913,
+   "vllm_weight": 0.4765796578009502,
+   "hard_match": false,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/401",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.8061389923095703
+     ],
+     "hf": -1.8061389923095703,
+     "vllm": -1.7028266191482544
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.18113893270492554
+     ],
+     "hf": -0.18113893270492554,
+     "vllm": -0.2028266191482544
+    }
+   },
+   "hf": -1.6250000596046448,
+   "vllm": -1.5,
+   "difference": -0.12500005960464478,
+   "hf_weight": 0.027585279135254267,
+   "vllm_weight": 0.029312228320078352,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/134",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001793938863556832
+     ],
+     "hf": -0.0001793938863556832,
+     "vllm": -0.00016592556494288146
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.000179290771484
+     ],
+     "hf": -9.000179290771484,
+     "vllm": -9.125165939331055
+    }
+   },
+   "hf": 8.999999896885129,
+   "vllm": 9.125000013766112,
+   "difference": -0.12500011688098311,
+   "hf_weight": 0.9449947099463931,
+   "vllm_weight": 0.9481545345584226,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/668.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.4075957536697388
+     ],
+     "hf": -1.4075957536697388,
+     "vllm": -1.5032535791397095
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.28259578347206116
+     ],
+     "hf": -0.28259578347206116,
+     "vllm": -0.2532535791397095
+    }
+   },
+   "hf": -1.1249999701976776,
+   "vllm": -1.25,
+   "difference": 0.1250000298023224,
+   "hf_weight": 0.03514484400854348,
+   "vllm_weight": 0.03308597565508487,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/61",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001174142598756589
+     ],
+     "hf": -0.0001174142598756589,
+     "vllm": -0.00012885693286079913
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.125117301940918
+     ],
+     "hf": -10.125117301940918,
+     "vllm": -9.875128746032715
+    }
+   },
+   "hf": 10.124999887681042,
+   "vllm": 9.874999889099854,
+   "difference": 0.24999999858118827,
+   "hf_weight": 0.9678992920878948,
+   "vllm_weight": 0.9637799428170695,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/89",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -4.388208866119385
+     ],
+     "hf": -4.388208866119385,
+     "vllm": -4.511727809906006
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.013209098018705845
+     ],
+     "hf": -0.013209098018705845,
+     "vllm": -0.011727792210876942
+    }
+   },
+   "hf": -4.374999768100679,
+   "vllm": -4.500000017695129,
+   "difference": 0.12500024959445,
+   "hf_weight": 0.020964243561152427,
+   "vllm_weight": 0.019719128278372525,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/114",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.0499510765075684
+     ],
+     "hf": -3.0499510765075684,
+     "vllm": -3.2894127368927
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.049951110035181046
+     ],
+     "hf": -0.049951110035181046,
+     "vllm": -0.03941276669502258
+    }
+   },
+   "hf": -2.9999999664723873,
+   "vllm": -3.2499999701976776,
+   "difference": 0.2500000037252903,
+   "hf_weight": 0.014063626090869636,
+   "vllm_weight": 0.012431649987064518,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/229",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00016378014697693288
+     ],
+     "hf": -0.00016378014697693288,
+     "vllm": -0.00017045476124621928
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.500164031982422
+     ],
+     "hf": -9.500164031982422,
+     "vllm": -9.375170707702637
+    }
+   },
+   "hf": 9.500000251835445,
+   "vllm": 9.37500025294139,
+   "difference": 0.12499999889405444,
+   "hf_weight": 0.8807970822268549,
+   "vllm_weight": 0.8740772396799876,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/182",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -6.83045873302035e-05
+     ],
+     "hf": -6.83045873302035e-05,
+     "vllm": -9.047575440490618e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -13.375068664550781
+     ],
+     "hf": -13.375068664550781,
+     "vllm": -13.250090599060059
+    }
+   },
+   "hf": 13.375000359963451,
+   "vllm": 13.250000123305654,
+   "difference": 0.12500023665779736,
+   "hf_weight": 0.9808759650223879,
+   "vllm_weight": 0.9796676461833496,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/641",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.008818136528134346
+     ],
+     "hf": -0.008818136528134346,
+     "vllm": -0.008817427791655064
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.75881814956665
+     ],
+     "hf": -4.75881814956665,
+     "vllm": -4.758817195892334
+    }
+   },
+   "hf": 4.750000013038516,
+   "vllm": 4.749999768100679,
+   "difference": 2.4493783712387085e-07,
+   "hf_weight": 0.4073333809913095,
+   "vllm_weight": 0.4073333514257333,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/283",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0037287012673914433
+     ],
+     "hf": -0.0037287012673914433,
+     "vllm": -0.0032966574653983116
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.628728866577148
+     ],
+     "hf": -5.628728866577148,
+     "vllm": -5.753296852111816
+    }
+   },
+   "hf": 5.625000165309757,
+   "vllm": 5.750000194646418,
+   "difference": -0.1250000293366611,
+   "hf_weight": 0.7606506709471343,
+   "vllm_weight": 0.7718435180939313,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/623.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.018294408917427063
+     ],
+     "hf": -0.018294408917427063,
+     "vllm": -0.016173236072063446
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.018294334411621
+     ],
+     "hf": -4.018294334411621,
+     "vllm": -4.141173362731934
+    }
+   },
+   "hf": 3.999999925494194,
+   "vllm": 4.12500012665987,
+   "difference": -0.12500020116567612,
+   "hf_weight": 0.32082127408851074,
+   "vllm_weight": 0.3345894363286461,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/65",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.5240098237991333
+     ],
+     "hf": -0.5240098237991333,
+     "vllm": -0.4294627010822296
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.8990098237991333
+     ],
+     "hf": -0.8990098237991333,
+     "vllm": -1.0544626712799072
+    }
+   },
+   "hf": 0.375,
+   "vllm": 0.6249999701976776,
+   "difference": -0.2499999701976776,
+   "hf_weight": 0.07159119376511826,
+   "vllm_weight": 0.08035746140632719,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/289",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0006498370785266161
+     ],
+     "hf": -0.0006498370785266161,
+     "vllm": -0.0006410212954506278
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -7.500649929046631
+     ],
+     "hf": -7.500649929046631,
+     "vllm": -7.500640869140625
+    }
+   },
+   "hf": 7.500000091968104,
+   "vllm": 7.499999847845174,
+   "difference": 2.441229298710823e-07,
+   "hf_weight": 0.7310585708707554,
+   "vllm_weight": 0.7310585468720137,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/144",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.038262300193309784
+     ],
+     "hf": -0.038262300193309784,
+     "vllm": -0.03386002779006958
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.288262367248535
+     ],
+     "hf": -3.288262367248535,
+     "vllm": -3.408859968185425
+    }
+   },
+   "hf": 3.2500000670552254,
+   "vllm": 3.3749999403953552,
+   "difference": -0.12499987334012985,
+   "hf_weight": 0.4921881485233551,
+   "vllm_weight": 0.5078118612531449,
+   "hard_match": false,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/182",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0087893046438694
+     ],
+     "hf": -0.0087893046438694,
+     "vllm": -0.006092903204262257
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.758789539337158
+     ],
+     "hf": -4.758789539337158,
+     "vllm": -5.1310930252075195
+    }
+   },
+   "hf": 4.750000234693289,
+   "vllm": 5.125000122003257,
+   "difference": -0.37499988730996847,
+   "hf_weight": 0.6723317289292292,
+   "vllm_weight": 0.7122322003684374,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/46",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -5.380439758300781
+     ],
+     "hf": -5.380439758300781,
+     "vllm": -5.2559685707092285
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.005439599510282278
+     ],
+     "hf": -0.005439599510282278,
+     "vllm": -0.005968722980469465
+    }
+   },
+   "hf": -5.375000158790499,
+   "vllm": -5.249999847728759,
+   "difference": -0.12500031106173992,
+   "hf_weight": 0.012821213485666283,
+   "vllm_weight": 0.013636836543535334,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/310",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.1376454830169678
+     ],
+     "hf": -1.1376454830169678,
+     "vllm": -0.9747343063354492
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.38764554262161255
+     ],
+     "hf": -0.38764554262161255,
+     "vllm": -0.4747343063354492
+    }
+   },
+   "hf": -0.7499999403953552,
+   "vllm": -0.5,
+   "difference": -0.24999994039535522,
+   "hf_weight": 0.11596072312311251,
+   "vllm_weight": 0.129402733585131,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/982",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00014518637908622622
+     ],
+     "hf": -0.00014518637908622622,
+     "vllm": -0.00013219437096267939
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.875144958496094
+     ],
+     "hf": -10.875144958496094,
+     "vllm": -11.12513256072998
+    }
+   },
+   "hf": 10.874999772117008,
+   "vllm": 11.125000366359018,
+   "difference": -0.25000059424201027,
+   "hf_weight": 0.9362849938533243,
+   "vllm_weight": 0.9433475799150387,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/253",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.42940452694892883
+     ],
+     "hf": -0.42940452694892883,
+     "vllm": -0.6334347128868103
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.0544044971466064
+     ],
+     "hf": -1.0544044971466064,
+     "vllm": -0.7584347128868103
+    }
+   },
+   "hf": 0.6249999701976776,
+   "vllm": 0.125,
+   "difference": 0.4999999701976776,
+   "hf_weight": 0.20689404927434718,
+   "vllm_weight": 0.16885695462509334,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/295",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -8.439661905867979e-05
+     ],
+     "hf": -8.439661905867979e-05,
+     "vllm": -9.572047565598041e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -12.125083923339844
+     ],
+     "hf": -12.125083923339844,
+     "vllm": -12.00009536743164
+    }
+   },
+   "hf": 12.124999526720785,
+   "vllm": 11.999999646955985,
+   "difference": 0.12499987976480043,
+   "hf_weight": 0.9648551426772868,
+   "vllm_weight": 0.9626731032423159,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/66",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -3.4102699756622314
+     ],
+     "hf": -3.4102699756622314,
+     "vllm": -3.5313844680786133
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.03526991978287697
+     ],
+     "hf": -0.03526991978287697,
+     "vllm": -0.031384363770484924
+    }
+   },
+   "hf": -3.3750000558793545,
+   "vllm": -3.5000001043081284,
+   "difference": 0.12500004842877388,
+   "hf_weight": 0.03410042537488082,
+   "vllm_weight": 0.032100705646360424,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/181",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -4.389611721038818
+     ],
+     "hf": -4.389611721038818,
+     "vllm": -4.636722087860107
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.01461150124669075
+     ],
+     "hf": -0.01461150124669075,
+     "vllm": -0.0117220189422369
+    }
+   },
+   "hf": -4.375000219792128,
+   "vllm": -4.6250000689178705,
+   "difference": 0.2499998491257429,
+   "hf_weight": 0.020964238925727234,
+   "vllm_weight": 0.018546564206972614,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/number_theory/test/348",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002615109842736274
+     ],
+     "hf": -0.0002615109842736274,
+     "vllm": -0.00025567124248482287
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.875261306762695
+     ],
+     "hf": -9.875261306762695,
+     "vllm": -9.875255584716797
+    }
+   },
+   "hf": 9.874999795778422,
+   "vllm": 9.874999913474312,
+   "difference": -1.176958903670311e-07,
+   "hf_weight": 0.8991213602578845,
+   "vllm_weight": 0.8991213655955189,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/precalculus/441.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0001778444420779124
+     ],
+     "hf": -0.0001778444420779124,
+     "vllm": -0.00017534149810671806
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -9.750177383422852
+     ],
+     "hf": -9.750177383422852,
+     "vllm": -9.625175476074219
+    }
+   },
+   "hf": 9.749999538980774,
+   "vllm": 9.625000134576112,
+   "difference": 0.12499940440466162,
+   "hf_weight": 0.8933093759410674,
+   "vllm_weight": 0.8872045918997091,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/25",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.4067713022232056
+     ],
+     "hf": -1.4067713022232056,
+     "vllm": -1.1374728679656982
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.28177133202552795
+     ],
+     "hf": -0.28177133202552795,
+     "vllm": -0.38747289776802063
+    }
+   },
+   "hf": -1.1249999701976776,
+   "vllm": -0.7499999701976776,
+   "difference": -0.375,
+   "hf_weight": 0.09807932635392039,
+   "vllm_weight": 0.11596072159553734,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/132",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.008747827261686325
+     ],
+     "hf": -0.008747827261686325,
+     "vllm": -0.009904997423291206
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.7587480545043945
+     ],
+     "hf": -4.7587480545043945,
+     "vllm": -4.634904861450195
+    }
+   },
+   "hf": 4.750000227242708,
+   "vllm": 4.624999864026904,
+   "difference": 0.1250003632158041,
+   "hf_weight": 0.6723317281085411,
+   "vllm_weight": 0.6584174892509469,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/166",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.004251370672136545
+     ],
+     "hf": -0.004251370672136545,
+     "vllm": -0.003759104758501053
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.504251480102539
+     ],
+     "hf": -5.504251480102539,
+     "vllm": -5.628758907318115
+    }
+   },
+   "hf": 5.5000001094304025,
+   "vllm": 5.624999802559614,
+   "difference": -0.12499969312921166,
+   "hf_weight": 0.7490872267246514,
+   "vllm_weight": 0.7606506379257646,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/intermediate_algebra/test/642",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002321927313460037
+     ],
+     "hf": -0.0002321927313460037,
+     "vllm": -0.00024005869636312127
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.875231742858887
+     ],
+     "hf": -8.875231742858887,
+     "vllm": -8.750240325927734
+    }
+   },
+   "hf": 8.87499955012754,
+   "vllm": 8.750000267231371,
+   "difference": 0.12499928289616946,
+   "hf_weight": 0.8438950616656007,
+   "vllm_weight": 0.8354835437240071,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/counting_and_probability/test/376",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.01627047173678875
+     ],
+     "hf": -0.01627047173678875,
+     "vllm": -0.023504791781306267
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.141270637512207
+     ],
+     "hf": -4.141270637512207,
+     "vllm": -3.7735047340393066
+    }
+   },
+   "hf": 4.125000165775418,
+   "vllm": 3.7499999422580004,
+   "difference": 0.3750002235174179,
+   "hf_weight": 0.33458944068297614,
+   "vllm_weight": 0.29421494842418494,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/89",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.18033917248249054
+     ],
+     "hf": -0.18033917248249054,
+     "vllm": -0.20200534164905548
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -1.8053392171859741
+     ],
+     "hf": -1.8053392171859741,
+     "vllm": -1.702005386352539
+    }
+   },
+   "hf": 1.6250000447034836,
+   "vllm": 1.5000000447034836,
+   "difference": 0.125,
+   "hf_weight": 0.12592275789027257,
+   "vllm_weight": 0.1192029153973265,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/geometry/test/327",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0002613918040879071
+     ],
+     "hf": -0.0002613918040879071,
+     "vllm": -0.00024148885859176517
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.875261306762695
+     ],
+     "hf": -8.875261306762695,
+     "vllm": -9.00024127960205
+    }
+   },
+   "hf": 8.874999914958607,
+   "vllm": 8.999999790743459,
+   "difference": -0.12499987578485161,
+   "hf_weight": 0.843895085696326,
+   "vllm_weight": 0.8519527779940296,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/105",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0004577780782710761
+     ],
+     "hf": -0.0004577780782710761,
+     "vllm": -0.0005697772721759975
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.000457763671875
+     ],
+     "hf": -8.000457763671875,
+     "vllm": -7.750569820404053
+    }
+   },
+   "hf": 7.999999985593604,
+   "vllm": 7.750000043131877,
+   "difference": 0.2499999424617272,
+   "hf_weight": 0.912436161315209,
+   "vllm_weight": 0.901920680002565,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/126",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.002927187131717801
+     ],
+     "hf": -0.002927187131717801,
+     "vllm": -0.004756801761686802
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -5.877927303314209
+     ],
+     "hf": -5.877927303314209,
+     "vllm": -5.379756927490234
+    }
+   },
+   "hf": 5.875000116182491,
+   "vllm": 5.375000125728548,
+   "difference": 0.4999999904539436,
+   "hf_weight": 0.7826624918443452,
+   "vllm_weight": 0.7371581782375511,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/49",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -1.5027796030044556
+     ],
+     "hf": -1.5027796030044556,
+     "vllm": -1.9111518859863281
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.25277960300445557
+     ],
+     "hf": -0.25277960300445557,
+     "vllm": -0.1611519306898117
+    }
+   },
+   "hf": -1.25,
+   "vllm": -1.7499999552965164,
+   "difference": 0.4999999552965164,
+   "hf_weight": 0.09268778012747894,
+   "vllm_weight": 0.07369627243985333,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/142",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.04323865845799446
+     ],
+     "hf": -0.04323865845799446,
+     "vllm": -0.038269415497779846
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.168238639831543
+     ],
+     "hf": -3.168238639831543,
+     "vllm": -3.288269519805908
+    }
+   },
+   "hf": 3.1249999813735485,
+   "vllm": 3.2500001043081284,
+   "difference": -0.12500012293457985,
+   "hf_weight": 0.4765796531545542,
+   "vllm_weight": 0.4921881531788313,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/238",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.0012715120101347566
+     ],
+     "hf": -0.0012715120101347566,
+     "vllm": -0.0012732979375869036
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -6.751271724700928
+     ],
+     "hf": -6.751271724700928,
+     "vllm": -6.751273155212402
+    }
+   },
+   "hf": 6.750000212690793,
+   "vllm": 6.749999857274815,
+   "difference": 3.55415977537632e-07,
+   "hf_weight": 0.847967774368936,
+   "vllm_weight": 0.8479677514591001,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/geometry/test/131",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.030002065002918243
+     ],
+     "hf": -0.030002065002918243,
+     "vllm": -0.029956253245472908
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -3.5300021171569824
+     ],
+     "hf": -3.5300021171569824,
+     "vllm": -3.529956340789795
+    }
+   },
+   "hf": 3.500000052154064,
+   "vllm": 3.500000087544322,
+   "difference": -3.5390257835388184e-08,
+   "hf_weight": 0.2689414096967881,
+   "vllm_weight": 0.2689414131758615,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/algebra/2193.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -9.119095193454996e-05
+     ],
+     "hf": -9.119095193454996e-05,
+     "vllm": -8.987976616481319e-05
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -10.250091552734375
+     ],
+     "hf": -10.250091552734375,
+     "vllm": -10.375089645385742
+    }
+   },
+   "hf": 10.25000036178244,
+   "vllm": 10.374999765619577,
+   "difference": -0.12499940383713692,
+   "hf_weight": 0.9149009624238552,
+   "vllm_weight": 0.9196425162027357,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/4/163",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.012834799475967884
+     ],
+     "hf": -0.012834799475967884,
+     "vllm": -0.01136967446655035
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.3878350257873535
+     ],
+     "hf": -4.3878350257873535,
+     "vllm": -4.511369705200195
+    }
+   },
+   "hf": 4.375000226311386,
+   "vllm": 4.500000030733645,
+   "difference": -0.12499980442225933,
+   "hf_weight": 0.6297746379134009,
+   "vllm_weight": 0.6442251140641397,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math500/test/intermediate_algebra/199.json",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.12735740840435028
+     ],
+     "hf": -0.12735740840435028,
+     "vllm": -0.10060422867536545
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -2.1273574829101562
+     ],
+     "hf": -2.1273574829101562,
+     "vllm": -2.350604295730591
+    }
+   },
+   "hf": 2.000000074505806,
+   "vllm": 2.2500000670552254,
+   "difference": -0.2499999925494194,
+   "hf_weight": 0.14804719195277258,
+   "vllm_weight": 0.1645164557599484,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "kk/test/5/263",
+   "family": "hermes/kk",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.00042429505265317857
+     ],
+     "hf": -0.00042429505265317857,
+     "vllm": -0.0003906917118001729
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -8.1254243850708
+     ],
+     "hf": -8.1254243850708,
+     "vllm": -8.250391006469727
+    }
+   },
+   "hf": 8.125000090018148,
+   "vllm": 8.250000314757926,
+   "difference": -0.1250002247397788,
+   "hf_weight": 0.9173026620816074,
+   "vllm_weight": 0.9219218474572254,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/prealgebra/test/275",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.524645209312439
+     ],
+     "hf": -0.524645209312439,
+     "vllm": -0.5244536399841309
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -0.899645209312439
+     ],
+     "hf": -0.899645209312439,
+     "vllm": -0.8994536399841309
+    }
+   },
+   "hf": 0.375,
+   "vllm": 0.375,
+   "difference": 0.0,
+   "hf_weight": 0.07159119376511826,
+   "vllm_weight": 0.07159119376511826,
+   "hard_match": true,
+   "zero_threshold_match": true
+  },
+  {
+   "item_id": "math/algebra/test/223",
+   "family": "hermes/math",
+   "strings": {
+    "valid": {
+     "token_ids": [
+      10250
+     ],
+     "hf_token_logprobs": [
+      -0.011211609467864037
+     ],
+     "hf": -0.011211609467864037,
+     "vllm": -0.01269544567912817
+    },
+    "invalid": {
+     "token_ids": [
+      47959
+     ],
+     "hf_token_logprobs": [
+      -4.511211395263672
+     ],
+     "hf": -4.511211395263672,
+     "vllm": -4.3876953125
+    }
+   },
+   "hf": 4.499999785795808,
+   "vllm": 4.374999866820872,
+   "difference": 0.12499991897493601,
+   "hf_weight": 0.3775406235479603,
+   "vllm_weight": 0.3629691703649069,
+   "hard_match": true,
+   "zero_threshold_match": true
+  }
+ ],
+ "statistics": {
+  "n": 256,
+  "distinct_items": 256,
+  "log_odds_abs": {
+   "median": 0.1250000298023224,
+   "p95": 0.37500035531047615,
+   "maximum": 0.7500000298023224
+  },
+  "pearson": 0.9987927671972212,
+  "spearman": 0.9986141607027839,
+  "soft_weight_abs": {
+   "median": 0.008588892791401244,
+   "p95": 0.04221618953673664,
+   "maximum": 0.0682356736201441
+  },
+  "weight_within_001": 0.5390625,
+  "hard_agreement": 0.9765625,
+  "zero_threshold_agreement": 0.9921875
+ },
+ "regrade": "Original M4 item IDs, prompt strings, token logprobs and log odds; updated Cal-1 decision transform."
+}

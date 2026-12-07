@@ -1,0 +1,348 @@
+{
+ "ready": true,
+ "arm_screen": {
+  "feasible": [
+   {
+    "arms": [
+     "4-3-3-LOO-WR",
+     "8-6-3-LOO-WR"
+    ],
+    "q": 0.75,
+    "quotas": {
+     "natural": 200
+    },
+    "K": 6,
+    "best_correcting_upper": -0.697331487537384,
+    "best_collapsing_lower": 0.19733148753738394,
+    "feasible": true
+   },
+   {
+    "arms": [
+     "4-3-6-LOO-WR",
+     "8-6-6-LOO-WR"
+    ],
+    "q": 0.75,
+    "quotas": {
+     "natural": 200
+    },
+    "K": 6,
+    "best_correcting_upper": -0.697331487537384,
+    "best_collapsing_lower": 0.19733148753738394,
+    "feasible": true
+   },
+   {
+    "arms": [
+     "8-7-6-LOO-WR",
+     "16-14-6-LOO-WR"
+    ],
+    "q": 0.875,
+    "quotas": {
+     "natural": 200
+    },
+    "K": 6,
+    "best_correcting_upper": -0.822331487537384,
+    "best_collapsing_lower": 0.07233148753738394,
+    "feasible": true
+   }
+  ],
+  "excluded": []
+ },
+ "cal1_safe_candidate": true,
+ "margin": -0.022896363498221994,
+ "choice": {
+  "corr": "16-14-6-LOO-WR",
+  "coll": "8-7-6-LOO-WR",
+  "si": "8-7-6-SI-WR",
+  "second": "8-4-6-LOO-WR",
+  "fail": 0.0,
+  "safe": 0.75
+ },
+ "frame": {
+  "raw": 160,
+  "raw_strata": {
+   "5": 40,
+   "2": 40,
+   "3": 40,
+   "4": 40
+  },
+  "eligible_strata": {
+   "5": 4,
+   "2": 9,
+   "3": 7,
+   "4": 6
+  },
+  "population_weights": {
+   "natural": 1.0
+  },
+  "available": 26,
+  "eligible_ids": [
+   "math/algebra/train/818",
+   "math/algebra/train/1707",
+   "math/counting_and_probability/train/712",
+   "math/algebra/train/1318",
+   "math/intermediate_algebra/train/1013",
+   "math/algebra/train/1382",
+   "math/algebra/train/1588",
+   "math/prealgebra/train/898",
+   "math/algebra/train/165",
+   "math/intermediate_algebra/train/75",
+   "math/algebra/train/416",
+   "math/algebra/train/1703",
+   "math/number_theory/train/229",
+   "math/prealgebra/train/137",
+   "math/prealgebra/train/666",
+   "math/counting_and_probability/train/34",
+   "math/prealgebra/train/658",
+   "math/counting_and_probability/train/428",
+   "math/number_theory/train/730",
+   "math/algebra/train/812",
+   "math/counting_and_probability/train/237",
+   "math/prealgebra/train/755",
+   "math/algebra/train/1658",
+   "math/counting_and_probability/train/52",
+   "math/number_theory/train/160",
+   "math/counting_and_probability/train/309"
+  ],
+  "selected_ids": [
+   "math/algebra/train/818",
+   "math/algebra/train/1707",
+   "math/counting_and_probability/train/712",
+   "math/algebra/train/1318",
+   "math/intermediate_algebra/train/1013",
+   "math/algebra/train/1382",
+   "math/algebra/train/1588",
+   "math/prealgebra/train/898",
+   "math/algebra/train/165",
+   "math/intermediate_algebra/train/75",
+   "math/algebra/train/416",
+   "math/algebra/train/1703",
+   "math/number_theory/train/229",
+   "math/prealgebra/train/137",
+   "math/prealgebra/train/666",
+   "math/counting_and_probability/train/34",
+   "math/prealgebra/train/658",
+   "math/counting_and_probability/train/428",
+   "math/number_theory/train/730",
+   "math/algebra/train/812",
+   "math/counting_and_probability/train/237",
+   "math/prealgebra/train/755",
+   "math/algebra/train/1658",
+   "math/counting_and_probability/train/52",
+   "math/number_theory/train/160",
+   "math/counting_and_probability/train/309"
+  ],
+  "strata": {
+   "5": 4,
+   "2": 9,
+   "3": 7,
+   "4": 6
+  }
+ },
+ "pairs": [
+  [
+   0.7073945650095403,
+   0.9867193630047143
+  ],
+  [
+   0.8280698944019875,
+   0.7812450266755873
+  ],
+  [
+   0.8713267242498961,
+   0.9136271507105881
+  ],
+  [
+   0.9842629144054351,
+   0.9993659853838693
+  ],
+  [
+   0.9327070196339121,
+   0.6853716746700015
+  ],
+  [
+   0.9812648247509795,
+   0.9489253534078465
+  ],
+  [
+   0.7500979810288784,
+   0.8046915925628706
+  ],
+  [
+   0.9680655950548411,
+   0.9371052860921074
+  ],
+  [
+   0.8902339450137322,
+   0.7839472503559848
+  ],
+  [
+   0.8881902217165505,
+   0.6395198526976169
+  ],
+  [
+   0.7800837359087492,
+   0.9396565395953922
+  ],
+  [
+   0.799562722345199,
+   0.56716811883193
+  ],
+  [
+   0.8425601113560891,
+   0.8409412223946136
+  ],
+  [
+   0.7041626881372548,
+   0.8615269328145897
+  ],
+  [
+   0.8202278200308106,
+   0.8482330204802195
+  ],
+  [
+   0.8630447630044839,
+   0.6509421308293531
+  ],
+  [
+   0.9057765236777423,
+   0.9951920033302296
+  ],
+  [
+   0.7711761930617715,
+   0.83624000939138
+  ],
+  [
+   0.8500994483156782,
+   0.9497609959552356
+  ],
+  [
+   0.7684861179922354,
+   0.8263873584476052
+  ],
+  [
+   0.9450713234508934,
+   0.9939013232651708
+  ],
+  [
+   0.849728009408352,
+   0.9265739060549776
+  ],
+  [
+   0.7872257672349923,
+   0.9266935416147176
+  ],
+  [
+   0.8310327496014456,
+   0.8251533201108026
+  ],
+  [
+   0.95523331801322,
+   0.9338273973929669
+  ],
+  [
+   0.9417386685399769,
+   0.7519781929758561
+  ]
+ ],
+ "strata": [
+  "5",
+  "2",
+  "3",
+  "2",
+  "4",
+  "5",
+  "3",
+  "4",
+  "2",
+  "3",
+  "2",
+  "4",
+  "3",
+  "5",
+  "5",
+  "3",
+  "4",
+  "3",
+  "4",
+  "4",
+  "2",
+  "3",
+  "2",
+  "2",
+  "2",
+  "2"
+ ],
+ "recruitment": {
+  "raw": {
+   "5": 40,
+   "2": 40,
+   "3": 40,
+   "4": 40
+  },
+  "eligible": {
+   "5": 4,
+   "2": 9,
+   "3": 7,
+   "4": 6
+  },
+  "cal2_raw": {
+   "3": 350,
+   "2": 350,
+   "5": 350,
+   "4": 350
+  },
+  "n_source": 26,
+  "min_source": 20,
+  "projected_total": 227.5,
+  "target": 200,
+  "passed": true
+ },
+ "population_weights": {
+  "natural": 1.0
+ },
+ "q_correcting": 0.875,
+ "q_collapsing": 0.875,
+ "columns": [
+  "y_correcting",
+  "y_collapsing"
+ ],
+ "measured_usage": {
+  "kk:1024": [
+   0,
+   0.0
+  ],
+  "kk:512": [
+   0,
+   0.0
+  ],
+  "math:1024": [
+   3840,
+   223.28762567066588
+  ],
+  "math:512": [
+   0,
+   0.0
+  ],
+  "score": [
+   11550,
+   813.9705581464805
+  ],
+  "score:kk": [
+   0,
+   0.0
+  ],
+  "score:math": [
+   0,
+   0.0
+  ],
+  "vf:kk": [
+   0,
+   0.0
+  ],
+  "vf:math": [
+   0,
+   0.0
+  ]
+ },
+ "rate_source": "original Cal-1 timing, before Test"
+}

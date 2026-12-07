@@ -1,0 +1,117 @@
+{
+ "model": [
+  "Qwen/Qwen2.5-7B-Instruct",
+  "a09a35458c702b33eeacc393d103063234e8bc28"
+ ],
+ "max_tokens": 1024,
+ "rollouts": 32,
+ "target": 600,
+ "raw_cap": 4300,
+ "budget_usd": 60,
+ "anchor": 0.85,
+ "error_per_state": 0.025,
+ "draw_seed": 719204,
+ "generation_seed_start": 700000000,
+ "sampler_seed_start": 1400000000,
+ "sampler_seed_stride": 32,
+ "states": [
+  "4-2-3-LOO-WR",
+  "4-3-3-LOO-WR"
+ ],
+ "eligibility_states": [
+  "8-6-3-LOO-WR",
+  "4-3-3-LOO-WR",
+  "4-2-3-LOO-WR"
+ ],
+ "weight_fit": "M5 Qwen/MATH Cal-1",
+ "weight_rule": {
+  "peer": {
+   "tau": 3.1249999906867743,
+   "beta": 0.5,
+   "saturation_fallback": true,
+   "choices": [
+    {
+     "beta": 0.5,
+     "J": 0.8879298051045806,
+     "outside": 0.4928571428571429
+    },
+    {
+     "beta": 1.0,
+     "J": 0.9182761745087857,
+     "outside": 0.8071428571428572
+    },
+    {
+     "beta": 2.0,
+     "J": 0.9209696838846909,
+     "outside": 0.9071428571428571
+    }
+   ]
+  },
+  "blind": {
+   "tau": 7.312499898136593,
+   "beta": 0.5,
+   "saturation_fallback": false,
+   "choices": [
+    {
+     "beta": 0.5,
+     "J": 0.16419520398744614,
+     "outside": 0.08333333333333333
+    },
+    {
+     "beta": 1.0,
+     "J": 0.2139386176247089,
+     "outside": 0.20238095238095238
+    },
+    {
+     "beta": 2.0,
+     "J": 0.24397074646921224,
+     "outside": 0.5238095238095238
+    }
+   ]
+  },
+  "u_min": 0.02
+ },
+ "counts": {
+  "test": {
+   "raw_L2_L5": 4563,
+   "excluded_prior": 1457,
+   "failed_official_self_grade": 1,
+   "available": 3105
+  },
+  "train": {
+   "raw_L2_L5": 6934,
+   "excluded_prior": 1560,
+   "missing_gold": 5,
+   "normalized_duplicate": 2,
+   "failed_official_self_grade": 5,
+   "available": 5362
+  }
+ },
+ "unused_train_overlap_with_unused_test": 2,
+ "frame_size": 3105,
+ "chosen": {
+  "test": 3105
+ },
+ "chosen_by_level": {
+  "4": 836,
+  "5": 940,
+  "2": 554,
+  "3": 775
+ },
+ "overlap": {
+  "cal1": 0,
+  "cal2": 0,
+  "test": 0,
+  "test_supplement": 0,
+  "pilots": 0,
+  "pilots_v2": 0
+ },
+ "prior_set_sizes": {
+  "cal1": 160,
+  "cal2": 1400,
+  "test": 500,
+  "test_supplement": 1000,
+  "pilots": 1788,
+  "pilots_v2": 5511
+ }
+}

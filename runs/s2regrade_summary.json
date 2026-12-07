@@ -1,0 +1,25 @@
+{
+ "complete": true,
+ "stages": [
+  "a",
+  "b",
+  "c",
+  "d"
+ ],
+ "raw_generation_misses": 0,
+ "families": [
+  "qwen/math",
+  "qwen/kk",
+  "hermes/kk",
+  "hermes/math"
+ ],
+ "test_populations": [
+  "qwen/math/standalone",
+  "qwen/math/combined",
+  "qwen/kk/standalone",
+  "hermes/kk/standalone",
+  "hermes/math/standalone",
+  "hermes/math/combined"
+ ],
+ "audit_reference": "Original 256 HF and vLLM log odds per model; downstream transforms refreshed locally."
+}

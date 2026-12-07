@@ -1,0 +1,35 @@
+result,check,outcome,script,method
+Lemma 2.2(a),"Laplace integral vs. exact convolution, 300 random cases",max error 2.6e-14,t1.py,floating point
+"Lemma 2.2(b,c)",Sign under stochastic order (1000 cases); binary sign (2000 cases); binary closed form (300 cases),0 violations; max error 1.3e-15,t1.py,floating point
+"Prop. 3.1, Thm. 1(a)","Remainder against published bound, 400 random lattice laws, M<=40; expansion against separate remainder bound",max ratio 0.0094,"t8.py, t1.py",floating point
+Thm. 1(b),"Delta^(1)_sigma at R=3, q=1/2, 3 kernels x 2 lattice weight types (binary and nonbinary) x 4 regimes; Richardson-extrapolated M(Delta_M - Delta_inf) at M=64, 256; 24 assertions tol 1e-4",agreement <= 6.1e-5 (max 6.05e-5); curved kernel LOO-WOR binary -0.25234 vs -0.25240,t2.py,floating point (asserted)
+"Cor. 3.1, Ex. 3.1(a)-(c)",delta_sigma via -Delta^(1)/Delta'_inf,all match,--,analytic
+Prop. 3.2,"Prop. 3.2 pilot-curve instance; boundary normalization term by exact finite summation (equal means 1/2, s0^2=0.09, s1^2=0.01)","exact; n^2 mu_0^2 Delta = -0.064494, -0.076156, -0.079040, -0.079760 at M=10,40,160,640 -> s1^2-s0^2=-0.08",t3.py,floating point
+Prop. A.1,Monte Carlo covariances and drift (Appendix A.3),M Delta_M within reported 2 s.e. of first order; Var(A_w)/M = 0.1640 at M=32 vs limit 0.16625,t6.py,Monte Carlo
+"Ex. 2.1, Prop. 2.2(b)",Counterexamples of items (1) and (2) and exact chain of Prop. 2.2(b) with T-round drift and phi_8(7); item (3) population comparison,as stated,t7.py,floating point (asserted)
+"Thm. 2, Ex. 3.2",Identities; finite-M drift,identities within 2e-16,t4.py,floating point
+Thm. 3(b),Exact alpha*_M vs. first-order formula,error consistent with proved O(M^-2) rate,t5.py,floating point
+Thm. 3(b)(3) tied states,"Witness with G_M=0: exact rational drift; boundaries for M=4,8,16,32,64,128 vs 1/(4M); near-tie and separated-gap cases","+1/60 at M=4; 0.05715 (M=4), 0.001949 (M=128); M^2|err| <= 0.086",t11.py,rational + floating point (asserted)
+Thm. 3(b)(3) binding state,"M=4, R=3, LOO-WOR, deterministic weights; strict-safety boundary per state",exact: 1/2 at m=2 vs 1/6 at m=3=M-1; alpha*_4 = 1/2,t10.py,exact rational (asserted)
+Thm. 2(a) hypothesis,"Enumeration: two i.i.d. Bern(1/2) wrong slots, correct slots 1, 0",next wrong share 5/12,t9.py,exact rational
+"Thm. 3(d), Rem. 4.1","Finite-pool counterexample, M=4, m=1",0.1000 (peer) vs 0.09053 (blind); non-monotone in alpha,t9.py,floating point
+Lemma 4.1,"Endpoint-maximum identity, 20,000 random realizations (M<=32, u_min=0.02, random a), 401-point grid; finite-difference derivative sign tol 1e-15","max excess 1.1e-16; 0 sign mismatches on 19,926 nonzero-derivative draws (74 zero-derivative draws skipped)",t9.py,floating point
+"Lemma 2.2(d,e)",Heterogeneous Laplace vs convolution (200 random cases); slotwise monotonicity (300 random shifts),max error 5.6e-16; 0 violations,t12.py,floating point (asserted)
+Prop. 2.1(b) (plus long-version kernel route),"A2_c witness M=4, m=3, partition (2,1); correct-partition witness","23/30, drift +1/60; Delta=0 vs -11/200",t12.py,exact rational (asserted)
+Prop. 3.1 zero branch,Both class laws delta_0,drift exactly 0,t12.py,exact rational (asserted)
+Cor. 3.1(5),"delta_sigma=1 resonance witness, M in {6,8,10,12,50,51}","exact zero at q=1/2+1/M, attainable for even M",t12.py,exact rational (asserted)
+"Prop. 3.2(c,d)",mu_0=0 limit; M=3 witness with G_inf(2/3)=5/576,exact; SI-WR collapses,t12.py,exact rational (asserted)
+Prop. A.1(1) (plus long-version coincidence shifts),"Composition witness (exact, M<=40000); repeated-index gap; SI-WOR self-hit",M Cov -> 3t^2/4; t/(M-1); R/M,"t12.py, t14.py",exact rational (asserted)
+"Thm. 2, Rem. 3.2",Within-slot variance witness; global-resampling witness,"drift 0 vs spurious -1/(4M); J=+1/10, drift +1/50",t12.py,exact rational (asserted)
+"Thm. 3(b)(1), Prop. A.2",M=2 threshold discontinuity at p=5/14; exact evaluation at p=5/14; certified brackets for Ex. 4.1 with round-off enclosure,"jump 0->1; Delta(1)=0, d_alpha Delta(1)=2/5; all 8 thresholds certified to +-1e-4; enclosure 1.32e-10 vs min margin 3.28e-7","t12.py, t13.py, t14.py",exact rational + enclosure (asserted)
+Thm. 3(b)(3) rate,SI-WR vanishing-variance tie,"M^2 alpha_1 = 0.250 at M=8,16,32",t12.py,exact rational (asserted)
+"Def. 2.1, Prop. 2.1(b)","Increasing-index vs uniform presentation order, M=3, R=2",2/15 vs -2/3; uniform -2/15 both,t14.py,exact rational (asserted)
+Long-version WR repeat shift,"Labels-fixed repeat shift: count-only rule and type-equality rule, exact LOO-WR enumeration","r_0=0, mean p^2 exact; r_0=t, gap t/N exact",t14.py,exact rational (asserted)
+Cor. 3.1(4),"Opposite LOO/SI signs near unselected crossing 1/3, M=3k+2","SI gap < 0 < LOO gap for k=1,3,10,100",t14.py,exact rational (asserted)
+Rem. 3.2; Thm. 3(b)(3),"Constant weights 1/4, 3/4; SI-WR tie safe without separation","all mixed states negative; all q<=1/2 negative for alpha in {0.01,0.1,0.5,1}",t14.py,exact rational (asserted)
+Rem. 3.1,Exact rational enumeration: Rem. 3.1 witness values; Delta_M=(q(1-q)D-C)/Z on 200 random pools (M<=4); expectations C_x and C_x/2,exact,t14.py,exact rational (asserted)
+Long-version kernel route,"Anchored two-mean shortcut, M=2, alpha=1",drift +1/15 with both mean orders favouring correct,t14.py,exact rational (asserted)
+Normalization term (§3.1),"Drift sign of second-moment term, Ex. 3.1(a)","-q(1-q)/w*^2 * (m_{2,0}-m_{2,1}) = -1/48",t14.py,exact rational (asserted)
+Thm. 3(b)(1) (plus long-version checks),Binary anchors at alpha=1; position-pair average R=3; final-cell endpoint M=2,"peer-band -1/2 vs exact 0; 1/N; 411/800, 189/400, 9/20, hold part 459/800",t14.py,exact rational (asserted)
+"Thm. 3(b)(1,2), Thm. 2(c), Prop. A.1",Left-limit endpoint condition M=2; normalization channel one prompt; zero conventions,"root 0.877628, Delta(1^-)=0, Delta(1)=-1/22; J_agg=1/16, drift 1/15, nu=49/510; hold drift 0",t14.py,exact rational (asserted)
+Thm. 4(ii),Uncertified fallback; discontinuity at alpha=0; envelope with exact bands,+1/15; g(0)=1/2 vs 1/4; F^lo=delta_0,t12.py,exact rational (asserted)

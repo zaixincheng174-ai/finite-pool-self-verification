@@ -1,0 +1,464 @@
+{
+ "fixture": false,
+ "passed": true,
+ "families": {
+  "qwen/kk": {
+   "joint_pass_prob": 0.0,
+   "n_source_prompts": 116,
+   "n_target": 200,
+   "trials": 400,
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "mean_hw_correcting_pp": 4.9419986113138235,
+   "mean_hw_collapsing_pp": 5.9763545671949405,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "4": 60,
+     "5": 60
+    },
+    "eligible": {
+     "4": 59,
+     "5": 57
+    },
+    "cal2_raw": {
+     "5": 320,
+     "4": 320
+    },
+    "n_source": 116,
+    "min_source": 20,
+    "projected_total": 618.6666666666666,
+    "target": 200,
+    "passed": true
+   },
+   "projected_costs": {
+    "a": 8.5885,
+    "b": 16.9285,
+    "c": 1.373,
+    "d": 2.4112
+   },
+   "affordable": true,
+   "passed": false,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "4-3-6-LOO-WR",
+       "8-6-6-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.822331487537384,
+      "best_collapsing_lower": 0.07233148753738394,
+      "feasible": true
+     }
+    ],
+    "excluded": []
+   },
+   "cal1_safe_candidate": true
+  },
+  "qwen/math": {
+   "joint_pass_prob": 0.9425,
+   "n_source_prompts": 23,
+   "n_target": 200,
+   "trials": 400,
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "mean_hw_correcting_pp": 8.148999128604888,
+   "mean_hw_collapsing_pp": 3.7948407331717022,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "5": 40,
+     "2": 40,
+     "3": 40,
+     "4": 40
+    },
+    "eligible": {
+     "5": 11,
+     "4": 7,
+     "3": 3,
+     "2": 2
+    },
+    "cal2_raw": {
+     "3": 350,
+     "2": 350,
+     "5": 350,
+     "4": 350
+    },
+    "n_source": 23,
+    "min_source": 20,
+    "projected_total": 201.25,
+    "target": 200,
+    "passed": true
+   },
+   "projected_costs": {
+    "a": 10.5687,
+    "b": 24.1078,
+    "c": 2.0752,
+    "d": 3.3892
+   },
+   "affordable": true,
+   "passed": true,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "4-3-6-LOO-WR",
+       "8-6-6-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.822331487537384,
+      "best_collapsing_lower": 0.07233148753738394,
+      "feasible": true
+     }
+    ],
+    "excluded": []
+   },
+   "cal1_safe_candidate": true
+  },
+  "hermes/kk": {
+   "joint_pass_prob": 0.12,
+   "n_source_prompts": 63,
+   "n_target": 200,
+   "trials": 400,
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "mean_hw_correcting_pp": 4.375733564761402,
+   "mean_hw_collapsing_pp": 4.3892794084506015,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "4": 60,
+     "5": 60
+    },
+    "eligible": {
+     "4": 39,
+     "5": 24
+    },
+    "cal2_raw": {
+     "5": 320,
+     "4": 320
+    },
+    "n_source": 63,
+    "min_source": 20,
+    "projected_total": 336.0,
+    "target": 200,
+    "passed": true
+   },
+   "projected_costs": {
+    "a": 8.2386,
+    "b": 11.5664,
+    "c": 1.4947,
+    "d": 2.0937
+   },
+   "affordable": true,
+   "passed": false,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "4-3-6-LOO-WR",
+       "8-6-6-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.822331487537384,
+      "best_collapsing_lower": 0.07233148753738394,
+      "feasible": true
+     }
+    ],
+    "excluded": []
+   },
+   "cal1_safe_candidate": false
+  },
+  "hermes/math": {
+   "joint_pass_prob": 0.0,
+   "n_source_prompts": 26,
+   "n_target": 200,
+   "trials": 400,
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "mean_hw_correcting_pp": 3.3132496372203843,
+   "mean_hw_collapsing_pp": 3.7777052665348037,
+   "q_correcting": 0.875,
+   "q_collapsing": 0.875,
+   "recruitment": {
+    "raw": {
+     "5": 40,
+     "2": 40,
+     "3": 40,
+     "4": 40
+    },
+    "eligible": {
+     "5": 4,
+     "2": 9,
+     "3": 7,
+     "4": 6
+    },
+    "cal2_raw": {
+     "3": 350,
+     "2": 350,
+     "5": 350,
+     "4": 350
+    },
+    "n_source": 26,
+    "min_source": 20,
+    "projected_total": 227.5,
+    "target": 200,
+    "passed": true
+   },
+   "projected_costs": {
+    "a": 9.082,
+    "b": 15.1251,
+    "c": 2.4206,
+    "d": 4.4653
+   },
+   "affordable": true,
+   "passed": false,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "4-3-6-LOO-WR",
+       "8-6-6-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.697331487537384,
+      "best_collapsing_lower": 0.19733148753738394,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "natural": 200
+      },
+      "K": 6,
+      "best_correcting_upper": -0.822331487537384,
+      "best_collapsing_lower": 0.07233148753738394,
+      "feasible": true
+     }
+    ],
+    "excluded": []
+   },
+   "cal1_safe_candidate": true
+  }
+ },
+ "admitted": [
+  "qwen/math"
+ ],
+ "m5_fixed_cal2_route": [
+  "qwen/math"
+ ],
+ "measured_usage": {
+  "qwen": {
+   "kk:1024": [
+    3840,
+    419.8380508511327
+   ],
+   "kk:512": [
+    1280,
+    101.54509105323814
+   ],
+   "math:1024": [
+    5120,
+    502.52131224493496
+   ],
+   "math:512": [
+    1280,
+    99.37847825395875
+   ],
+   "score": [
+    23502,
+    4417.960026924498
+   ],
+   "score:kk": [
+    256,
+    18.477580318925902
+   ],
+   "score:math": [
+    256,
+    19.51219658809714
+   ],
+   "vf:kk": [
+    256,
+    2.7706123399548233
+   ],
+   "vf:math": [
+    256,
+    2.930668904213235
+   ]
+  },
+  "hermes": {
+   "kk:1024": [
+    3840,
+    301.05760729615577
+   ],
+   "kk:512": [
+    1280,
+    85.31683139386587
+   ],
+   "math:1024": [
+    5120,
+    322.31817681272514
+   ],
+   "math:512": [
+    1280,
+    74.38933523301966
+   ],
+   "score": [
+    23546,
+    2278.137695846148
+   ],
+   "score:kk": [
+    256,
+    12.032320019090548
+   ],
+   "score:math": [
+    256,
+    10.22419626195915
+   ],
+   "vf:kk": [
+    256,
+    1.8363247560337186
+   ],
+   "vf:math": [
+    256,
+    1.5979170689824969
+   ]
+  }
+ },
+ "projected_usd": {
+  "a": 10.5687,
+  "b": 24.1078,
+  "c": 2.0752,
+  "d": 3.3892
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "stage": "c",
+ "fixture": false,
+ "populations": {
+  "qwen/math/standalone": {
+   "n": 119,
+   "path": "qwen/math/stage_c/standalone/results.json"
+  },
+  "qwen/math/combined": {
+   "n": 200,
+   "path": "qwen/math/stage_c/combined/results.json"
+  },
+  "qwen/kk/standalone": {
+   "n": 200,
+   "path": "qwen/kk/stage_c/standalone/results.json"
+  },
+  "hermes/kk/standalone": {
+   "n": 200,
+   "path": "hermes/kk/stage_c/standalone/results.json"
+  },
+  "hermes/math/standalone": {
+   "n": 109,
+   "path": "hermes/math/stage_c/standalone/results.json"
+  },
+  "hermes/math/combined": {
+   "n": 200,
+   "path": "hermes/math/stage_c/combined/results.json"
+  }
+ },
+ "test_unions": {
+  "qwen/math": {
+   "standalone": 119,
+   "combined": 200,
+   "overlap": 106,
+   "distinct": 213
+  },
+  "qwen/kk": {
+   "standalone": 200,
+   "combined": 0,
+   "overlap": 0,
+   "distinct": 200
+  },
+  "hermes/kk": {
+   "standalone": 200,
+   "combined": 0,
+   "overlap": 0,
+   "distinct": 200
+  },
+  "hermes/math": {
+   "standalone": 109,
+   "combined": 200,
+   "overlap": 96,
+   "distinct": 213
+  }
+ },
+ "frame_costs": {
+  "a": 20.0813,
+  "b": 49.4768,
+  "c": 2.98,
+  "d": 6.3344
+ },
+ "cache_receipts": {
+  "qwen": "01f704d6cf364e45854c3a8ef645d52a",
+  "hermes": "eef8ba50ca83475fac660314e008f752"
+ }
+}

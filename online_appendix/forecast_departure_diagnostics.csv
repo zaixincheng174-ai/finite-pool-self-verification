@@ -1,0 +1,7 @@
+population,plugin_residual_larger_pp,plugin_residual_smaller_pp,plugin_residual_si_pp,residual_corr_larger,residual_corr_smaller,residual_corr_si
+Qwen/MATH-500,-11.41,-8.54,4.25,0.234,0.327,0.107
+Qwen/MATH comb.,-13.36,-11.67,3.19,0.268,0.311,0.148
+Qwen/K&K,-1.04,1.42,7.14,0.061,0.131,0.017
+Hermes/MATH-500,-0.78,0.71,2.94,0.251,0.307,0.215
+Hermes/MATH comb.,-0.62,0.63,3.14,0.215,0.264,0.194
+Hermes/K&K,-0.79,0.8,7.27,0.037,0.065,0.059

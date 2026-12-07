@@ -1,0 +1,274 @@
+[
+ {
+  "stage": "a",
+  "model": "qwen",
+  "requested": {
+   "kk": 2816,
+   "score": 50888,
+   "vf": 512,
+   "math": 2816
+  },
+  "misses": {
+   "score": 18942
+  },
+  "backend_seconds": {
+   "score": 3691.902774127666
+  },
+  "wall_seconds": 3717.603427171707,
+  "revision": "before delimiter extension"
+ },
+ {
+  "stage": "a",
+  "model": "hermes",
+  "requested": {
+   "kk": 2816,
+   "score": 45980,
+   "vf": 512,
+   "math": 2816
+  },
+  "misses": {
+   "score": 5969
+  },
+  "backend_seconds": {
+   "score": 772.6956268977374
+  },
+  "wall_seconds": 826.2852363586426,
+  "revision": "before delimiter extension"
+ },
+ {
+  "stage": "a",
+  "model": "qwen",
+  "requested": {
+   "score": 25600
+  },
+  "misses": {},
+  "backend_seconds": {},
+  "wall_seconds": 4.714673280715942,
+  "revision": "before delimiter extension"
+ },
+ {
+  "stage": "b",
+  "model": "qwen",
+  "requested": {
+   "score": 928
+  },
+  "misses": {
+   "score": 867
+  },
+  "backend_seconds": {
+   "score": 148.10362862306647
+  },
+  "wall_seconds": 148.39002013206482,
+  "revision": "before delimiter extension"
+ },
+ {
+  "stage": "b",
+  "model": "hermes",
+  "requested": {
+   "score": 1246
+  },
+  "misses": {
+   "score": 377
+  },
+  "backend_seconds": {
+   "score": 86.25536960409954
+  },
+  "wall_seconds": 86.51053285598755,
+  "revision": "before delimiter extension"
+ },
+ {
+  "stage": "b",
+  "model": "qwen",
+  "requested": {
+   "score": 207808
+  },
+  "misses": {
+   "score": 17630
+  },
+  "backend_seconds": {
+   "score": 2289.73080160236
+  },
+  "wall_seconds": 2348.782953977585,
+  "revision": "before delimiter extension"
+ },
+ {
+  "stage": "a",
+  "model": "qwen",
+  "requested": {
+   "kk": 2816,
+   "score": 50888,
+   "vf": 512,
+   "math": 2816
+  },
+  "misses": {},
+  "backend_seconds": {},
+  "wall_seconds": 24.44893169403076
+ },
+ {
+  "stage": "a",
+  "model": "hermes",
+  "requested": {
+   "kk": 2816,
+   "score": 45980,
+   "vf": 512,
+   "math": 2816
+  },
+  "misses": {},
+  "backend_seconds": {},
+  "wall_seconds": 53.533480405807495
+ },
+ {
+  "stage": "a",
+  "model": "qwen",
+  "requested": {
+   "score": 25600
+  },
+  "misses": {},
+  "backend_seconds": {},
+  "wall_seconds": 4.579739093780518
+ },
+ {
+  "stage": "b",
+  "model": "qwen",
+  "requested": {
+   "score": 928
+  },
+  "misses": {},
+  "backend_seconds": {},
+  "wall_seconds": 0.22084832191467285
+ },
+ {
+  "stage": "b",
+  "model": "hermes",
+  "requested": {
+   "score": 1246
+  },
+  "misses": {},
+  "backend_seconds": {},
+  "wall_seconds": 0.20368027687072754
+ },
+ {
+  "stage": "b",
+  "model": "qwen",
+  "requested": {
+   "score": 234976
+  },
+  "misses": {
+   "score": 4580
+  },
+  "backend_seconds": {
+   "score": 603.972833926091
+  },
+  "wall_seconds": 643.6853003501892
+ },
+ {
+  "stage": "b",
+  "model": "hermes",
+  "requested": {
+   "score": 363220
+  },
+  "misses": {
+   "score": 23906
+  },
+  "backend_seconds": {
+   "score": 2745.225255103782
+  },
+  "wall_seconds": 2787.762073278427
+ },
+ {
+  "stage": "c",
+  "model": "qwen",
+  "requested": {
+   "vf": 3792,
+   "score": 3792
+  },
+  "misses": {
+   "vf": 1360
+  },
+  "backend_seconds": {
+   "vf": 198.8678703471087
+  },
+  "wall_seconds": 200.37553477287292
+ },
+ {
+  "stage": "c",
+  "model": "hermes",
+  "requested": {
+   "vf": 1380,
+   "score": 1380
+  },
+  "misses": {
+   "vf": 412
+  },
+  "backend_seconds": {
+   "vf": 83.76866792305373
+  },
+  "wall_seconds": 84.1065514087677
+ },
+ {
+  "stage": "c",
+  "model": "qwen",
+  "requested": {
+   "vf": 24912,
+   "score": 166080,
+   "refinement": 1914
+  },
+  "misses": {
+   "score": 1802,
+   "vf": 9094
+  },
+  "backend_seconds": {
+   "score": 200.61450437735766,
+   "vf": 936.4354960657656
+  },
+  "wall_seconds": 1157.712503194809
+ },
+ {
+  "stage": "c",
+  "model": "hermes",
+  "requested": {
+   "vf": 39264,
+   "score": 261760,
+   "refinement": 1854
+  },
+  "misses": {
+   "refinement": 255,
+   "score": 3959,
+   "vf": 8090
+  },
+  "backend_seconds": {
+   "refinement": 38.53103949292563,
+   "score": 417.34743243432604,
+   "vf": 862.4589653050061
+  },
+  "wall_seconds": 1344.9372460842133
+ },
+ {
+  "stage": "d",
+  "model": "qwen",
+  "requested": {
+   "score": 380952
+  },
+  "misses": {
+   "score": 7132
+  },
+  "backend_seconds": {
+   "score": 822.9954014965333
+  },
+  "wall_seconds": 856.4691023826599
+ },
+ {
+  "stage": "d",
+  "model": "hermes",
+  "requested": {
+   "score": 444560
+  },
+  "misses": {
+   "score": 10341
+  },
+  "backend_seconds": {
+   "score": 1036.3257580823265
+  },
+  "wall_seconds": 1069.6857376098633
+ }
+]

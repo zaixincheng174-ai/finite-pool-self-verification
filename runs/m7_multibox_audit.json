@@ -1,0 +1,526 @@
+{
+ "scanned": {
+  "stage_e": 3105,
+  "cal1": 160,
+  "cal2": 1400,
+  "test": 500,
+  "test_supplement": 1000
+ },
+ "distinct_box_counts": {
+  "stage_e": 18,
+  "cal1": 3,
+  "cal2": 6,
+  "test": 1,
+  "test_supplement": 4
+ },
+ "adjudications": {
+  "math/algebra/test/333": {
+   "fold": "stage_e",
+   "boxes": [
+    "-3",
+    "3"
+   ],
+   "original_gold": "3",
+   "repaired_gold": "-3",
+   "components": null,
+   "alternatives": null,
+   "category": "nonanswer box",
+   "reason": "105d + 105 = -210 gives d = -3. The editorial +3 is incorrect.",
+   "prospective_draws": 2
+  },
+  "math/algebra/test/405": {
+   "fold": "stage_e",
+   "boxes": [
+    "10\\sqrt{2}",
+    "10\\sqrt 2"
+   ],
+   "original_gold": "10\\sqrt 2",
+   "repaired_gold": "10\\sqrt 2",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent repeated derivation",
+   "reason": "Both forms express the same hypotenuse.",
+   "prospective_draws": 1
+  },
+  "math/algebra/test/414": {
+   "fold": "stage_e",
+   "boxes": [
+    "-2",
+    "1"
+   ],
+   "original_gold": "-2, 1",
+   "repaired_gold": "-2, 1",
+   "components": [
+    "-2",
+    "1"
+   ],
+   "alternatives": null,
+   "category": "required components",
+   "reason": "Both -2 and 1 satisfy the original radical equation.",
+   "prospective_draws": 2
+  },
+  "math/geometry/test/62": {
+   "fold": "stage_e",
+   "boxes": [
+    "0.25\\text{ cm}",
+    "0.25\\,\\text{ cm}"
+   ],
+   "original_gold": "0.25\\,\\text{ cm}",
+   "repaired_gold": "0.25\\,\\text{ cm}",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent repeated derivation",
+   "reason": "Both solutions give a rise of 0.25 cm.",
+   "prospective_draws": 0
+  },
+  "math/geometry/test/323": {
+   "fold": "stage_e",
+   "boxes": [
+    "\\frac{25}{13}",
+    "1\\frac{12}{13}"
+   ],
+   "original_gold": "1\\frac{12}{13}",
+   "repaired_gold": "\\frac{25}{13}",
+   "components": null,
+   "alternatives": [
+    "\\frac{25}{13}",
+    "1\\frac{12}{13}"
+   ],
+   "category": "equivalent repeated derivation",
+   "reason": "25/13 equals the mixed number 1 and 12/13.",
+   "prospective_draws": 1
+  },
+  "math/geometry/test/376": {
+   "fold": "stage_e",
+   "boxes": [
+    "\\frac{3}{2}",
+    "\\frac32"
+   ],
+   "original_gold": "\\frac32",
+   "repaired_gold": "\\frac32",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent repeated derivation",
+   "reason": "Both forms express the same tangent 3/2.",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/test/12": {
+   "fold": "stage_e",
+   "boxes": [
+    "5 - 10i",
+    "11",
+    "-3 + 6i"
+   ],
+   "original_gold": "-3 + 6i",
+   "repaired_gold": "5 - 10i, 11, -3 + 6i",
+   "components": [
+    "5 - 10i",
+    "11",
+    "-3 + 6i"
+   ],
+   "alternatives": null,
+   "category": "required components",
+   "reason": "Each of a, b and c can be opposite d. The diagonal midpoints give b+c-a, a+c-b and a+b-c.",
+   "prospective_draws": 2
+  },
+  "math/intermediate_algebra/test/52": {
+   "fold": "stage_e",
+   "boxes": [
+    "-3\\sqrt5-5",
+    "-3 \\sqrt{5} - 5"
+   ],
+   "original_gold": "-3 \\sqrt{5} - 5",
+   "repaired_gold": "-3 \\sqrt{5} - 5",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent repeated derivation",
+   "reason": "The two expressions for b differ only in TeX spacing.",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/test/563": {
+   "fold": "stage_e",
+   "boxes": [
+    "3",
+    "\\frac{2}{5}"
+   ],
+   "original_gold": "3, \\frac{2}{5}",
+   "repaired_gold": "3, \\frac{2}{5}",
+   "components": [
+    "3",
+    "\\frac{2}{5}"
+   ],
+   "alternatives": null,
+   "category": "required components",
+   "reason": "Both 3 and 2/5 satisfy the original equation and domain.",
+   "prospective_draws": 1
+  },
+  "math/intermediate_algebra/test/576": {
+   "fold": "stage_e",
+   "boxes": [
+    "(10, 0)",
+    "(0,0)"
+   ],
+   "original_gold": "(10, 0), (0,0)",
+   "repaired_gold": "(10, 0)",
+   "components": null,
+   "alternatives": [
+    "(10, 0)",
+    "(0,0)"
+   ],
+   "category": "either answer",
+   "reason": "The question accepts one of the foci (0,0) and (10,0).",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/test/772": {
+   "fold": "stage_e",
+   "boxes": [
+    "\\left(\\tfrac32, -\\tfrac52\\right)",
+    "\\left(-\\tfrac52, -\\tfrac52\\right)"
+   ],
+   "original_gold": "\\left(\\tfrac32, -\\tfrac52\\right), \\left(-\\tfrac52, -\\tfrac52\\right)",
+   "repaired_gold": "\\left(\\tfrac32, -\\tfrac52\\right)",
+   "components": null,
+   "alternatives": [
+    "\\left(\\tfrac32, -\\tfrac52\\right)",
+    "\\left(-\\tfrac52, -\\tfrac52\\right)"
+   ],
+   "category": "either answer",
+   "reason": "The question accepts one of the two vertices.",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/test/796": {
+   "fold": "stage_e",
+   "boxes": [
+    "(3,-5)",
+    "(0,0)"
+   ],
+   "original_gold": "(0,0)",
+   "repaired_gold": "(3,-5)",
+   "components": null,
+   "alternatives": null,
+   "category": "nonanswer box",
+   "reason": "Oddness implies (3,-5). The origin requires that 0 belong to the domain, which is unstated.",
+   "prospective_draws": 0
+  },
+  "math/prealgebra/test/45": {
+   "fold": "stage_e",
+   "boxes": [
+    "x+11",
+    "11+x"
+   ],
+   "original_gold": "x+11, 11+x",
+   "repaired_gold": "x+11",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent repeated derivation",
+   "reason": "Both forms are x + 11.",
+   "prospective_draws": 0
+  },
+  "math/prealgebra/test/254": {
+   "fold": "stage_e",
+   "boxes": [
+    "\\phantom{2}",
+    "\\phantom{2}",
+    "4"
+   ],
+   "original_gold": "4",
+   "repaired_gold": "4",
+   "components": null,
+   "alternatives": null,
+   "category": "intermediate box",
+   "reason": "The phantom boxes are placeholders. The required number is 4.",
+   "prospective_draws": 0
+  },
+  "math/prealgebra/test/477": {
+   "fold": "stage_e",
+   "boxes": [
+    "11",
+    "20",
+    "11",
+    "20",
+    "12"
+   ],
+   "original_gold": "12",
+   "repaired_gold": "6",
+   "components": null,
+   "alternatives": null,
+   "category": "intermediate box",
+   "reason": "Boxes denote the divisor-count operator. The unboxed final answer is 6.",
+   "prospective_draws": 0
+  },
+  "math/prealgebra/test/675": {
+   "fold": "stage_e",
+   "boxes": [
+    "12x -34",
+    "-34 + 12x"
+   ],
+   "original_gold": "12x -34, -34 + 12x",
+   "repaired_gold": "12x -34",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent repeated derivation",
+   "reason": "Both forms are 12x - 34.",
+   "prospective_draws": 1
+  },
+  "math/precalculus/test/105": {
+   "fold": "stage_e",
+   "boxes": [
+    "-1",
+    "2"
+   ],
+   "original_gold": "-1, 2",
+   "repaired_gold": "-1, 2",
+   "components": [
+    "-1",
+    "2"
+   ],
+   "alternatives": null,
+   "category": "required components",
+   "reason": "Both signs of the projected coordinate yield distinct valid values of a.",
+   "prospective_draws": 0
+  },
+  "math/precalculus/test/406": {
+   "fold": "stage_e",
+   "boxes": [
+    "\\frac{\\pi}{4}",
+    "\\frac{5\\pi}{4}"
+   ],
+   "original_gold": "\\frac{\\pi}{4}, \\frac{5\\pi}{4}",
+   "repaired_gold": "\\frac{\\pi}{4}, \\frac{5\\pi}{4}",
+   "components": [
+    "\\frac{\\pi}{4}",
+    "\\frac{5\\pi}{4}"
+   ],
+   "alternatives": null,
+   "category": "required components",
+   "reason": "Both boxed angles satisfy the original trigonometric equation.",
+   "prospective_draws": 1
+  },
+  "math/geometry/train/811": {
+   "fold": "cal1",
+   "boxes": [
+    "144",
+    "12"
+   ],
+   "original_gold": "12",
+   "repaired_gold": "12",
+   "components": null,
+   "alternatives": null,
+   "category": "intermediate trapezoid area",
+   "reason": "intermediate trapezoid area",
+   "prospective_draws": 0
+  },
+  "math/counting_and_probability/train/745": {
+   "fold": "cal1",
+   "boxes": [
+    "\" + string(n) + \"",
+    "22"
+   ],
+   "original_gold": "22",
+   "repaired_gold": "22",
+   "components": null,
+   "alternatives": null,
+   "category": "diagram annotation",
+   "reason": "diagram annotation",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/train/75": {
+   "fold": "cal1",
+   "boxes": [
+    "2x+1",
+    "-2x-1"
+   ],
+   "original_gold": "2x+1, -2x-1",
+   "repaired_gold": "2x+1, -2x-1",
+   "components": [
+    "2x+1",
+    "-2x-1"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  },
+  "math/number_theory/train/590": {
+   "fold": "cal2",
+   "boxes": [
+    "j-i \\equiv 0 \\pmod{6}",
+    "784"
+   ],
+   "original_gold": "784",
+   "repaired_gold": "784",
+   "components": null,
+   "alternatives": null,
+   "category": "intermediate exponent congruence",
+   "reason": "intermediate exponent congruence",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/train/868": {
+   "fold": "cal2",
+   "boxes": [
+    "(-5, 7)",
+    "(-5, 1)"
+   ],
+   "original_gold": "(-5, 1)",
+   "repaired_gold": "(-5, 1)",
+   "components": null,
+   "alternatives": [
+    "(-5, 7)",
+    "(-5, 1)"
+   ],
+   "category": "either individual focus accepted",
+   "reason": "either individual focus accepted",
+   "prospective_draws": 0
+  },
+  "math/precalculus/train/567": {
+   "fold": "cal2",
+   "boxes": [
+    "30^\\circ",
+    "75^\\circ, 75^\\circ"
+   ],
+   "original_gold": "30^\\circ, 75^\\circ, 75^\\circ",
+   "repaired_gold": "30^\\circ, 75^\\circ, 75^\\circ",
+   "components": [
+    "30^\\circ",
+    "75^\\circ",
+    "75^\\circ"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  },
+  "math/precalculus/train/471": {
+   "fold": "cal2",
+   "boxes": [
+    "4",
+    "-4"
+   ],
+   "original_gold": "4, -4",
+   "repaired_gold": "4, -4",
+   "components": [
+    "4",
+    "-4"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/train/178": {
+   "fold": "cal2",
+   "boxes": [
+    "\\phantom{09}",
+    "\\phantom{25}",
+    "-5"
+   ],
+   "original_gold": "-5",
+   "repaired_gold": "-5",
+   "components": null,
+   "alternatives": null,
+   "category": "factorization placeholders",
+   "reason": "factorization placeholders",
+   "prospective_draws": 0
+  },
+  "math/precalculus/train/89": {
+   "fold": "cal2",
+   "boxes": [
+    "30^\\circ",
+    "150^\\circ",
+    "30^\\circ",
+    "150^\\circ"
+   ],
+   "original_gold": "30^\\circ, 150^\\circ",
+   "repaired_gold": "30^\\circ, 150^\\circ",
+   "components": [
+    "30^\\circ",
+    "150^\\circ"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  },
+  "math500/test/number_theory/459.json": {
+   "fold": "test",
+   "boxes": [
+    "15\\frac{39}{40}",
+    "\\frac{639}{40}"
+   ],
+   "original_gold": "\\frac{639}{40}",
+   "repaired_gold": "\\frac{639}{40}",
+   "components": null,
+   "alternatives": null,
+   "category": "equivalent mixed number and improper fraction",
+   "reason": "equivalent mixed number and improper fraction",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/test/516": {
+   "fold": "test_supplement",
+   "boxes": [
+    "-10879",
+    "10879"
+   ],
+   "original_gold": "-10879, 10879",
+   "repaired_gold": "-10879, 10879",
+   "components": [
+    "-10879",
+    "10879"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  },
+  "math/algebra/test/91": {
+   "fold": "test_supplement",
+   "boxes": [
+    "\\frac{2\\sqrt{53}+53}{53}",
+    "161"
+   ],
+   "original_gold": "161",
+   "repaired_gold": "161",
+   "components": null,
+   "alternatives": null,
+   "category": "intermediate radical before requested parameter sum",
+   "reason": "intermediate radical before requested parameter sum",
+   "prospective_draws": 0
+  },
+  "math/precalculus/test/108": {
+   "fold": "test_supplement",
+   "boxes": [
+    "30^\\circ",
+    "45^\\circ",
+    "105^\\circ"
+   ],
+   "original_gold": "30^\\circ, 45^\\circ, 105^\\circ",
+   "repaired_gold": "30^\\circ, 45^\\circ, 105^\\circ",
+   "components": [
+    "30^\\circ",
+    "45^\\circ",
+    "105^\\circ"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  },
+  "math/intermediate_algebra/test/409": {
+   "fold": "test_supplement",
+   "boxes": [
+    "-\\tfrac32",
+    "-\\tfrac34"
+   ],
+   "original_gold": "-\\tfrac32, -\\tfrac34",
+   "repaired_gold": "-\\tfrac32, -\\tfrac34",
+   "components": [
+    "-\\tfrac32",
+    "-\\tfrac34"
+   ],
+   "alternatives": null,
+   "category": "required answer components",
+   "reason": "required answer components",
+   "prospective_draws": 0
+  }
+ }
+}

@@ -1,0 +1,7 @@
+population,size_forecast_orig_pp,size_forecast_recal_pp,size_shift_test_pp,rmse_orig_direct_pp,rmse_orig_mf_pp,rmse_orig_finite_pp,rmse_recal_direct_pp,rmse_recal_mf_pp,rmse_recal_finite_pp,rmse_zero_pp
+Qwen/MATH-500,12.04,12.04,12.6,2.67,7.25,7.36,2.67,7.25,7.36,7.05
+Qwen/MATH comb.,12.04,12.04,11.64,2.3,6.33,9.18,2.3,6.33,9.18,6.18
+Qwen/K&K,10.69,3.25,8.75,1.2,9.89,5.1,3.3,8.85,4.12,5.83
+Hermes/K&K,6.58,9.28,5.57,3.27,6.81,5.1,2.89,6.5,4.77,2.45
+Hermes/MATH-500,2.66,-0.24,3.0,1.86,2.62,2.12,2.27,3.07,2.33,1.5
+Hermes/MATH comb.,2.66,-0.24,2.68,1.78,2.53,1.96,2.15,3.0,2.19,1.34

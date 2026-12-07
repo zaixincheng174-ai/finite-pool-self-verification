@@ -1,0 +1,440 @@
+{
+ "fixture": true,
+ "passed": true,
+ "families": {
+  "qwen/kk": {
+   "joint_pass_prob": 1.0,
+   "n_source_prompts": 80,
+   "n_target": 240,
+   "quotas": {
+    "4": 120,
+    "5": 120
+   },
+   "population_weights": {
+    "4": 0.5,
+    "5": 0.5
+   },
+   "mean_hw_correcting_pp": 12.347778837470178,
+   "mean_hw_collapsing_pp": 5.243910792064683,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "4": 40,
+     "5": 40
+    },
+    "eligible": {
+     "4": 40,
+     "5": 40
+    },
+    "cal2_raw": {
+     "4": 120,
+     "5": 120
+    },
+    "projected": {
+     "4": 120.0,
+     "5": 120.0
+    },
+    "target_per_stratum": 120,
+    "min_source": 15,
+    "projected_total": 240.0,
+    "passed": true
+   },
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "projected_costs": {
+    "a": 1.1146,
+    "b": 1.1154,
+    "c": 1.1145,
+    "d": 1.2255
+   },
+   "affordable": true,
+   "passed": true,
+   "cal1_safe_candidate": true,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "4": 120,
+       "5": 120
+      },
+      "K": 6,
+      "best_correcting_upper": -0.654494430267334,
+      "best_collapsing_lower": 0.15449443026733412,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "4": 120,
+       "5": 120
+      },
+      "K": 6,
+      "best_correcting_upper": -0.779494430267334,
+      "best_collapsing_lower": 0.029494430267334115,
+      "feasible": true
+     }
+    ],
+    "excluded": []
+   }
+  },
+  "qwen/math": {
+   "joint_pass_prob": 1.0,
+   "n_source_prompts": 80,
+   "n_target": 240,
+   "quotas": {
+    "2": 60,
+    "3": 60,
+    "4": 60,
+    "5": 60
+   },
+   "population_weights": {
+    "2": 0.25,
+    "3": 0.25,
+    "4": 0.25,
+    "5": 0.25
+   },
+   "mean_hw_correcting_pp": 16.898568926869878,
+   "mean_hw_collapsing_pp": 10.588293288802998,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "eligible": {
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "cal2_raw": {
+     "2": 60,
+     "3": 60,
+     "4": 60,
+     "5": 60
+    },
+    "projected": {
+     "2": 60.0,
+     "3": 60.0,
+     "4": 60.0,
+     "5": 60.0
+    },
+    "target_per_stratum": 60,
+    "min_source": 15,
+    "projected_total": 240.0,
+    "passed": true
+   },
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "projected_costs": {
+    "a": 1.1146,
+    "b": 1.1154,
+    "c": 1.1145,
+    "d": 1.2255
+   },
+   "affordable": true,
+   "passed": true,
+   "cal1_safe_candidate": true,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "2": 60,
+       "3": 60,
+       "4": 60,
+       "5": 60
+      },
+      "K": 6,
+      "best_correcting_upper": -0.5548213584346771,
+      "best_collapsing_lower": 0.05482135843467728,
+      "feasible": true
+     }
+    ],
+    "excluded": [
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "2": 60,
+       "3": 60,
+       "4": 60,
+       "5": 60
+      },
+      "K": 6,
+      "best_correcting_upper": -0.6798213584346771,
+      "best_collapsing_lower": -0.07017864156532272,
+      "feasible": false
+     }
+    ]
+   }
+  },
+  "hermes/kk": {
+   "joint_pass_prob": 1.0,
+   "n_source_prompts": 80,
+   "n_target": 240,
+   "quotas": {
+    "4": 120,
+    "5": 120
+   },
+   "population_weights": {
+    "4": 0.5,
+    "5": 0.5
+   },
+   "mean_hw_correcting_pp": 12.347778837470178,
+   "mean_hw_collapsing_pp": 5.243910792064683,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "4": 40,
+     "5": 40
+    },
+    "eligible": {
+     "4": 40,
+     "5": 40
+    },
+    "cal2_raw": {
+     "4": 120,
+     "5": 120
+    },
+    "projected": {
+     "4": 120.0,
+     "5": 120.0
+    },
+    "target_per_stratum": 120,
+    "min_source": 15,
+    "projected_total": 240.0,
+    "passed": true
+   },
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "projected_costs": {
+    "a": 1.1146,
+    "b": 1.1154,
+    "c": 1.1145,
+    "d": 1.2255
+   },
+   "affordable": true,
+   "passed": true,
+   "cal1_safe_candidate": true,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "4": 120,
+       "5": 120
+      },
+      "K": 6,
+      "best_correcting_upper": -0.654494430267334,
+      "best_collapsing_lower": 0.15449443026733412,
+      "feasible": true
+     },
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "4": 120,
+       "5": 120
+      },
+      "K": 6,
+      "best_correcting_upper": -0.779494430267334,
+      "best_collapsing_lower": 0.029494430267334115,
+      "feasible": true
+     }
+    ],
+    "excluded": []
+   }
+  },
+  "hermes/math": {
+   "joint_pass_prob": 1.0,
+   "n_source_prompts": 80,
+   "n_target": 240,
+   "quotas": {
+    "2": 60,
+    "3": 60,
+    "4": 60,
+    "5": 60
+   },
+   "population_weights": {
+    "2": 0.25,
+    "3": 0.25,
+    "4": 0.25,
+    "5": 0.25
+   },
+   "mean_hw_correcting_pp": 16.898568926869878,
+   "mean_hw_collapsing_pp": 10.588293288802998,
+   "q_correcting": 0.75,
+   "q_collapsing": 0.75,
+   "recruitment": {
+    "raw": {
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "eligible": {
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "cal2_raw": {
+     "2": 60,
+     "3": 60,
+     "4": 60,
+     "5": 60
+    },
+    "projected": {
+     "2": 60.0,
+     "3": 60.0,
+     "4": 60.0,
+     "5": 60.0
+    },
+    "target_per_stratum": 60,
+    "min_source": 15,
+    "projected_total": 240.0,
+    "passed": true
+   },
+   "columns": [
+    "y_correcting",
+    "y_collapsing"
+   ],
+   "projected_costs": {
+    "a": 1.1146,
+    "b": 1.1154,
+    "c": 1.1145,
+    "d": 1.2255
+   },
+   "affordable": true,
+   "passed": true,
+   "cal1_safe_candidate": true,
+   "arm_screen": {
+    "feasible": [
+     {
+      "arms": [
+       "4-3-3-LOO-WR",
+       "8-6-3-LOO-WR"
+      ],
+      "q": 0.75,
+      "quotas": {
+       "2": 60,
+       "3": 60,
+       "4": 60,
+       "5": 60
+      },
+      "K": 6,
+      "best_correcting_upper": -0.5548213584346771,
+      "best_collapsing_lower": 0.05482135843467728,
+      "feasible": true
+     }
+    ],
+    "excluded": [
+     {
+      "arms": [
+       "8-7-6-LOO-WR",
+       "16-14-6-LOO-WR"
+      ],
+      "q": 0.875,
+      "quotas": {
+       "2": 60,
+       "3": 60,
+       "4": 60,
+       "5": 60
+      },
+      "K": 6,
+      "best_correcting_upper": -0.6798213584346771,
+      "best_collapsing_lower": -0.07017864156532272,
+      "feasible": false
+     }
+    ]
+   }
+  }
+ },
+ "measured_usage": {
+  "qwen": {
+   "kk": [
+    2560,
+    0.001236166019225493
+   ],
+   "math:1024": [
+    1280,
+    0.00048629098455421627
+   ],
+   "math:512": [
+    2560,
+    0.0009740000241436064
+   ],
+   "score": [
+    17539,
+    0.02944854597444646
+   ],
+   "vf": [
+    512,
+    0.0003548749955371022
+   ]
+  },
+  "hermes": {
+   "kk": [
+    2560,
+    0.001263916987227276
+   ],
+   "math:1024": [
+    1280,
+    0.019482208997942507
+   ],
+   "math:512": [
+    2560,
+    0.0010605010320432484
+   ],
+   "score": [
+    17539,
+    0.0373288749542553
+   ],
+   "vf": [
+    512,
+    0.00041825001244433224
+   ]
+  }
+ },
+ "projected_usd": {
+  "a": 1.1146,
+  "b": 1.1154,
+  "c": 1.1145,
+  "d": 1.2255
+ }
+}

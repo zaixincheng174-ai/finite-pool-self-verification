@@ -1,0 +1,55 @@
+{
+ "complete": true,
+ "certified": true,
+ "eligible": 600,
+ "bounds": {
+  "4-2-3-LOO-WR": {
+   "estimate": -0.07666322808881998,
+   "upper": -0.05674255466651912,
+   "delta": 0.025
+  },
+  "4-3-3-LOO-WR": {
+   "estimate": -0.061573515242838606,
+   "upper": -0.04191917074012763,
+   "delta": 0.025
+  }
+ },
+ "yield_by_stratum": {
+  "2": {
+   "raw": 440,
+   "eligible": 56,
+   "tail_eligible": 1
+  },
+  "3": {
+   "raw": 604,
+   "eligible": 103,
+   "tail_eligible": 3
+  },
+  "4": {
+   "raw": 653,
+   "eligible": 162,
+   "tail_eligible": 0
+  },
+  "5": {
+   "raw": 751,
+   "eligible": 279,
+   "tail_eligible": 1
+  }
+ },
+ "secondary_descriptive_drifts": {
+  "4-2-3-LOO-WR": {
+   "n": 600,
+   "pointwise_085": -0.10982162824879728,
+   "peer_only": -0.30150229743814366
+  },
+  "4-3-3-LOO-WR": {
+   "n": 600,
+   "pointwise_085": -0.06394505982677688,
+   "peer_only": 0.0758007291041092
+  }
+ },
+ "raw": 2448,
+ "raw_duplicates": 747,
+ "unused_eligible_tail": 5,
+ "stop_reason": "target"
+}

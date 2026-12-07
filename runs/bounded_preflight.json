@@ -1,0 +1,1330 @@
+{
+ "usage": {
+  "qwen": {
+   "kk:1024": [
+    1280,
+    139.39445527107455
+   ],
+   "kk:512": [
+    1280,
+    101.54509105323814
+   ],
+   "math:1024": [
+    1280,
+    150.65240146499127
+   ],
+   "math:512": [
+    1280,
+    99.37847825395875
+   ],
+   "score:kk": [
+    256,
+    18.477580318925902
+   ],
+   "score:math": [
+    256,
+    19.51219658809714
+   ],
+   "vf:kk": [
+    256,
+    2.7706123399548233
+   ],
+   "vf:math": [
+    256,
+    2.930668904213235
+   ]
+  },
+  "hermes": {
+   "kk:1024": [
+    1280,
+    100.96736156614497
+   ],
+   "kk:512": [
+    1280,
+    85.31683139386587
+   ],
+   "math:1024": [
+    1280,
+    99.03055114205927
+   ],
+   "math:512": [
+    1280,
+    74.38933523301966
+   ],
+   "score:kk": [
+    256,
+    12.032320019090548
+   ],
+   "score:math": [
+    256,
+    10.22419626195915
+   ],
+   "vf:kk": [
+    256,
+    1.8363247560337186
+   ],
+   "vf:math": [
+    256,
+    1.5979170689824969
+   ]
+  }
+ },
+ "projected": {
+  "a": 6.5178
+ },
+ "protocols": {
+  "qwen": {
+   "kk": {
+    "max_tokens": 1024,
+    "ids": [
+     "kk/cal1/4/47",
+     "kk/cal1/5/40",
+     "kk/cal1/5/0",
+     "kk/cal1/5/36",
+     "kk/cal1/5/37",
+     "kk/cal1/4/36",
+     "kk/cal1/5/26",
+     "kk/cal1/4/4",
+     "kk/cal1/5/50",
+     "kk/cal1/5/34",
+     "kk/cal1/5/14",
+     "kk/cal1/5/57",
+     "kk/cal1/4/49",
+     "kk/cal1/4/54",
+     "kk/cal1/4/20",
+     "kk/cal1/4/57",
+     "kk/cal1/4/40",
+     "kk/cal1/4/16",
+     "kk/cal1/5/53",
+     "kk/cal1/5/54",
+     "kk/cal1/5/41",
+     "kk/cal1/4/22",
+     "kk/cal1/5/3",
+     "kk/cal1/4/46",
+     "kk/cal1/4/25",
+     "kk/cal1/4/32",
+     "kk/cal1/5/28",
+     "kk/cal1/5/2",
+     "kk/cal1/4/0",
+     "kk/cal1/4/19",
+     "kk/cal1/5/24",
+     "kk/cal1/5/16",
+     "kk/cal1/4/21",
+     "kk/cal1/5/30",
+     "kk/cal1/4/10",
+     "kk/cal1/5/31",
+     "kk/cal1/5/15",
+     "kk/cal1/4/30",
+     "kk/cal1/4/34",
+     "kk/cal1/5/9"
+    ],
+    "by_length_level": {
+     "512": {
+      "4": {
+       "ids": [
+        "kk/cal1/4/47",
+        "kk/cal1/4/36",
+        "kk/cal1/4/4",
+        "kk/cal1/4/49",
+        "kk/cal1/4/54",
+        "kk/cal1/4/20",
+        "kk/cal1/4/57",
+        "kk/cal1/4/40",
+        "kk/cal1/4/16",
+        "kk/cal1/4/22",
+        "kk/cal1/4/46",
+        "kk/cal1/4/25",
+        "kk/cal1/4/32",
+        "kk/cal1/4/0",
+        "kk/cal1/4/19",
+        "kk/cal1/4/21",
+        "kk/cal1/4/10",
+        "kk/cal1/4/30",
+        "kk/cal1/4/34"
+       ],
+       "draws": 608,
+       "output_tokens": 295118,
+       "finish": {
+        "length": 362,
+        "stop": 246
+       },
+       "clipped": 0.5953947368421053,
+       "complete_answer": 0.42105263157894735,
+       "stopped_complete": 0.40460526315789475,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/4/49",
+         "kk/cal1/4/54",
+         "kk/cal1/4/20",
+         "kk/cal1/4/57",
+         "kk/cal1/4/16",
+         "kk/cal1/4/22",
+         "kk/cal1/4/46",
+         "kk/cal1/4/25",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/19",
+         "kk/cal1/4/21",
+         "kk/cal1/4/10"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/4/49",
+         "kk/cal1/4/54",
+         "kk/cal1/4/20",
+         "kk/cal1/4/57",
+         "kk/cal1/4/16",
+         "kk/cal1/4/22",
+         "kk/cal1/4/46",
+         "kk/cal1/4/25",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/19",
+         "kk/cal1/4/21",
+         "kk/cal1/4/10"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/4/19"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "kk/cal1/5/40",
+        "kk/cal1/5/0",
+        "kk/cal1/5/36",
+        "kk/cal1/5/37",
+        "kk/cal1/5/26",
+        "kk/cal1/5/50",
+        "kk/cal1/5/34",
+        "kk/cal1/5/14",
+        "kk/cal1/5/57",
+        "kk/cal1/5/53",
+        "kk/cal1/5/54",
+        "kk/cal1/5/41",
+        "kk/cal1/5/3",
+        "kk/cal1/5/28",
+        "kk/cal1/5/2",
+        "kk/cal1/5/24",
+        "kk/cal1/5/16",
+        "kk/cal1/5/30",
+        "kk/cal1/5/31",
+        "kk/cal1/5/15",
+        "kk/cal1/5/9"
+       ],
+       "draws": 672,
+       "output_tokens": 335655,
+       "finish": {
+        "length": 521,
+        "stop": 151
+       },
+       "clipped": 0.7752976190476191,
+       "complete_answer": 0.23214285714285715,
+       "stopped_complete": 0.22470238095238096,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/5/37",
+         "kk/cal1/5/28",
+         "kk/cal1/5/2",
+         "kk/cal1/5/16",
+         "kk/cal1/5/30"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/5/37",
+         "kk/cal1/5/28",
+         "kk/cal1/5/2",
+         "kk/cal1/5/16",
+         "kk/cal1/5/30"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": []
+       }
+      }
+     },
+     "1024": {
+      "4": {
+       "ids": [
+        "kk/cal1/4/47",
+        "kk/cal1/4/36",
+        "kk/cal1/4/4",
+        "kk/cal1/4/49",
+        "kk/cal1/4/54",
+        "kk/cal1/4/20",
+        "kk/cal1/4/57",
+        "kk/cal1/4/40",
+        "kk/cal1/4/16",
+        "kk/cal1/4/22",
+        "kk/cal1/4/46",
+        "kk/cal1/4/25",
+        "kk/cal1/4/32",
+        "kk/cal1/4/0",
+        "kk/cal1/4/19",
+        "kk/cal1/4/21",
+        "kk/cal1/4/10",
+        "kk/cal1/4/30",
+        "kk/cal1/4/34"
+       ],
+       "draws": 608,
+       "output_tokens": 328348,
+       "finish": {
+        "stop": 607,
+        "length": 1
+       },
+       "clipped": 0.001644736842105263,
+       "complete_answer": 0.9884868421052632,
+       "stopped_complete": 0.9884868421052632,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/4",
+         "kk/cal1/4/49",
+         "kk/cal1/4/54",
+         "kk/cal1/4/20",
+         "kk/cal1/4/57",
+         "kk/cal1/4/40",
+         "kk/cal1/4/16",
+         "kk/cal1/4/22",
+         "kk/cal1/4/46",
+         "kk/cal1/4/25",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/19",
+         "kk/cal1/4/21",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/4",
+         "kk/cal1/4/49",
+         "kk/cal1/4/54",
+         "kk/cal1/4/20",
+         "kk/cal1/4/57",
+         "kk/cal1/4/40",
+         "kk/cal1/4/16",
+         "kk/cal1/4/22",
+         "kk/cal1/4/46",
+         "kk/cal1/4/25",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/19",
+         "kk/cal1/4/21",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/4",
+         "kk/cal1/4/49",
+         "kk/cal1/4/54",
+         "kk/cal1/4/20",
+         "kk/cal1/4/57",
+         "kk/cal1/4/40",
+         "kk/cal1/4/16",
+         "kk/cal1/4/22",
+         "kk/cal1/4/46",
+         "kk/cal1/4/25",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/19",
+         "kk/cal1/4/21",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "kk/cal1/5/40",
+        "kk/cal1/5/0",
+        "kk/cal1/5/36",
+        "kk/cal1/5/37",
+        "kk/cal1/5/26",
+        "kk/cal1/5/50",
+        "kk/cal1/5/34",
+        "kk/cal1/5/14",
+        "kk/cal1/5/57",
+        "kk/cal1/5/53",
+        "kk/cal1/5/54",
+        "kk/cal1/5/41",
+        "kk/cal1/5/3",
+        "kk/cal1/5/28",
+        "kk/cal1/5/2",
+        "kk/cal1/5/24",
+        "kk/cal1/5/16",
+        "kk/cal1/5/30",
+        "kk/cal1/5/31",
+        "kk/cal1/5/15",
+        "kk/cal1/5/9"
+       ],
+       "draws": 672,
+       "output_tokens": 418417,
+       "finish": {
+        "stop": 665,
+        "length": 7
+       },
+       "clipped": 0.010416666666666666,
+       "complete_answer": 0.9791666666666666,
+       "stopped_complete": 0.9791666666666666,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/0",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/50",
+         "kk/cal1/5/34",
+         "kk/cal1/5/14",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/41",
+         "kk/cal1/5/3",
+         "kk/cal1/5/28",
+         "kk/cal1/5/2",
+         "kk/cal1/5/24",
+         "kk/cal1/5/16",
+         "kk/cal1/5/30",
+         "kk/cal1/5/31",
+         "kk/cal1/5/15",
+         "kk/cal1/5/9"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/0",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/50",
+         "kk/cal1/5/34",
+         "kk/cal1/5/14",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/41",
+         "kk/cal1/5/3",
+         "kk/cal1/5/28",
+         "kk/cal1/5/2",
+         "kk/cal1/5/24",
+         "kk/cal1/5/16",
+         "kk/cal1/5/30",
+         "kk/cal1/5/31",
+         "kk/cal1/5/15",
+         "kk/cal1/5/9"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/0",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/50",
+         "kk/cal1/5/34",
+         "kk/cal1/5/14",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/41",
+         "kk/cal1/5/3",
+         "kk/cal1/5/28",
+         "kk/cal1/5/2",
+         "kk/cal1/5/24",
+         "kk/cal1/5/16",
+         "kk/cal1/5/30",
+         "kk/cal1/5/31",
+         "kk/cal1/5/15",
+         "kk/cal1/5/9"
+        ]
+       }
+      }
+     }
+    },
+    "verifier_usage": {
+     "score": [
+      256,
+      18.477580318925902
+     ],
+     "vf": [
+      256,
+      2.7706123399548233
+     ]
+    }
+   },
+   "math": {
+    "max_tokens": 1024,
+    "ids": [
+     "math/precalculus/train/48",
+     "math/algebra/train/818",
+     "math/algebra/train/329",
+     "math/algebra/train/544",
+     "math/precalculus/train/391",
+     "math/algebra/train/257",
+     "math/prealgebra/train/736",
+     "math/geometry/train/792",
+     "math/prealgebra/train/773",
+     "math/counting_and_probability/train/395",
+     "math/number_theory/train/584",
+     "math/counting_and_probability/train/351",
+     "math/algebra/train/1630",
+     "math/counting_and_probability/train/47",
+     "math/geometry/train/811",
+     "math/algebra/train/1291",
+     "math/intermediate_algebra/train/1013",
+     "math/precalculus/train/374",
+     "math/algebra/train/1382",
+     "math/intermediate_algebra/train/978",
+     "math/precalculus/train/154",
+     "math/counting_and_probability/train/617",
+     "math/intermediate_algebra/train/420",
+     "math/prealgebra/train/898",
+     "math/intermediate_algebra/train/943",
+     "math/counting_and_probability/train/607",
+     "math/algebra/train/1584",
+     "math/algebra/train/1501",
+     "math/number_theory/train/759",
+     "math/prealgebra/train/1192",
+     "math/intermediate_algebra/train/1115",
+     "math/precalculus/train/367",
+     "math/number_theory/train/589",
+     "math/intermediate_algebra/train/1261",
+     "math/algebra/train/1304",
+     "math/intermediate_algebra/train/580",
+     "math/counting_and_probability/train/339",
+     "math/counting_and_probability/train/745",
+     "math/intermediate_algebra/train/1211",
+     "math/geometry/train/780"
+    ],
+    "by_length_level": {
+     "512": {
+      "4": {
+       "ids": [
+        "math/algebra/train/257",
+        "math/prealgebra/train/736",
+        "math/prealgebra/train/773",
+        "math/counting_and_probability/train/47",
+        "math/geometry/train/811",
+        "math/intermediate_algebra/train/1013",
+        "math/precalculus/train/374",
+        "math/intermediate_algebra/train/978",
+        "math/precalculus/train/154",
+        "math/intermediate_algebra/train/420",
+        "math/prealgebra/train/898",
+        "math/counting_and_probability/train/607",
+        "math/algebra/train/1501",
+        "math/intermediate_algebra/train/1261",
+        "math/algebra/train/1304",
+        "math/intermediate_algebra/train/580"
+       ],
+       "draws": 512,
+       "output_tokens": 207880,
+       "finish": {
+        "stop": 277,
+        "length": 235
+       },
+       "clipped": 0.458984375,
+       "complete_answer": 0.548828125,
+       "stopped_complete": 0.541015625,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": []
+       }
+      },
+      "5": {
+       "ids": [
+        "math/precalculus/train/48",
+        "math/algebra/train/818",
+        "math/algebra/train/329",
+        "math/algebra/train/544",
+        "math/precalculus/train/391",
+        "math/geometry/train/792",
+        "math/counting_and_probability/train/395",
+        "math/number_theory/train/584",
+        "math/counting_and_probability/train/351",
+        "math/algebra/train/1630",
+        "math/algebra/train/1291",
+        "math/algebra/train/1382",
+        "math/counting_and_probability/train/617",
+        "math/intermediate_algebra/train/943",
+        "math/algebra/train/1584",
+        "math/number_theory/train/759",
+        "math/prealgebra/train/1192",
+        "math/intermediate_algebra/train/1115",
+        "math/precalculus/train/367",
+        "math/number_theory/train/589",
+        "math/counting_and_probability/train/339",
+        "math/counting_and_probability/train/745",
+        "math/intermediate_algebra/train/1211",
+        "math/geometry/train/780"
+       ],
+       "draws": 768,
+       "output_tokens": 364423,
+       "finish": {
+        "length": 545,
+        "stop": 223
+       },
+       "clipped": 0.7096354166666666,
+       "complete_answer": 0.296875,
+       "stopped_complete": 0.2903645833333333,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": []
+       }
+      }
+     },
+     "1024": {
+      "4": {
+       "ids": [
+        "math/algebra/train/257",
+        "math/prealgebra/train/736",
+        "math/prealgebra/train/773",
+        "math/counting_and_probability/train/47",
+        "math/geometry/train/811",
+        "math/intermediate_algebra/train/1013",
+        "math/precalculus/train/374",
+        "math/intermediate_algebra/train/978",
+        "math/precalculus/train/154",
+        "math/intermediate_algebra/train/420",
+        "math/prealgebra/train/898",
+        "math/counting_and_probability/train/607",
+        "math/algebra/train/1501",
+        "math/intermediate_algebra/train/1261",
+        "math/algebra/train/1304",
+        "math/intermediate_algebra/train/580"
+       ],
+       "draws": 512,
+       "output_tokens": 275913,
+       "finish": {
+        "stop": 468,
+        "length": 44
+       },
+       "clipped": 0.0859375,
+       "complete_answer": 0.9140625,
+       "stopped_complete": 0.9140625,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "math/geometry/train/811",
+         "math/intermediate_algebra/train/1013",
+         "math/intermediate_algebra/train/1261"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "math/geometry/train/811",
+         "math/intermediate_algebra/train/1013",
+         "math/intermediate_algebra/train/1261"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "math/geometry/train/811",
+         "math/intermediate_algebra/train/1261"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "math/precalculus/train/48",
+        "math/algebra/train/818",
+        "math/algebra/train/329",
+        "math/algebra/train/544",
+        "math/precalculus/train/391",
+        "math/geometry/train/792",
+        "math/counting_and_probability/train/395",
+        "math/number_theory/train/584",
+        "math/counting_and_probability/train/351",
+        "math/algebra/train/1630",
+        "math/algebra/train/1291",
+        "math/algebra/train/1382",
+        "math/counting_and_probability/train/617",
+        "math/intermediate_algebra/train/943",
+        "math/algebra/train/1584",
+        "math/number_theory/train/759",
+        "math/prealgebra/train/1192",
+        "math/intermediate_algebra/train/1115",
+        "math/precalculus/train/367",
+        "math/number_theory/train/589",
+        "math/counting_and_probability/train/339",
+        "math/counting_and_probability/train/745",
+        "math/intermediate_algebra/train/1211",
+        "math/geometry/train/780"
+       ],
+       "draws": 768,
+       "output_tokens": 525051,
+       "finish": {
+        "length": 139,
+        "stop": 629
+       },
+       "clipped": 0.18098958333333334,
+       "complete_answer": 0.8229166666666666,
+       "stopped_complete": 0.8190104166666666,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "math/algebra/train/329",
+         "math/geometry/train/792",
+         "math/algebra/train/1291",
+         "math/intermediate_algebra/train/943",
+         "math/precalculus/train/367",
+         "math/geometry/train/780"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "math/algebra/train/329",
+         "math/geometry/train/792",
+         "math/algebra/train/1291",
+         "math/intermediate_algebra/train/943",
+         "math/precalculus/train/367",
+         "math/geometry/train/780"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "math/algebra/train/1291",
+         "math/intermediate_algebra/train/943",
+         "math/precalculus/train/367",
+         "math/geometry/train/780"
+        ]
+       }
+      }
+     }
+    },
+    "verifier_usage": {
+     "score": [
+      256,
+      19.51219658809714
+     ],
+     "vf": [
+      256,
+      2.930668904213235
+     ]
+    }
+   }
+  },
+  "hermes": {
+   "kk": {
+    "max_tokens": 1024,
+    "ids": [
+     "kk/cal1/4/47",
+     "kk/cal1/5/40",
+     "kk/cal1/5/0",
+     "kk/cal1/5/36",
+     "kk/cal1/5/37",
+     "kk/cal1/4/36",
+     "kk/cal1/5/26",
+     "kk/cal1/4/4",
+     "kk/cal1/5/50",
+     "kk/cal1/5/34",
+     "kk/cal1/5/14",
+     "kk/cal1/5/57",
+     "kk/cal1/4/49",
+     "kk/cal1/4/54",
+     "kk/cal1/4/20",
+     "kk/cal1/4/57",
+     "kk/cal1/4/40",
+     "kk/cal1/4/16",
+     "kk/cal1/5/53",
+     "kk/cal1/5/54",
+     "kk/cal1/5/41",
+     "kk/cal1/4/22",
+     "kk/cal1/5/3",
+     "kk/cal1/4/46",
+     "kk/cal1/4/25",
+     "kk/cal1/4/32",
+     "kk/cal1/5/28",
+     "kk/cal1/5/2",
+     "kk/cal1/4/0",
+     "kk/cal1/4/19",
+     "kk/cal1/5/24",
+     "kk/cal1/5/16",
+     "kk/cal1/4/21",
+     "kk/cal1/5/30",
+     "kk/cal1/4/10",
+     "kk/cal1/5/31",
+     "kk/cal1/5/15",
+     "kk/cal1/4/30",
+     "kk/cal1/4/34",
+     "kk/cal1/5/9"
+    ],
+    "by_length_level": {
+     "512": {
+      "4": {
+       "ids": [
+        "kk/cal1/4/47",
+        "kk/cal1/4/36",
+        "kk/cal1/4/4",
+        "kk/cal1/4/49",
+        "kk/cal1/4/54",
+        "kk/cal1/4/20",
+        "kk/cal1/4/57",
+        "kk/cal1/4/40",
+        "kk/cal1/4/16",
+        "kk/cal1/4/22",
+        "kk/cal1/4/46",
+        "kk/cal1/4/25",
+        "kk/cal1/4/32",
+        "kk/cal1/4/0",
+        "kk/cal1/4/19",
+        "kk/cal1/4/21",
+        "kk/cal1/4/10",
+        "kk/cal1/4/30",
+        "kk/cal1/4/34"
+       ],
+       "draws": 608,
+       "output_tokens": 184844,
+       "finish": {
+        "stop": 539,
+        "length": 69
+       },
+       "clipped": 0.11348684210526316,
+       "complete_answer": 0.8898026315789473,
+       "stopped_complete": 0.8832236842105263,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/57",
+         "kk/cal1/4/32",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/57",
+         "kk/cal1/4/32",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/57",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "kk/cal1/5/40",
+        "kk/cal1/5/0",
+        "kk/cal1/5/36",
+        "kk/cal1/5/37",
+        "kk/cal1/5/26",
+        "kk/cal1/5/50",
+        "kk/cal1/5/34",
+        "kk/cal1/5/14",
+        "kk/cal1/5/57",
+        "kk/cal1/5/53",
+        "kk/cal1/5/54",
+        "kk/cal1/5/41",
+        "kk/cal1/5/3",
+        "kk/cal1/5/28",
+        "kk/cal1/5/2",
+        "kk/cal1/5/24",
+        "kk/cal1/5/16",
+        "kk/cal1/5/30",
+        "kk/cal1/5/31",
+        "kk/cal1/5/15",
+        "kk/cal1/5/9"
+       ],
+       "draws": 672,
+       "output_tokens": 229618,
+       "finish": {
+        "stop": 556,
+        "length": 116
+       },
+       "clipped": 0.17261904761904762,
+       "complete_answer": 0.8214285714285714,
+       "stopped_complete": 0.8214285714285714,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/41",
+         "kk/cal1/5/3",
+         "kk/cal1/5/2",
+         "kk/cal1/5/15"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/41",
+         "kk/cal1/5/3",
+         "kk/cal1/5/2",
+         "kk/cal1/5/15"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/41",
+         "kk/cal1/5/3",
+         "kk/cal1/5/2",
+         "kk/cal1/5/15"
+        ]
+       }
+      }
+     },
+     "1024": {
+      "4": {
+       "ids": [
+        "kk/cal1/4/47",
+        "kk/cal1/4/36",
+        "kk/cal1/4/4",
+        "kk/cal1/4/49",
+        "kk/cal1/4/54",
+        "kk/cal1/4/20",
+        "kk/cal1/4/57",
+        "kk/cal1/4/40",
+        "kk/cal1/4/16",
+        "kk/cal1/4/22",
+        "kk/cal1/4/46",
+        "kk/cal1/4/25",
+        "kk/cal1/4/32",
+        "kk/cal1/4/0",
+        "kk/cal1/4/19",
+        "kk/cal1/4/21",
+        "kk/cal1/4/10",
+        "kk/cal1/4/30",
+        "kk/cal1/4/34"
+       ],
+       "draws": 608,
+       "output_tokens": 193287,
+       "finish": {
+        "stop": 606,
+        "length": 2
+       },
+       "clipped": 0.003289473684210526,
+       "complete_answer": 0.9950657894736842,
+       "stopped_complete": 0.9950657894736842,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/54",
+         "kk/cal1/4/57",
+         "kk/cal1/4/40",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/36",
+         "kk/cal1/4/54",
+         "kk/cal1/4/57",
+         "kk/cal1/4/40",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/4/47",
+         "kk/cal1/4/54",
+         "kk/cal1/4/57",
+         "kk/cal1/4/40",
+         "kk/cal1/4/32",
+         "kk/cal1/4/0",
+         "kk/cal1/4/10",
+         "kk/cal1/4/30",
+         "kk/cal1/4/34"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "kk/cal1/5/40",
+        "kk/cal1/5/0",
+        "kk/cal1/5/36",
+        "kk/cal1/5/37",
+        "kk/cal1/5/26",
+        "kk/cal1/5/50",
+        "kk/cal1/5/34",
+        "kk/cal1/5/14",
+        "kk/cal1/5/57",
+        "kk/cal1/5/53",
+        "kk/cal1/5/54",
+        "kk/cal1/5/41",
+        "kk/cal1/5/3",
+        "kk/cal1/5/28",
+        "kk/cal1/5/2",
+        "kk/cal1/5/24",
+        "kk/cal1/5/16",
+        "kk/cal1/5/30",
+        "kk/cal1/5/31",
+        "kk/cal1/5/15",
+        "kk/cal1/5/9"
+       ],
+       "draws": 672,
+       "output_tokens": 250315,
+       "finish": {
+        "stop": 671,
+        "length": 1
+       },
+       "clipped": 0.001488095238095238,
+       "complete_answer": 0.9940476190476191,
+       "stopped_complete": 0.9940476190476191,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/34",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/3",
+         "kk/cal1/5/2",
+         "kk/cal1/5/15"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/34",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/3",
+         "kk/cal1/5/2",
+         "kk/cal1/5/15"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "kk/cal1/5/40",
+         "kk/cal1/5/36",
+         "kk/cal1/5/37",
+         "kk/cal1/5/26",
+         "kk/cal1/5/34",
+         "kk/cal1/5/57",
+         "kk/cal1/5/53",
+         "kk/cal1/5/54",
+         "kk/cal1/5/3",
+         "kk/cal1/5/2",
+         "kk/cal1/5/15"
+        ]
+       }
+      }
+     }
+    },
+    "verifier_usage": {
+     "score": [
+      256,
+      12.032320019090548
+     ],
+     "vf": [
+      256,
+      1.8363247560337186
+     ]
+    }
+   },
+   "math": {
+    "max_tokens": 1024,
+    "ids": [
+     "math/precalculus/train/48",
+     "math/algebra/train/818",
+     "math/algebra/train/329",
+     "math/algebra/train/544",
+     "math/precalculus/train/391",
+     "math/algebra/train/257",
+     "math/prealgebra/train/736",
+     "math/geometry/train/792",
+     "math/prealgebra/train/773",
+     "math/counting_and_probability/train/395",
+     "math/number_theory/train/584",
+     "math/counting_and_probability/train/351",
+     "math/algebra/train/1630",
+     "math/counting_and_probability/train/47",
+     "math/geometry/train/811",
+     "math/algebra/train/1291",
+     "math/intermediate_algebra/train/1013",
+     "math/precalculus/train/374",
+     "math/algebra/train/1382",
+     "math/intermediate_algebra/train/978",
+     "math/precalculus/train/154",
+     "math/counting_and_probability/train/617",
+     "math/intermediate_algebra/train/420",
+     "math/prealgebra/train/898",
+     "math/intermediate_algebra/train/943",
+     "math/counting_and_probability/train/607",
+     "math/algebra/train/1584",
+     "math/algebra/train/1501",
+     "math/number_theory/train/759",
+     "math/prealgebra/train/1192",
+     "math/intermediate_algebra/train/1115",
+     "math/precalculus/train/367",
+     "math/number_theory/train/589",
+     "math/intermediate_algebra/train/1261",
+     "math/algebra/train/1304",
+     "math/intermediate_algebra/train/580",
+     "math/counting_and_probability/train/339",
+     "math/counting_and_probability/train/745",
+     "math/intermediate_algebra/train/1211",
+     "math/geometry/train/780"
+    ],
+    "by_length_level": {
+     "512": {
+      "4": {
+       "ids": [
+        "math/algebra/train/257",
+        "math/prealgebra/train/736",
+        "math/prealgebra/train/773",
+        "math/counting_and_probability/train/47",
+        "math/geometry/train/811",
+        "math/intermediate_algebra/train/1013",
+        "math/precalculus/train/374",
+        "math/intermediate_algebra/train/978",
+        "math/precalculus/train/154",
+        "math/intermediate_algebra/train/420",
+        "math/prealgebra/train/898",
+        "math/counting_and_probability/train/607",
+        "math/algebra/train/1501",
+        "math/intermediate_algebra/train/1261",
+        "math/algebra/train/1304",
+        "math/intermediate_algebra/train/580"
+       ],
+       "draws": 512,
+       "output_tokens": 121231,
+       "finish": {
+        "stop": 453,
+        "length": 59
+       },
+       "clipped": 0.115234375,
+       "complete_answer": 0.607421875,
+       "stopped_complete": 0.59765625,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "math/counting_and_probability/train/47",
+         "math/intermediate_algebra/train/1013",
+         "math/intermediate_algebra/train/420",
+         "math/prealgebra/train/898",
+         "math/counting_and_probability/train/607",
+         "math/algebra/train/1304"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "math/counting_and_probability/train/47",
+         "math/intermediate_algebra/train/1013",
+         "math/intermediate_algebra/train/420",
+         "math/prealgebra/train/898",
+         "math/counting_and_probability/train/607",
+         "math/algebra/train/1304"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "math/intermediate_algebra/train/1013",
+         "math/prealgebra/train/898",
+         "math/counting_and_probability/train/607"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "math/precalculus/train/48",
+        "math/algebra/train/818",
+        "math/algebra/train/329",
+        "math/algebra/train/544",
+        "math/precalculus/train/391",
+        "math/geometry/train/792",
+        "math/counting_and_probability/train/395",
+        "math/number_theory/train/584",
+        "math/counting_and_probability/train/351",
+        "math/algebra/train/1630",
+        "math/algebra/train/1291",
+        "math/algebra/train/1382",
+        "math/counting_and_probability/train/617",
+        "math/intermediate_algebra/train/943",
+        "math/algebra/train/1584",
+        "math/number_theory/train/759",
+        "math/prealgebra/train/1192",
+        "math/intermediate_algebra/train/1115",
+        "math/precalculus/train/367",
+        "math/number_theory/train/589",
+        "math/counting_and_probability/train/339",
+        "math/counting_and_probability/train/745",
+        "math/intermediate_algebra/train/1211",
+        "math/geometry/train/780"
+       ],
+       "draws": 768,
+       "output_tokens": 222950,
+       "finish": {
+        "length": 154,
+        "stop": 614
+       },
+       "clipped": 0.20052083333333334,
+       "complete_answer": 0.5221354166666666,
+       "stopped_complete": 0.5182291666666666,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "math/algebra/train/818",
+         "math/algebra/train/329",
+         "math/algebra/train/1630",
+         "math/algebra/train/1382",
+         "math/counting_and_probability/train/617",
+         "math/prealgebra/train/1192"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "math/algebra/train/818",
+         "math/algebra/train/329",
+         "math/algebra/train/1630",
+         "math/algebra/train/1382",
+         "math/counting_and_probability/train/617",
+         "math/prealgebra/train/1192"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "math/algebra/train/818",
+         "math/algebra/train/329",
+         "math/algebra/train/1382"
+        ]
+       }
+      }
+     },
+     "1024": {
+      "4": {
+       "ids": [
+        "math/algebra/train/257",
+        "math/prealgebra/train/736",
+        "math/prealgebra/train/773",
+        "math/counting_and_probability/train/47",
+        "math/geometry/train/811",
+        "math/intermediate_algebra/train/1013",
+        "math/precalculus/train/374",
+        "math/intermediate_algebra/train/978",
+        "math/precalculus/train/154",
+        "math/intermediate_algebra/train/420",
+        "math/prealgebra/train/898",
+        "math/counting_and_probability/train/607",
+        "math/algebra/train/1501",
+        "math/intermediate_algebra/train/1261",
+        "math/algebra/train/1304",
+        "math/intermediate_algebra/train/580"
+       ],
+       "draws": 512,
+       "output_tokens": 134402,
+       "finish": {
+        "stop": 498,
+        "length": 14
+       },
+       "clipped": 0.02734375,
+       "complete_answer": 0.646484375,
+       "stopped_complete": 0.64453125,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "math/intermediate_algebra/train/1013",
+         "math/intermediate_algebra/train/420",
+         "math/prealgebra/train/898",
+         "math/counting_and_probability/train/607",
+         "math/algebra/train/1304"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "math/intermediate_algebra/train/1013",
+         "math/intermediate_algebra/train/420",
+         "math/prealgebra/train/898",
+         "math/counting_and_probability/train/607",
+         "math/algebra/train/1304"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "math/intermediate_algebra/train/1013",
+         "math/prealgebra/train/898",
+         "math/counting_and_probability/train/607"
+        ]
+       }
+      },
+      "5": {
+       "ids": [
+        "math/precalculus/train/48",
+        "math/algebra/train/818",
+        "math/algebra/train/329",
+        "math/algebra/train/544",
+        "math/precalculus/train/391",
+        "math/geometry/train/792",
+        "math/counting_and_probability/train/395",
+        "math/number_theory/train/584",
+        "math/counting_and_probability/train/351",
+        "math/algebra/train/1630",
+        "math/algebra/train/1291",
+        "math/algebra/train/1382",
+        "math/counting_and_probability/train/617",
+        "math/intermediate_algebra/train/943",
+        "math/algebra/train/1584",
+        "math/number_theory/train/759",
+        "math/prealgebra/train/1192",
+        "math/intermediate_algebra/train/1115",
+        "math/precalculus/train/367",
+        "math/number_theory/train/589",
+        "math/counting_and_probability/train/339",
+        "math/counting_and_probability/train/745",
+        "math/intermediate_algebra/train/1211",
+        "math/geometry/train/780"
+       ],
+       "draws": 768,
+       "output_tokens": 267479,
+       "finish": {
+        "length": 47,
+        "stop": 721
+       },
+       "clipped": 0.061197916666666664,
+       "complete_answer": 0.5833333333333334,
+       "stopped_complete": 0.58203125,
+       "joint_eligibility": {
+        "4-3-3-LOO-WR / 8-6-3-LOO-WR": [
+         "math/algebra/train/818",
+         "math/algebra/train/329",
+         "math/geometry/train/792",
+         "math/algebra/train/1630",
+         "math/algebra/train/1382",
+         "math/counting_and_probability/train/617",
+         "math/prealgebra/train/1192",
+         "math/intermediate_algebra/train/1115"
+        ],
+        "4-3-6-LOO-WR / 8-6-6-LOO-WR": [
+         "math/algebra/train/818",
+         "math/algebra/train/329",
+         "math/geometry/train/792",
+         "math/algebra/train/1630",
+         "math/algebra/train/1382",
+         "math/counting_and_probability/train/617",
+         "math/prealgebra/train/1192",
+         "math/intermediate_algebra/train/1115"
+        ],
+        "8-7-6-LOO-WR / 16-14-6-LOO-WR": [
+         "math/algebra/train/818",
+         "math/algebra/train/329",
+         "math/geometry/train/792",
+         "math/algebra/train/1382"
+        ]
+       }
+      }
+     }
+    },
+    "verifier_usage": {
+     "score": [
+      256,
+      10.22419626195915
+     ],
+     "vf": [
+      256,
+      1.5979170689824969
+     ]
+    }
+   }
+  }
+ }
+}

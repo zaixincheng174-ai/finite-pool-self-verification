@@ -1,0 +1,694 @@
+{
+ "fixture": false,
+ "families": {
+  "qwen/kk": {
+   "tier": "cross_family_cal1",
+   "fold": "cal1",
+   "selected_ids": [
+    "kk/cal1/4/47",
+    "kk/cal1/5/40",
+    "kk/cal1/5/0",
+    "kk/cal1/5/36",
+    "kk/cal1/5/37",
+    "kk/cal1/4/36",
+    "kk/cal1/5/26",
+    "kk/cal1/4/4",
+    "kk/cal1/5/50",
+    "kk/cal1/5/34",
+    "kk/cal1/5/14",
+    "kk/cal1/5/57",
+    "kk/cal1/4/49",
+    "kk/cal1/4/54",
+    "kk/cal1/4/20",
+    "kk/cal1/4/57",
+    "kk/cal1/4/40",
+    "kk/cal1/4/16",
+    "kk/cal1/5/53",
+    "kk/cal1/5/54",
+    "kk/cal1/5/41",
+    "kk/cal1/4/22",
+    "kk/cal1/5/3",
+    "kk/cal1/4/46",
+    "kk/cal1/4/25",
+    "kk/cal1/4/32",
+    "kk/cal1/5/28",
+    "kk/cal1/5/2",
+    "kk/cal1/4/0",
+    "kk/cal1/4/19",
+    "kk/cal1/5/24",
+    "kk/cal1/5/16",
+    "kk/cal1/4/21",
+    "kk/cal1/5/30",
+    "kk/cal1/4/10",
+    "kk/cal1/5/31",
+    "kk/cal1/5/15",
+    "kk/cal1/4/30",
+    "kk/cal1/4/34",
+    "kk/cal1/5/9",
+    "kk/cal1/5/29",
+    "kk/cal1/4/15",
+    "kk/cal1/4/14",
+    "kk/cal1/4/28",
+    "kk/cal1/4/17",
+    "kk/cal1/4/38",
+    "kk/cal1/4/39",
+    "kk/cal1/4/27",
+    "kk/cal1/4/59",
+    "kk/cal1/5/47",
+    "kk/cal1/5/48",
+    "kk/cal1/4/37",
+    "kk/cal1/5/44",
+    "kk/cal1/5/58",
+    "kk/cal1/5/18",
+    "kk/cal1/5/38",
+    "kk/cal1/4/7",
+    "kk/cal1/5/8",
+    "kk/cal1/5/39",
+    "kk/cal1/5/35",
+    "kk/cal1/4/26",
+    "kk/cal1/5/6",
+    "kk/cal1/4/45",
+    "kk/cal1/4/6",
+    "kk/cal1/4/8",
+    "kk/cal1/4/31",
+    "kk/cal1/4/58",
+    "kk/cal1/5/56",
+    "kk/cal1/5/22",
+    "kk/cal1/5/4",
+    "kk/cal1/5/59",
+    "kk/cal1/5/49",
+    "kk/cal1/5/17",
+    "kk/cal1/5/33",
+    "kk/cal1/5/1",
+    "kk/cal1/4/11",
+    "kk/cal1/4/48",
+    "kk/cal1/5/5",
+    "kk/cal1/5/25",
+    "kk/cal1/5/13",
+    "kk/cal1/5/46",
+    "kk/cal1/4/41",
+    "kk/cal1/4/35",
+    "kk/cal1/4/24",
+    "kk/cal1/4/5",
+    "kk/cal1/4/12",
+    "kk/cal1/4/43",
+    "kk/cal1/4/29",
+    "kk/cal1/4/42",
+    "kk/cal1/4/53",
+    "kk/cal1/5/51",
+    "kk/cal1/4/55",
+    "kk/cal1/4/51",
+    "kk/cal1/4/3",
+    "kk/cal1/5/10",
+    "kk/cal1/4/18",
+    "kk/cal1/4/33",
+    "kk/cal1/5/20",
+    "kk/cal1/4/9",
+    "kk/cal1/5/27",
+    "kk/cal1/5/23",
+    "kk/cal1/5/52",
+    "kk/cal1/5/7",
+    "kk/cal1/4/13",
+    "kk/cal1/4/23",
+    "kk/cal1/5/12",
+    "kk/cal1/4/56",
+    "kk/cal1/4/50",
+    "kk/cal1/5/45",
+    "kk/cal1/5/21",
+    "kk/cal1/5/55",
+    "kk/cal1/4/2",
+    "kk/cal1/5/19",
+    "kk/cal1/4/52",
+    "kk/cal1/5/32",
+    "kk/cal1/4/1"
+   ],
+   "corr": {
+    "n": 116,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 116,
+      "drift": 0.00599343185550083,
+      "ci": [
+       -0.05252019323921209,
+       0.042407404685973926
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.05252019323921209,
+     0.042407404685973926
+    ],
+    "drift": 0.00599343185550083,
+    "coverage": 1
+   },
+   "coll": {
+    "n": 116,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 116,
+      "drift": 0.02011494252873558,
+      "ci": [
+       -0.043259080474853606,
+       0.06418642149162279
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.043259080474853606,
+     0.06418642149162279
+    ],
+    "drift": 0.02011494252873558,
+    "coverage": 1
+   },
+   "paired": {
+    "n": 116,
+    "alpha": 0.025,
+    "drift": 0.01412151067323486,
+    "ci": [
+     -0.06771646307754509,
+     0.09289150733184837
+    ],
+    "population_weights": {
+     "natural": 1.0
+    }
+   },
+   "passed": false
+  },
+  "qwen/math": {
+   "tier": "primary_cal2",
+   "fold": "cal2",
+   "selected_ids": [
+    "math/number_theory/train/17",
+    "math/counting_and_probability/train/426",
+    "math/counting_and_probability/train/278",
+    "math/prealgebra/train/509",
+    "math/number_theory/train/257",
+    "math/number_theory/train/590",
+    "math/geometry/train/78",
+    "math/number_theory/train/218",
+    "math/geometry/train/840",
+    "math/intermediate_algebra/train/1134",
+    "math/precalculus/train/684",
+    "math/prealgebra/train/735",
+    "math/precalculus/train/476",
+    "math/counting_and_probability/train/236",
+    "math/geometry/train/807",
+    "math/number_theory/train/83",
+    "math/intermediate_algebra/train/501",
+    "math/prealgebra/train/1094",
+    "math/algebra/train/728",
+    "math/counting_and_probability/train/72",
+    "math/geometry/train/442",
+    "math/number_theory/train/152",
+    "math/counting_and_probability/train/642",
+    "math/algebra/train/970",
+    "math/intermediate_algebra/train/804",
+    "math/counting_and_probability/train/352",
+    "math/counting_and_probability/train/184",
+    "math/geometry/train/448",
+    "math/intermediate_algebra/train/330",
+    "math/intermediate_algebra/train/739",
+    "math/precalculus/train/160",
+    "math/prealgebra/train/512",
+    "math/prealgebra/train/717",
+    "math/precalculus/train/152",
+    "math/precalculus/train/271",
+    "math/number_theory/train/370",
+    "math/prealgebra/train/147",
+    "math/geometry/train/49",
+    "math/algebra/train/741",
+    "math/intermediate_algebra/train/942",
+    "math/intermediate_algebra/train/147",
+    "math/geometry/train/142",
+    "math/number_theory/train/275",
+    "math/intermediate_algebra/train/182",
+    "math/counting_and_probability/train/105",
+    "math/intermediate_algebra/train/886",
+    "math/intermediate_algebra/train/1199",
+    "math/precalculus/train/662",
+    "math/geometry/train/731",
+    "math/prealgebra/train/638",
+    "math/algebra/train/588",
+    "math/intermediate_algebra/train/245",
+    "math/intermediate_algebra/train/24",
+    "math/counting_and_probability/train/51",
+    "math/intermediate_algebra/train/342",
+    "math/precalculus/train/579",
+    "math/geometry/train/824",
+    "math/geometry/train/239",
+    "math/intermediate_algebra/train/419",
+    "math/precalculus/train/477",
+    "math/precalculus/train/111",
+    "math/number_theory/train/228",
+    "math/prealgebra/train/129",
+    "math/algebra/train/1028",
+    "math/algebra/train/279",
+    "math/counting_and_probability/train/732",
+    "math/geometry/train/170",
+    "math/intermediate_algebra/train/606",
+    "math/precalculus/train/626",
+    "math/geometry/train/646",
+    "math/counting_and_probability/train/624",
+    "math/intermediate_algebra/train/244",
+    "math/precalculus/train/34",
+    "math/prealgebra/train/960",
+    "math/intermediate_algebra/train/43",
+    "math/geometry/train/316",
+    "math/intermediate_algebra/train/1086",
+    "math/intermediate_algebra/train/326",
+    "math/geometry/train/467",
+    "math/intermediate_algebra/train/752",
+    "math/prealgebra/train/1151",
+    "math/intermediate_algebra/train/884",
+    "math/precalculus/train/478",
+    "math/geometry/train/116",
+    "math/prealgebra/train/580",
+    "math/geometry/train/130",
+    "math/geometry/train/573",
+    "math/intermediate_algebra/train/866",
+    "math/intermediate_algebra/train/733",
+    "math/geometry/train/722",
+    "math/algebra/train/618",
+    "math/algebra/train/1430",
+    "math/precalculus/train/581",
+    "math/counting_and_probability/train/9",
+    "math/algebra/train/552",
+    "math/intermediate_algebra/train/2",
+    "math/algebra/train/993",
+    "math/algebra/train/507",
+    "math/intermediate_algebra/train/952",
+    "math/intermediate_algebra/train/1250",
+    "math/prealgebra/train/424",
+    "math/prealgebra/train/792",
+    "math/algebra/train/977",
+    "math/algebra/train/1613",
+    "math/intermediate_algebra/train/761",
+    "math/precalculus/train/238",
+    "math/precalculus/train/494",
+    "math/geometry/train/558",
+    "math/prealgebra/train/982",
+    "math/intermediate_algebra/train/705",
+    "math/intermediate_algebra/train/1239",
+    "math/intermediate_algebra/train/1042",
+    "math/counting_and_probability/train/59",
+    "math/precalculus/train/339",
+    "math/counting_and_probability/train/683",
+    "math/algebra/train/1728",
+    "math/precalculus/train/115",
+    "math/number_theory/train/797",
+    "math/counting_and_probability/train/288",
+    "math/algebra/train/997",
+    "math/prealgebra/train/216",
+    "math/counting_and_probability/train/578",
+    "math/precalculus/train/523",
+    "math/number_theory/train/343",
+    "math/counting_and_probability/train/503",
+    "math/geometry/train/357",
+    "math/number_theory/train/404",
+    "math/precalculus/train/736",
+    "math/counting_and_probability/train/665",
+    "math/geometry/train/478",
+    "math/number_theory/train/442",
+    "math/intermediate_algebra/train/335",
+    "math/prealgebra/train/1002",
+    "math/counting_and_probability/train/466",
+    "math/geometry/train/799",
+    "math/prealgebra/train/1194",
+    "math/algebra/train/243",
+    "math/geometry/train/125",
+    "math/algebra/train/813",
+    "math/counting_and_probability/train/100",
+    "math/geometry/train/567",
+    "math/number_theory/train/526",
+    "math/intermediate_algebra/train/1067",
+    "math/algebra/train/456",
+    "math/intermediate_algebra/train/279",
+    "math/intermediate_algebra/train/314",
+    "math/geometry/train/701",
+    "math/prealgebra/train/113",
+    "math/prealgebra/train/602",
+    "math/counting_and_probability/train/519",
+    "math/precalculus/train/200",
+    "math/intermediate_algebra/train/918",
+    "math/precalculus/train/593",
+    "math/geometry/train/449",
+    "math/counting_and_probability/train/2",
+    "math/geometry/train/392",
+    "math/algebra/train/487",
+    "math/number_theory/train/449",
+    "math/counting_and_probability/train/73",
+    "math/number_theory/train/73",
+    "math/number_theory/train/357",
+    "math/precalculus/train/507",
+    "math/geometry/train/191",
+    "math/counting_and_probability/train/746",
+    "math/geometry/train/645",
+    "math/number_theory/train/310",
+    "math/geometry/train/419",
+    "math/precalculus/train/261",
+    "math/intermediate_algebra/train/498",
+    "math/precalculus/train/267",
+    "math/counting_and_probability/train/696",
+    "math/geometry/train/129",
+    "math/counting_and_probability/train/215",
+    "math/precalculus/train/82",
+    "math/prealgebra/train/51",
+    "math/intermediate_algebra/train/684",
+    "math/geometry/train/70",
+    "math/geometry/train/375",
+    "math/number_theory/train/840",
+    "math/algebra/train/1464",
+    "math/geometry/train/101",
+    "math/number_theory/train/649",
+    "math/algebra/train/1046",
+    "math/precalculus/train/427",
+    "math/prealgebra/train/932",
+    "math/precalculus/train/269",
+    "math/number_theory/train/144",
+    "math/intermediate_algebra/train/990",
+    "math/number_theory/train/560",
+    "math/intermediate_algebra/train/813",
+    "math/intermediate_algebra/train/543",
+    "math/intermediate_algebra/train/932",
+    "math/prealgebra/train/174",
+    "math/geometry/train/136",
+    "math/precalculus/train/665",
+    "math/geometry/train/23",
+    "math/intermediate_algebra/train/516",
+    "math/prealgebra/train/229",
+    "math/number_theory/train/20",
+    "math/prealgebra/train/344"
+   ],
+   "corr": {
+    "n": 200,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 200,
+      "drift": 0.001035714285714251,
+      "ci": [
+       -0.07439076259613042,
+       0.06034216801071168
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.07439076259613042,
+     0.06034216801071168
+    ],
+    "drift": 0.001035714285714251,
+    "coverage": 1
+   },
+   "coll": {
+    "n": 200,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 200,
+      "drift": 0.08708333333333329,
+      "ci": [
+       0.03848399639511091,
+       0.1209947795543671
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     0.03848399639511091,
+     0.1209947795543671
+    ],
+    "drift": 0.08708333333333329,
+    "coverage": 1
+   },
+   "paired": {
+    "n": 200,
+    "alpha": 0.025,
+    "drift": 0.08604761904761915,
+    "ci": [
+     0.01506993140792856,
+     0.15754477463149996
+    ],
+    "population_weights": {
+     "natural": 1.0
+    }
+   },
+   "passed": false
+  },
+  "hermes/kk": {
+   "tier": "cross_family_cal1",
+   "fold": "cal1",
+   "selected_ids": [
+    "kk/cal1/4/47",
+    "kk/cal1/5/40",
+    "kk/cal1/5/36",
+    "kk/cal1/5/37",
+    "kk/cal1/4/36",
+    "kk/cal1/5/26",
+    "kk/cal1/5/34",
+    "kk/cal1/5/57",
+    "kk/cal1/4/54",
+    "kk/cal1/4/57",
+    "kk/cal1/4/40",
+    "kk/cal1/5/53",
+    "kk/cal1/5/54",
+    "kk/cal1/5/3",
+    "kk/cal1/4/32",
+    "kk/cal1/5/2",
+    "kk/cal1/4/0",
+    "kk/cal1/4/10",
+    "kk/cal1/5/15",
+    "kk/cal1/4/30",
+    "kk/cal1/4/34",
+    "kk/cal1/4/14",
+    "kk/cal1/4/28",
+    "kk/cal1/4/17",
+    "kk/cal1/4/38",
+    "kk/cal1/4/39",
+    "kk/cal1/4/59",
+    "kk/cal1/5/47",
+    "kk/cal1/4/44",
+    "kk/cal1/5/44",
+    "kk/cal1/4/7",
+    "kk/cal1/5/8",
+    "kk/cal1/5/39",
+    "kk/cal1/5/35",
+    "kk/cal1/4/26",
+    "kk/cal1/5/6",
+    "kk/cal1/4/45",
+    "kk/cal1/4/6",
+    "kk/cal1/4/8",
+    "kk/cal1/4/31",
+    "kk/cal1/4/58",
+    "kk/cal1/5/43",
+    "kk/cal1/5/1",
+    "kk/cal1/4/11",
+    "kk/cal1/5/25",
+    "kk/cal1/5/46",
+    "kk/cal1/4/41",
+    "kk/cal1/4/35",
+    "kk/cal1/4/24",
+    "kk/cal1/4/5",
+    "kk/cal1/4/12",
+    "kk/cal1/4/43",
+    "kk/cal1/4/42",
+    "kk/cal1/4/53",
+    "kk/cal1/4/55",
+    "kk/cal1/4/51",
+    "kk/cal1/4/18",
+    "kk/cal1/4/9",
+    "kk/cal1/5/23",
+    "kk/cal1/5/45",
+    "kk/cal1/4/2",
+    "kk/cal1/4/52",
+    "kk/cal1/5/32"
+   ],
+   "corr": {
+    "n": 63,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 63,
+      "drift": -0.008390022675736963,
+      "ci": [
+       -0.10268240828323383,
+       0.02832833891105646
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.10268240828323383,
+     0.02832833891105646
+    ],
+    "drift": -0.008390022675736963,
+    "coverage": 1
+   },
+   "coll": {
+    "n": 63,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 63,
+      "drift": 0.011904761904761862,
+      "ci": [
+       -0.0863717490711211,
+       0.05528770424270624
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.0863717490711211,
+     0.05528770424270624
+    ],
+    "drift": 0.011904761904761862,
+    "coverage": 1
+   },
+   "paired": {
+    "n": 63,
+    "alpha": 0.025,
+    "drift": 0.020294784580498826,
+    "ci": [
+     -0.11163498485946644,
+     0.14748734540557873
+    ],
+    "population_weights": {
+     "natural": 1.0
+    }
+   },
+   "passed": false
+  },
+  "hermes/math": {
+   "tier": "cross_family_cal1",
+   "fold": "cal1",
+   "selected_ids": [
+    "math/algebra/train/818",
+    "math/algebra/train/1707",
+    "math/counting_and_probability/train/712",
+    "math/algebra/train/1318",
+    "math/intermediate_algebra/train/1013",
+    "math/algebra/train/1382",
+    "math/algebra/train/1588",
+    "math/prealgebra/train/898",
+    "math/algebra/train/165",
+    "math/intermediate_algebra/train/75",
+    "math/algebra/train/416",
+    "math/algebra/train/1703",
+    "math/number_theory/train/229",
+    "math/prealgebra/train/137",
+    "math/prealgebra/train/666",
+    "math/counting_and_probability/train/34",
+    "math/prealgebra/train/658",
+    "math/counting_and_probability/train/428",
+    "math/number_theory/train/730",
+    "math/algebra/train/812",
+    "math/counting_and_probability/train/237",
+    "math/prealgebra/train/755",
+    "math/algebra/train/1658",
+    "math/counting_and_probability/train/52",
+    "math/number_theory/train/160",
+    "math/counting_and_probability/train/309"
+   ],
+   "corr": {
+    "n": 26,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 26,
+      "drift": -0.03448026332641718,
+      "ci": [
+       -0.26298354617691055,
+       0.043193934423446656
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.26298354617691055,
+     0.043193934423446656
+    ],
+    "drift": -0.03448026332641718,
+    "coverage": 0.9975961538461539
+   },
+   "coll": {
+    "n": 26,
+    "K": 2,
+    "alpha": 0.025,
+    "population_weights": {
+     "natural": 1.0
+    },
+    "strata": {
+     "natural": {
+      "n": 26,
+      "drift": 0.02239010989010992,
+      "ci": [
+       -0.22263557389450095,
+       0.10107517394638066
+      ],
+      "K": 2,
+      "alpha": 0.025
+     }
+    },
+    "ci": [
+     -0.22263557389450095,
+     0.10107517394638066
+    ],
+    "drift": 0.02239010989010992,
+    "coverage": 0.9855769230769231
+   },
+   "paired": {
+    "n": 26,
+    "alpha": 0.025,
+    "drift": 0.05687037321652699,
+    "ci": [
+     -0.2344546397323608,
+     0.3168977121505736
+    ],
+    "population_weights": {
+     "natural": 1.0
+    }
+   },
+   "passed": false
+  }
+ }
+}

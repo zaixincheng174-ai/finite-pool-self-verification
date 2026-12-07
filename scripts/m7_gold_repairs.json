@@ -1,0 +1,15 @@
+{
+  "math/algebra/test/333": {"gold": "-3"},
+  "math/algebra/test/414": {"gold_components": ["-2", "1"]},
+  "math/geometry/test/323": {"gold": "\\frac{25}{13}", "gold_alternatives": ["\\frac{25}{13}", "1\\frac{12}{13}"]},
+  "math/intermediate_algebra/test/12": {"gold": "5 - 10i, 11, -3 + 6i", "gold_components": ["5 - 10i", "11", "-3 + 6i"]},
+  "math/intermediate_algebra/test/563": {"gold_components": ["3", "\\frac{2}{5}"]},
+  "math/intermediate_algebra/test/576": {"gold": "(10, 0)", "gold_alternatives": ["(10, 0)", "(0,0)"]},
+  "math/intermediate_algebra/test/772": {"gold": "\\left(\\tfrac32, -\\tfrac52\\right)", "gold_alternatives": ["\\left(\\tfrac32, -\\tfrac52\\right)", "\\left(-\\tfrac52, -\\tfrac52\\right)"]},
+  "math/intermediate_algebra/test/796": {"gold": "(3,-5)"},
+  "math/prealgebra/test/45": {"gold": "x+11"},
+  "math/prealgebra/test/477": {"gold": "6"},
+  "math/prealgebra/test/675": {"gold": "12x -34"},
+  "math/precalculus/test/105": {"gold_components": ["-1", "2"]},
+  "math/precalculus/test/406": {"gold_components": ["\\frac{\\pi}{4}", "\\frac{5\\pi}{4}"]}
+}

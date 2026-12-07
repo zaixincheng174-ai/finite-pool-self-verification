@@ -1,0 +1,20 @@
+{
+ "stage": "a",
+ "fixture": true,
+ "passed": true,
+ "cal1_passed": true,
+ "cal2_opened": true,
+ "projected_usd": {
+  "a": 1.1146,
+  "b": 1.1154,
+  "c": 1.1145,
+  "d": 1.2255
+ },
+ "n_target": 240,
+ "families": [
+  "qwen/kk",
+  "qwen/math",
+  "hermes/kk",
+  "hermes/math"
+ ]
+}

@@ -1,0 +1,1199 @@
+{
+ "replay": {
+  "qwen/math": {
+   "raw_cal2": 1400,
+   "eligible_fraction": 0.14375,
+   "measured_usage": {
+    "kk:1024": [
+     0,
+     0.0
+    ],
+    "kk:512": [
+     0,
+     0.0
+    ],
+    "math:1024": [
+     3840,
+     351.8689107799437
+    ],
+    "math:512": [
+     0,
+     0.0
+    ],
+    "score": [
+     4720,
+     902.1747340692673
+    ],
+    "score:kk": [
+     0,
+     0.0
+    ],
+    "score:math": [
+     0,
+     0.0
+    ],
+    "vf:kk": [
+     0,
+     0.0
+    ],
+    "vf:math": [
+     0,
+     0.0
+    ]
+   },
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 64,
+     "projected": 600.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "math/geometry/train/792",
+    "math/geometry/train/780",
+    "math/algebra/train/329",
+    "math/precalculus/train/367",
+    "math/algebra/train/1291",
+    "math/geometry/train/437",
+    "math/intermediate_algebra/train/1261",
+    "math/counting_and_probability/train/430",
+    "math/algebra/train/38",
+    "math/geometry/train/281",
+    "math/intermediate_algebra/train/667",
+    "math/intermediate_algebra/train/280"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 713
+    },
+    "b": {
+     "score": 5220
+    },
+    "c": {
+     "score": 174,
+     "vf": 572,
+     "refinement": 72
+    },
+    "d": {
+     "score": 582
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.25,
+    "safe": 0.75
+   },
+   "per_prompt": {
+    "a": {
+     "score": 59.416666666666664
+    },
+    "b": {
+     "score": 435.0
+    },
+    "c": {
+     "score": 14.5,
+     "vf": 47.666666666666664,
+     "refinement": 6.0
+    },
+    "d": {
+     "score": 48.5
+    }
+   }
+  }
+ },
+ "family_replays": {
+  "qwen/kk": {
+   "raw_cal2": 640,
+   "eligible_fraction": 0.9666666666666667,
+   "measured_usage": {
+    "kk:1024": [
+     2560,
+     280.4435955800582
+    ],
+    "kk:512": [
+     0,
+     0.0
+    ],
+    "math:1024": [
+     0,
+     0.0
+    ],
+    "math:512": [
+     0,
+     0.0
+    ],
+    "score": [
+     18782,
+     3515.785292855231
+    ],
+    "score:kk": [
+     0,
+     0.0
+    ],
+    "score:math": [
+     0,
+     0.0
+    ],
+    "vf:kk": [
+     0,
+     0.0
+    ],
+    "vf:math": [
+     0,
+     0.0
+    ]
+   },
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 2,
+     "sample": 2,
+     "misses": 128,
+     "projected": 682.6666666666666
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 2,
+     "sample": 2,
+     "misses": 64,
+     "projected": 341.3333333333333
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 2,
+     "sample": 2,
+     "misses": 64,
+     "projected": 341.3333333333333
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 2,
+     "sample": 2,
+     "misses": 64,
+     "projected": 341.3333333333333
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 161,
+     "projected": 858.6666666666666
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-LOO-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-LOO-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-SI-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-SI-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 8,
+     "sample": 8,
+     "misses": 512,
+     "projected": 2730.6666666666665
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 8,
+     "sample": 8,
+     "misses": 256,
+     "projected": 1365.3333333333333
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 8,
+     "sample": 8,
+     "misses": 256,
+     "projected": 1365.3333333333333
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 8,
+     "sample": 8,
+     "misses": 256,
+     "projected": 1365.3333333333333
+    }
+   },
+   "n": 12,
+   "ids": [
+    "kk/cal1/4/46",
+    "kk/cal1/5/51",
+    "kk/cal1/5/50",
+    "kk/cal1/4/25",
+    "kk/cal1/4/22",
+    "kk/cal1/5/57",
+    "kk/cal1/5/0",
+    "kk/cal1/5/6",
+    "kk/cal1/4/2",
+    "kk/cal1/4/11",
+    "kk/cal1/4/19",
+    "kk/cal1/4/9"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 737
+    },
+    "b": {
+     "score": 6753
+    },
+    "c": {
+     "score": 93,
+     "vf": 576
+    },
+    "d": {
+     "score": 648
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.25,
+    "safe": 0.75
+   },
+   "per_prompt": {
+    "a": {
+     "score": 61.416666666666664
+    },
+    "b": {
+     "score": 562.75
+    },
+    "c": {
+     "score": 7.75,
+     "vf": 48.0
+    },
+    "d": {
+     "score": 54.0
+    }
+   }
+  },
+  "qwen/math": {
+   "raw_cal2": 1400,
+   "eligible_fraction": 0.14375,
+   "measured_usage": {
+    "kk:1024": [
+     0,
+     0.0
+    ],
+    "kk:512": [
+     0,
+     0.0
+    ],
+    "math:1024": [
+     3840,
+     351.8689107799437
+    ],
+    "math:512": [
+     0,
+     0.0
+    ],
+    "score": [
+     4720,
+     902.1747340692673
+    ],
+    "score:kk": [
+     0,
+     0.0
+    ],
+    "score:math": [
+     0,
+     0.0
+    ],
+    "vf:kk": [
+     0,
+     0.0
+    ],
+    "vf:math": [
+     0,
+     0.0
+    ]
+   },
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 64,
+     "projected": 600.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "math/geometry/train/792",
+    "math/geometry/train/780",
+    "math/algebra/train/329",
+    "math/precalculus/train/367",
+    "math/algebra/train/1291",
+    "math/geometry/train/437",
+    "math/intermediate_algebra/train/1261",
+    "math/counting_and_probability/train/430",
+    "math/algebra/train/38",
+    "math/geometry/train/281",
+    "math/intermediate_algebra/train/667",
+    "math/intermediate_algebra/train/280"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 713
+    },
+    "b": {
+     "score": 5220
+    },
+    "c": {
+     "score": 174,
+     "vf": 572,
+     "refinement": 72
+    },
+    "d": {
+     "score": 582
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.25,
+    "safe": 0.75
+   },
+   "per_prompt": {
+    "a": {
+     "score": 59.416666666666664
+    },
+    "b": {
+     "score": 435.0
+    },
+    "c": {
+     "score": 14.5,
+     "vf": 47.666666666666664,
+     "refinement": 6.0
+    },
+    "d": {
+     "score": 48.5
+    }
+   }
+  },
+  "hermes/kk": {
+   "raw_cal2": 640,
+   "eligible_fraction": 0.525,
+   "measured_usage": {
+    "kk:1024": [
+     2560,
+     200.0902457300108
+    ],
+    "kk:512": [
+     0,
+     0.0
+    ],
+    "math:1024": [
+     0,
+     0.0
+    ],
+    "math:512": [
+     0,
+     0.0
+    ],
+    "score": [
+     11996,
+     1464.1671376996674
+    ],
+    "score:kk": [
+     0,
+     0.0
+    ],
+    "score:math": [
+     0,
+     0.0
+    ],
+    "vf:kk": [
+     0,
+     0.0
+    ],
+    "vf:math": [
+     0,
+     0.0
+    ]
+   },
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 170.66666666666666
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 170.66666666666666
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 170.66666666666666
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 170.66666666666666
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 160,
+     "projected": 853.3333333333334
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 95,
+     "projected": 506.6666666666667
+    },
+    "32-24-6-LOO-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-LOO-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-SI-WR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-24-6-SI-WOR": {
+     "cal1_eligible": 3,
+     "sample": 3,
+     "misses": 96,
+     "projected": 512.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 4,
+     "sample": 4,
+     "misses": 198,
+     "projected": 1056.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 4,
+     "sample": 4,
+     "misses": 128,
+     "projected": 682.6666666666666
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 4,
+     "sample": 4,
+     "misses": 128,
+     "projected": 682.6666666666666
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 4,
+     "sample": 4,
+     "misses": 128,
+     "projected": 682.6666666666666
+    }
+   },
+   "n": 12,
+   "ids": [
+    "kk/cal1/5/57",
+    "kk/cal1/5/6",
+    "kk/cal1/4/2",
+    "kk/cal1/4/11",
+    "kk/cal1/4/9",
+    "kk/cal1/5/54",
+    "kk/cal1/5/46",
+    "kk/cal1/4/24",
+    "kk/cal1/5/25",
+    "kk/cal1/4/34",
+    "kk/cal1/4/39",
+    "kk/cal1/4/53"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 812
+    },
+    "b": {
+     "score": 7114
+    },
+    "c": {
+     "score": 263,
+     "vf": 576
+    },
+    "d": {
+     "score": 743
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-6-LOO-WR",
+    "coll": "4-3-6-LOO-WR",
+    "si": "4-3-6-SI-WR",
+    "second": "4-2-6-LOO-WR",
+    "fail": 0.25,
+    "safe": 0.75
+   },
+   "per_prompt": {
+    "a": {
+     "score": 67.66666666666667
+    },
+    "b": {
+     "score": 592.8333333333334
+    },
+    "c": {
+     "score": 21.916666666666668,
+     "vf": 48.0
+    },
+    "d": {
+     "score": 61.916666666666664
+    }
+   }
+  },
+  "hermes/math": {
+   "raw_cal2": 1400,
+   "eligible_fraction": 0.1625,
+   "measured_usage": {
+    "kk:1024": [
+     0,
+     0.0
+    ],
+    "kk:512": [
+     0,
+     0.0
+    ],
+    "math:1024": [
+     3840,
+     223.28762567066588
+    ],
+    "math:512": [
+     0,
+     0.0
+    ],
+    "score": [
+     11550,
+     813.9705581464805
+    ],
+    "score:kk": [
+     0,
+     0.0
+    ],
+    "score:math": [
+     0,
+     0.0
+    ],
+    "vf:kk": [
+     0,
+     0.0
+    ],
+    "vf:math": [
+     0,
+     0.0
+    ]
+   },
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 64,
+     "projected": 600.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 1,
+     "sample": 1,
+     "misses": 32,
+     "projected": 300.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "math/number_theory/train/229",
+    "math/prealgebra/train/666",
+    "math/algebra/train/1658",
+    "math/intermediate_algebra/train/75",
+    "math/algebra/train/1707",
+    "math/counting_and_probability/train/34",
+    "math/algebra/train/812",
+    "math/algebra/train/1703",
+    "math/algebra/train/165",
+    "math/algebra/train/416",
+    "math/counting_and_probability/train/712",
+    "math/algebra/train/1588"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 1391
+    },
+    "b": {
+     "score": 8402
+    },
+    "c": {
+     "score": 728,
+     "vf": 1152,
+     "refinement": 72
+    },
+    "d": {
+     "score": 2293
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 24.0
+   },
+   "choice": {
+    "corr": "16-14-6-LOO-WR",
+    "coll": "8-7-6-LOO-WR",
+    "si": "8-7-6-SI-WR",
+    "second": "8-4-6-LOO-WR",
+    "fail": 0.0,
+    "safe": 0.75
+   },
+   "per_prompt": {
+    "a": {
+     "score": 115.91666666666667
+    },
+    "b": {
+     "score": 700.1666666666666
+    },
+    "c": {
+     "score": 60.666666666666664,
+     "vf": 96.0,
+     "refinement": 6.0
+    },
+    "d": {
+     "score": 191.08333333333334
+    }
+   }
+  }
+ },
+ "usage": {
+  "qwen": {
+   "kk:1024": [
+    3840,
+    419.8380508511327
+   ],
+   "kk:512": [
+    1280,
+    101.54509105323814
+   ],
+   "math:1024": [
+    5120,
+    502.52131224493496
+   ],
+   "math:512": [
+    1280,
+    99.37847825395875
+   ],
+   "score": [
+    23502,
+    4417.960026924498
+   ],
+   "score:kk": [
+    256,
+    18.477580318925902
+   ],
+   "score:math": [
+    256,
+    19.51219658809714
+   ],
+   "vf:kk": [
+    256,
+    2.7706123399548233
+   ],
+   "vf:math": [
+    256,
+    2.930668904213235
+   ]
+  },
+  "hermes": {
+   "kk:1024": [
+    3840,
+    301.05760729615577
+   ],
+   "kk:512": [
+    1280,
+    85.31683139386587
+   ],
+   "math:1024": [
+    5120,
+    322.31817681272514
+   ],
+   "math:512": [
+    1280,
+    74.38933523301966
+   ],
+   "score": [
+    23546,
+    2278.137695846148
+   ],
+   "score:kk": [
+    256,
+    12.032320019090548
+   ],
+   "score:math": [
+    256,
+    10.22419626195915
+   ],
+   "vf:kk": [
+    256,
+    1.8363247560337186
+   ],
+   "vf:math": [
+    256,
+    1.5979170689824969
+   ]
+  }
+ },
+ "usd": {
+  "a": 10.5687,
+  "b": 24.1078,
+  "c": 2.0752,
+  "d": 3.3892
+ },
+ "admitted": [
+  "qwen/math"
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "official_math": {
+  "folds": {
+   "cal1": {
+    "total": 160,
+    "parsed": 160,
+    "correct": 160
+   },
+   "cal2": {
+    "total": 1400,
+    "parsed": 1400,
+    "correct": 1400
+   },
+   "test": {
+    "total": 500,
+    "parsed": 500,
+    "correct": 500
+   },
+   "test_supplement": {
+    "total": 1000,
+    "parsed": 1000,
+    "correct": 1000
+   }
+  },
+  "total": 3060,
+  "parsed": 3060,
+  "correct": 3060,
+  "failures": []
+ },
+ "banks": {
+  "hermes/kk/cal1": {
+   "prompts": 120,
+   "draws": 3840,
+   "transitions": {
+    "wrong -> wrong": 3180,
+    "correct -> correct": 545,
+    "unparsed -> wrong": 72,
+    "unparsed -> unparsed": 31,
+    "unparsed -> correct": 12
+   },
+   "changes_and_checks": {
+    "explicit_terminal_assignments": 3802,
+    "changed_rows": 85
+   },
+   "witness": null,
+   "examples": []
+  },
+  "hermes/kk/test": {
+   "prompts": 480,
+   "draws": 15360,
+   "transitions": {
+    "correct -> correct": 2065,
+    "wrong -> wrong": 12749,
+    "unparsed -> wrong": 338,
+    "unparsed -> correct": 41,
+    "unparsed -> unparsed": 165,
+    "wrong -> correct": 1,
+    "wrong -> unparsed": 1
+   },
+   "changes_and_checks": {
+    "explicit_terminal_assignments": 15169,
+    "changed_rows": 386,
+    "explicit_competing_answers": 2
+   },
+   "witness": {
+    "id": "kk/test/4/76#14",
+    "old": "KKNN",
+    "new": "KKKK",
+    "gold": "KKKK",
+    "correct": true
+   },
+   "examples": []
+  },
+  "hermes/math/cal1": {
+   "prompts": 160,
+   "draws": 5120,
+   "transitions": {
+    "unparsed -> unparsed": 1725,
+    "wrong -> wrong": 2305,
+    "unparsed -> wrong": 64,
+    "correct -> correct": 1020,
+    "unparsed -> correct": 5,
+    "wrong -> correct": 1
+   },
+   "changes_and_checks": {
+    "changed_rows": 94,
+    "audit_format_prior_period_rejections": 4
+   },
+   "witness": null,
+   "examples": []
+  },
+  "hermes/math/test": {
+   "prompts": 500,
+   "draws": 16000,
+   "transitions": {
+    "unparsed -> unparsed": 5079,
+    "correct -> correct": 3208,
+    "wrong -> wrong": 7460,
+    "unparsed -> wrong": 207,
+    "wrong -> correct": 3,
+    "unparsed -> correct": 42,
+    "wrong -> unparsed": 1
+   },
+   "changes_and_checks": {
+    "changed_rows": 316,
+    "audit_format_prior_period_rejections": 34
+   },
+   "witness": null,
+   "examples": []
+  },
+  "hermes/math/test_supplement": {
+   "prompts": 640,
+   "draws": 20480,
+   "transitions": {
+    "wrong -> wrong": 9690,
+    "unparsed -> unparsed": 6816,
+    "correct -> correct": 3713,
+    "unparsed -> correct": 23,
+    "unparsed -> wrong": 237,
+    "wrong -> correct": 1
+   },
+   "changes_and_checks": {
+    "changed_rows": 357,
+    "audit_format_prior_period_rejections": 17
+   },
+   "witness": null,
+   "examples": []
+  },
+  "qwen/kk/cal1": {
+   "prompts": 120,
+   "draws": 3840,
+   "transitions": {
+    "wrong -> wrong": 1936,
+    "correct -> correct": 938,
+    "unparsed -> correct": 287,
+    "unparsed -> wrong": 627,
+    "unparsed -> unparsed": 51,
+    "wrong -> unparsed": 1
+   },
+   "changes_and_checks": {
+    "explicit_terminal_assignments": 3768,
+    "changed_rows": 916,
+    "explicit_competing_answers": 2
+   },
+   "witness": null,
+   "examples": []
+  },
+  "qwen/kk/test": {
+   "prompts": 320,
+   "draws": 10240,
+   "transitions": {
+    "correct -> correct": 2388,
+    "wrong -> wrong": 5327,
+    "unparsed -> wrong": 1613,
+    "unparsed -> correct": 759,
+    "unparsed -> unparsed": 149,
+    "correct -> unparsed": 4
+   },
+   "changes_and_checks": {
+    "explicit_terminal_assignments": 10033,
+    "changed_rows": 2382,
+    "explicit_competing_answers": 9
+   },
+   "witness": null,
+   "examples": []
+  },
+  "qwen/math/cal1": {
+   "prompts": 160,
+   "draws": 5120,
+   "transitions": {
+    "unparsed -> unparsed": 490,
+    "wrong -> wrong": 872,
+    "correct -> correct": 3758
+   },
+   "changes_and_checks": {},
+   "witness": null,
+   "examples": []
+  },
+  "qwen/math/cal2": {
+   "prompts": 1280,
+   "draws": 40960,
+   "transitions": {
+    "correct -> correct": 31600,
+    "wrong -> wrong": 6027,
+    "unparsed -> unparsed": 3333
+   },
+   "changes_and_checks": {},
+   "witness": null,
+   "examples": []
+  },
+  "qwen/math/test": {
+   "prompts": 500,
+   "draws": 16000,
+   "transitions": {
+    "correct -> correct": 11830,
+    "wrong -> wrong": 3061,
+    "unparsed -> unparsed": 1109
+   },
+   "changes_and_checks": {},
+   "witness": null,
+   "examples": []
+  },
+  "qwen/math/test_supplement": {
+   "prompts": 480,
+   "draws": 15360,
+   "transitions": {
+    "wrong -> wrong": 2983,
+    "correct -> correct": 11288,
+    "unparsed -> unparsed": 1089
+   },
+   "changes_and_checks": {},
+   "witness": null,
+   "examples": []
+  }
+ },
+ "residual": {
+  "kk_terminal_unparsed": 0,
+  "kk_terminal_mismatch": 0,
+  "punctuation_rejections": 0,
+  "audit_format_period_residual": 0,
+  "wrong_with_gold_conclusion": 0
+ },
+ "checked_wrong_slots": "All saved bank candidates against independently extracted complete terminal K&K assignments; realized vectors separately checked at publication.",
+ "offline_initial_pools": {
+  "slots": 153400,
+  "by_fold": {
+   "hermes/kk/cal1": 5532,
+   "hermes/kk/test": 22132,
+   "hermes/math/cal1": 4920,
+   "hermes/math/test": 17724,
+   "hermes/math/test_supplement": 21716,
+   "qwen/kk/cal1": 10684,
+   "qwen/kk/test": 26872,
+   "qwen/math/cal1": 2272,
+   "qwen/math/cal2": 20300,
+   "qwen/math/test": 11264,
+   "qwen/math/test_supplement": 9984
+  },
+  "mislabeled_wrong_slots": 0,
+  "scope": "All attainable registered (M,m) initial pools on every saved fold; duplicate panel regimes sharing identical slot RNG counted once.",
+  "hermes_example": {
+   "previous_slots": [
+    "kk/test/4/76#14",
+    "kk/test/4/76#3",
+    "kk/test/4/76#20",
+    "kk/test/4/76#31"
+   ],
+   "previous_wrong": 3,
+   "repaired_wrong_on_previous_slots": 2,
+   "corrected_conclusion": "KKKK",
+   "gold": "KKKK"
+  }
+ },
+ "published_bank_digests": {
+  "qwen/kk/test_banks.json": "1153e2907fee455d9b5af885e6ed19e2e301954e1b0f76644ff1ab7448d8e12e",
+  "qwen/kk/cal1_banks.json": "4a981449aea98b5d1482e978743bbd5657003914d76eb5f04da2c5c74ce85ef9",
+  "qwen/math/cal2_banks.json": "681202cc86f0ee3db8755609474d047d142606a0b508aa8d3516ad5cd2d68910",
+  "qwen/math/test_banks.json": "dc37377a926dd9f8c8222335cb7e18af51fb2321b5f8b0e588fb22acd49195c4",
+  "qwen/math/cal1_banks.json": "7747cd67a350f532f46f9f771dc1961c308c96f9699e303f1117ec15cdf570d3",
+  "qwen/math/test_supplement_banks.json": "5f747bbf3df205c2fc956c5330a83c59df2b16ccc61dae9e8fee4a9961f24721",
+  "hermes/kk/test_banks.json": "7193dcd29dfd366557e6c08b983a9b7cfe7eb83cda60952f121646e968f9c597",
+  "hermes/kk/cal1_banks.json": "064781df7d59565f88649b65ec41e93871536a0e90880a1c1acc883b58a02477",
+  "hermes/math/test_banks.json": "7f6c1572bc6d26b14ce88679e1dece4d74a61e55487cf02a452dfb52d2319a7e",
+  "hermes/math/cal1_banks.json": "f6ca4ceb2acb181ca3959abb3096e26446fa9db13bd83e0198f2baecaa5cc361",
+  "hermes/math/test_supplement_banks.json": "fd6aef4776a9a49bdf85703c08291403fa66278cea1d869052d0aac8096a2fd0"
+ },
+ "auditor_hermes_math500_replay": {
+  "matched": 34,
+  "recovered": 34,
+  "remaining": [],
+  "ids": [
+   "math500/test/precalculus/1252.json#17",
+   "math500/test/precalculus/452.json#3",
+   "math500/test/precalculus/452.json#4",
+   "math500/test/precalculus/452.json#6",
+   "math500/test/precalculus/452.json#11",
+   "math500/test/precalculus/452.json#13",
+   "math500/test/precalculus/452.json#18",
+   "math500/test/precalculus/779.json#19",
+   "math500/test/precalculus/541.json#23",
+   "math500/test/number_theory/46.json#14",
+   "math500/test/number_theory/46.json#20",
+   "math500/test/number_theory/46.json#25",
+   "math500/test/number_theory/46.json#26",
+   "math500/test/number_theory/46.json#27",
+   "math500/test/precalculus/819.json#0",
+   "math500/test/precalculus/819.json#3",
+   "math500/test/precalculus/819.json#5",
+   "math500/test/precalculus/819.json#6",
+   "math500/test/precalculus/819.json#9",
+   "math500/test/precalculus/819.json#12",
+   "math500/test/precalculus/819.json#14",
+   "math500/test/precalculus/819.json#16",
+   "math500/test/precalculus/819.json#17",
+   "math500/test/precalculus/819.json#23",
+   "math500/test/precalculus/819.json#24",
+   "math500/test/precalculus/819.json#25",
+   "math500/test/precalculus/819.json#27",
+   "math500/test/intermediate_algebra/1714.json#0",
+   "math500/test/intermediate_algebra/1714.json#7",
+   "math500/test/intermediate_algebra/1714.json#9",
+   "math500/test/intermediate_algebra/1714.json#23",
+   "math500/test/intermediate_algebra/1714.json#24",
+   "math500/test/intermediate_algebra/199.json#29",
+   "math500/test/prealgebra/1317.json#9"
+  ]
+ },
+ "full_bank_final_auditor_format_period_rejections": 0,
+ "realized_pool_validation": {
+  "vectors": 153702,
+  "slots": 952044,
+  "incorrect_wrong_flags": 0,
+  "hermes_witness_slots": 0
+ }
+}

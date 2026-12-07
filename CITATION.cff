@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Finite-Pool Drift and Certified Peer-Blind Anchoring in Peer-Conditioned Self-Verification"
+message: "If you use this software or the accompanying data artifacts, please cite the article below."
+type: software
+authors:
+  - family-names: Cheng
+    given-names: Zaixin
+    affiliation: "Department of Computer Science, Western University"
+    email: zche585@uwo.ca
+repository-code: "https://github.com/zaixincheng174-ai/finite-pool-self-verification"
+url: "https://github.com/zaixincheng174-ai/finite-pool-self-verification"
+license: MIT
+keywords:
+  - self-verification
+  - test-time computation
+  - finite-population dynamics
+  - confidence sequences
+  - safety certification
+preferred-citation:
+  type: article
+  title: "Finite-Pool Drift and Certified Peer-Blind Anchoring in Peer-Conditioned Self-Verification"
+  authors:
+    - family-names: Cheng
+      given-names: Zaixin
+      affiliation: "Department of Computer Science, Western University"
+  year: 2026
+  journal: "Journal of Machine Learning Research (submitted)"

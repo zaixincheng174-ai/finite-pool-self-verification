@@ -1,0 +1,688 @@
+{
+ "replay": {
+  "qwen/kk": {
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "kk/cal1/4",
+    "kk/cal1/6",
+    "kk/cal1/44",
+    "kk/cal1/55",
+    "kk/cal1/31",
+    "kk/cal1/37",
+    "kk/cal1/50",
+    "kk/cal1/60",
+    "kk/cal1/79",
+    "kk/cal1/30",
+    "kk/cal1/65",
+    "kk/cal1/68"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 499
+    },
+    "b": {
+     "score": 6239
+    },
+    "c": {
+     "score": 145,
+     "vf": 576
+    },
+    "d": {
+     "score": 414
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.0,
+    "safe": 0.25
+   },
+   "per_prompt": {
+    "a": {
+     "score": 41.583333333333336
+    },
+    "b": {
+     "score": 519.9166666666666
+    },
+    "c": {
+     "score": 12.083333333333334,
+     "vf": 48.0
+    },
+    "d": {
+     "score": 34.5
+    }
+   }
+  },
+  "qwen/math": {
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "math/cal1/41",
+    "math/cal1/76",
+    "math/cal1/77",
+    "math/cal1/53",
+    "math/cal1/66",
+    "math/cal1/65",
+    "math/cal1/7",
+    "math/cal1/43",
+    "math/cal1/20",
+    "math/cal1/35",
+    "math/cal1/31",
+    "math/cal1/78"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 499
+    },
+    "b": {
+     "score": 6338
+    },
+    "c": {
+     "score": 197,
+     "vf": 574,
+     "refinement": 12
+    },
+    "d": {
+     "score": 482
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.0,
+    "safe": 0.25
+   },
+   "per_prompt": {
+    "a": {
+     "score": 41.583333333333336
+    },
+    "b": {
+     "score": 528.1666666666666
+    },
+    "c": {
+     "score": 16.416666666666668,
+     "vf": 47.833333333333336,
+     "refinement": 1.0
+    },
+    "d": {
+     "score": 40.166666666666664
+    }
+   }
+  },
+  "hermes/kk": {
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "kk/cal1/4",
+    "kk/cal1/6",
+    "kk/cal1/44",
+    "kk/cal1/55",
+    "kk/cal1/31",
+    "kk/cal1/37",
+    "kk/cal1/50",
+    "kk/cal1/60",
+    "kk/cal1/79",
+    "kk/cal1/30",
+    "kk/cal1/65",
+    "kk/cal1/68"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 499
+    },
+    "b": {
+     "score": 6256
+    },
+    "c": {
+     "score": 123,
+     "vf": 572
+    },
+    "d": {
+     "score": 445
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.0,
+    "safe": 0.25
+   },
+   "per_prompt": {
+    "a": {
+     "score": 41.583333333333336
+    },
+    "b": {
+     "score": 521.3333333333334
+    },
+    "c": {
+     "score": 10.25,
+     "vf": 47.666666666666664
+    },
+    "d": {
+     "score": 37.083333333333336
+    }
+   }
+  },
+  "hermes/math": {
+   "descriptive32": {
+    "32-8-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-8-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-16-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-24-3-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-LOO-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    },
+    "32-28-6-SI-WOR": {
+     "cal1_eligible": 0,
+     "sample": 0,
+     "misses": 0,
+     "projected": 0.0
+    }
+   },
+   "n": 12,
+   "ids": [
+    "math/cal1/41",
+    "math/cal1/76",
+    "math/cal1/77",
+    "math/cal1/53",
+    "math/cal1/66",
+    "math/cal1/65",
+    "math/cal1/7",
+    "math/cal1/43",
+    "math/cal1/20",
+    "math/cal1/35",
+    "math/cal1/31",
+    "math/cal1/78"
+   ],
+   "key_counts": {
+    "a": {
+     "score": 499
+    },
+    "b": {
+     "score": 6370
+    },
+    "c": {
+     "score": 206,
+     "vf": 574,
+     "refinement": 12
+    },
+    "d": {
+     "score": 476
+    }
+   },
+   "cal2_vf_per_prompt": {
+    "vf": 12.0
+   },
+   "choice": {
+    "corr": "8-6-3-LOO-WR",
+    "coll": "4-3-3-LOO-WR",
+    "si": "4-3-3-SI-WR",
+    "second": "4-2-3-LOO-WR",
+    "fail": 0.0,
+    "safe": 0.25
+   },
+   "per_prompt": {
+    "a": {
+     "score": 41.583333333333336
+    },
+    "b": {
+     "score": 530.8333333333334
+    },
+    "c": {
+     "score": 17.166666666666668,
+     "vf": 47.833333333333336,
+     "refinement": 1.0
+    },
+    "d": {
+     "score": 39.666666666666664
+    }
+   }
+  }
+ },
+ "usage": {
+  "qwen": {
+   "kk": [
+    2560,
+    0.001236166019225493
+   ],
+   "math:1024": [
+    1280,
+    0.00048629098455421627
+   ],
+   "math:512": [
+    2560,
+    0.0009740000241436064
+   ],
+   "score": [
+    17539,
+    0.02944854597444646
+   ],
+   "vf": [
+    512,
+    0.0003548749955371022
+   ]
+  },
+  "hermes": {
+   "kk": [
+    2560,
+    0.001263916987227276
+   ],
+   "math:1024": [
+    1280,
+    0.019482208997942507
+   ],
+   "math:512": [
+    2560,
+    0.0010605010320432484
+   ],
+   "score": [
+    17539,
+    0.0373288749542553
+   ],
+   "vf": [
+    512,
+    0.00041825001244433224
+   ]
+  }
+ },
+ "usd": {
+  "a": 1.1146,
+  "b": 1.1154,
+  "c": 1.1145,
+  "d": 1.2255
+ },
+ "math_caps": {
+  "qwen": 512,
+  "hermes": 512
+ }
+}

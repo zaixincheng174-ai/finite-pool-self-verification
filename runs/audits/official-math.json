@@ -1,0 +1,25 @@
+{
+ "folds": {
+  "cal1": {
+   "total": 160,
+   "parsed": 160,
+   "correct": 160
+  },
+  "cal2": {
+   "total": 1400,
+   "parsed": 1400,
+   "correct": 1400
+  },
+  "test": {
+   "total": 500,
+   "parsed": 500,
+   "correct": 500
+  },
+  "test_supplement": {
+   "total": 1000,
+   "parsed": 1000,
+   "correct": 1000
+  }
+ },
+ "failures": []
+}

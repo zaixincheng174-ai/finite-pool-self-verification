@@ -1,0 +1,27 @@
+{
+ "fresh_allocation": true,
+ "files": [
+  "inputs/kk_cal1.jsonl",
+  "inputs/kk_cal2.jsonl",
+  "inputs/math_cal1.jsonl",
+  "inputs/math_cal2.jsonl",
+  "inputs/splits_manifest.json",
+  "scripts/certify.py",
+  "scripts/checkpoint.py",
+  "scripts/common.py",
+  "scripts/costing.py",
+  "scripts/grader.py",
+  "scripts/heldout.py",
+  "scripts/observations.py",
+  "scripts/pools.py",
+  "scripts/remote.sh",
+  "scripts/run_stage2a.py",
+  "scripts/scoring.py",
+  "scripts/stage_a.py",
+  "scripts/study.py"
+ ],
+ "calibration_rows": 1200,
+ "heldout_items_checked": 1220,
+ "heldout_ids_in_payload": 0,
+ "heldout_labeled_records": 0
+}

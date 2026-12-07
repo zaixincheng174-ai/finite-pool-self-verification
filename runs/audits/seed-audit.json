@@ -1,0 +1,8 @@
+{
+ "checkpointed_draws": 464,
+ "within_repeated_prompt_overlapping_draw_pairs": 5,
+ "distinct_initial_sampler_seeds": 495,
+ "initial_sampler_requests": 14848,
+ "first_namespace_ends_before_corrected": true,
+ "unchanged_original_protocol_fields": true
+}

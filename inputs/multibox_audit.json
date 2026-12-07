@@ -1,0 +1,536 @@
+[
+ {
+  "fold": "cal1",
+  "id": "math/algebra/train/289",
+  "boxes": [
+   "10",
+   "10"
+  ],
+  "gold": "10",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal1",
+  "id": "math/intermediate_algebra/train/75",
+  "boxes": [
+   "2x+1",
+   "-2x-1"
+  ],
+  "gold": "2x+1, -2x-1",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "cal1",
+  "id": "math/geometry/train/811",
+  "boxes": [
+   "144",
+   "12"
+  ],
+  "gold": "12",
+  "classification": "intermediate trapezoid area"
+ },
+ {
+  "fold": "cal1",
+  "id": "math/prealgebra/train/785",
+  "boxes": [
+   "25",
+   "25"
+  ],
+  "gold": "25",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal1",
+  "id": "math/prealgebra/train/137",
+  "boxes": [
+   "27",
+   "27"
+  ],
+  "gold": "27",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal1",
+  "id": "math/counting_and_probability/train/745",
+  "boxes": [
+   "\" + string(n) + \"",
+   "22"
+  ],
+  "gold": "22",
+  "classification": "diagram annotation"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/intermediate_algebra/train/178",
+  "boxes": [
+   "\\phantom{09}",
+   "\\phantom{25}",
+   "-5"
+  ],
+  "gold": "-5",
+  "classification": "factorization placeholders"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/1270",
+  "boxes": [
+   "-6",
+   "-6"
+  ],
+  "gold": "-6",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/geometry/train/218",
+  "boxes": [
+   "50^{\\circ}",
+   "50^{\\circ}"
+  ],
+  "gold": "50^{\\circ}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/843",
+  "boxes": [
+   "1",
+   "1"
+  ],
+  "gold": "1",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/intermediate_algebra/train/257",
+  "boxes": [
+   "\\frac{5}{2}",
+   "\\frac{5}{2}"
+  ],
+  "gold": "\\frac{5}{2}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/751",
+  "boxes": [
+   "3",
+   "3"
+  ],
+  "gold": "3",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/precalculus/train/567",
+  "boxes": [
+   "30^\\circ",
+   "75^\\circ, 75^\\circ"
+  ],
+  "gold": "30^\\circ, 75^\\circ, 75^\\circ",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/252",
+  "boxes": [
+   "17",
+   "17"
+  ],
+  "gold": "17",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/prealgebra/train/229",
+  "boxes": [
+   "20",
+   "20"
+  ],
+  "gold": "20",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/1351",
+  "boxes": [
+   "63",
+   "63"
+  ],
+  "gold": "63",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/counting_and_probability/train/65",
+  "boxes": [
+   "\\frac{2}{3}",
+   "\\frac{2}{3}"
+  ],
+  "gold": "\\frac{2}{3}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/number_theory/train/830",
+  "boxes": [
+   "7",
+   "7"
+  ],
+  "gold": "7",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/precalculus/train/471",
+  "boxes": [
+   "4",
+   "-4"
+  ],
+  "gold": "4, -4",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/882",
+  "boxes": [
+   "3\\sqrt{2}",
+   "3\\sqrt{2}"
+  ],
+  "gold": "3\\sqrt{2}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/1728",
+  "boxes": [
+   "36",
+   "36"
+  ],
+  "gold": "36",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/intermediate_algebra/train/868",
+  "boxes": [
+   "(-5, 7)",
+   "(-5, 1)"
+  ],
+  "gold": "(-5, 1)",
+  "classification": "either individual focus accepted"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/counting_and_probability/train/591",
+  "boxes": [
+   "\\dfrac{1}{52}",
+   "\\dfrac{1}{52}"
+  ],
+  "gold": "\\dfrac{1}{52}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/intermediate_algebra/train/24",
+  "boxes": [
+   "1{,}008{,}016",
+   "1{,}008{,}016"
+  ],
+  "gold": "1{,}008{,}016",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/algebra/train/1032",
+  "boxes": [
+   "8",
+   "8"
+  ],
+  "gold": "8",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/counting_and_probability/train/226",
+  "boxes": [
+   "112",
+   "112"
+  ],
+  "gold": "112",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/precalculus/train/89",
+  "boxes": [
+   "30^\\circ",
+   "150^\\circ",
+   "30^\\circ",
+   "150^\\circ"
+  ],
+  "gold": "30^\\circ, 150^\\circ",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "cal2",
+  "id": "math/number_theory/train/590",
+  "boxes": [
+   "j-i \\equiv 0 \\pmod{6}",
+   "784"
+  ],
+  "gold": "784",
+  "classification": "intermediate exponent congruence"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/geometry/178.json",
+  "boxes": [
+   "2",
+   "2"
+  ],
+  "gold": "2",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/number_theory/931.json",
+  "boxes": [
+   "49",
+   "49"
+  ],
+  "gold": "49",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/algebra/841.json",
+  "boxes": [
+   "350",
+   "350"
+  ],
+  "gold": "350",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/algebra/291.json",
+  "boxes": [
+   "\\frac{2}{3}",
+   "\\frac{2}{3}"
+  ],
+  "gold": "\\frac{2}{3}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/algebra/1031.json",
+  "boxes": [
+   "\\frac{11}{2}",
+   "\\frac{11}{2}"
+  ],
+  "gold": "\\frac{11}{2}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/number_theory/459.json",
+  "boxes": [
+   "15\\frac{39}{40}",
+   "\\frac{639}{40}"
+  ],
+  "gold": "\\frac{639}{40}",
+  "classification": "equivalent mixed number and improper fraction"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/algebra/1814.json",
+  "boxes": [
+   "143",
+   "143"
+  ],
+  "gold": "143",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test",
+  "id": "math500/test/algebra/2779.json",
+  "boxes": [
+   "20",
+   "20"
+  ],
+  "gold": "20",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/intermediate_algebra/test/409",
+  "boxes": [
+   "-\\tfrac32",
+   "-\\tfrac34"
+  ],
+  "gold": "-\\tfrac32, -\\tfrac34",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/algebra/test/915",
+  "boxes": [
+   "217",
+   "217"
+  ],
+  "gold": "217",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/prealgebra/test/861",
+  "boxes": [
+   "1188",
+   "1188"
+  ],
+  "gold": "1188",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/prealgebra/test/260",
+  "boxes": [
+   "\\frac{64}{343}",
+   "\\frac{64}{343}"
+  ],
+  "gold": "\\frac{64}{343}",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/prealgebra/test/583",
+  "boxes": [
+   "30^\\circ",
+   "30^\\circ"
+  ],
+  "gold": "30^\\circ",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/precalculus/test/108",
+  "boxes": [
+   "30^\\circ",
+   "45^\\circ",
+   "105^\\circ"
+  ],
+  "gold": "30^\\circ, 45^\\circ, 105^\\circ",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/intermediate_algebra/test/36",
+  "boxes": [
+   "(-\\infty,3)\\cup(3,\\infty)",
+   "(-\\infty,3)\\cup(3,\\infty)"
+  ],
+  "gold": "(-\\infty,3)\\cup(3,\\infty)",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/counting_and_probability/test/317",
+  "boxes": [
+   "24",
+   "24"
+  ],
+  "gold": "24",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/algebra/test/155",
+  "boxes": [
+   "-8192",
+   "-8192"
+  ],
+  "gold": "-8192",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/algebra/test/229",
+  "boxes": [
+   "-4",
+   "-4"
+  ],
+  "gold": "-4",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/intermediate_algebra/test/516",
+  "boxes": [
+   "-10879",
+   "10879"
+  ],
+  "gold": "-10879, 10879",
+  "classification": "required answer components"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/algebra/test/38",
+  "boxes": [
+   "49",
+   "49"
+  ],
+  "gold": "49",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/prealgebra/test/379",
+  "boxes": [
+   "27",
+   "27"
+  ],
+  "gold": "27",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/prealgebra/test/642",
+  "boxes": [
+   "156^\\circ",
+   "156^\\circ"
+  ],
+  "gold": "156^\\circ",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/algebra/test/841",
+  "boxes": [
+   "-18",
+   "-18"
+  ],
+  "gold": "-18",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/precalculus/test/127",
+  "boxes": [
+   "4018",
+   "4018"
+  ],
+  "gold": "4018",
+  "classification": "repeated equivalent derivations"
+ },
+ {
+  "fold": "test_supplement",
+  "id": "math/algebra/test/91",
+  "boxes": [
+   "\\frac{2\\sqrt{53}+53}{53}",
+   "161"
+  ],
+  "gold": "161",
+  "classification": "intermediate radical before requested parameter sum"
+ }
+]
